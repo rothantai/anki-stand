@@ -1,86 +1,86 @@
-sports|n|運動（總稱）|He is good at sports.|他擅長運動。
-baseball|n|棒球|Baseball is popular in Taiwan.|棒球在台灣很受歡迎。
-basketball|n|籃球|We play basketball after school.|我們放學後打籃球。
-soccer|n|足球|Soccer is played with your feet.|足球是用腳踢的。
-tennis|n|網球|She won the tennis game.|她贏了網球賽。
-badminton|n|羽毛球|Dad and I play badminton together.|爸爸和我一起打羽毛球。
-game|n|遊戲；比賽|This game is for two players.|這遊戲適合兩個玩家。
-race|n|賽跑；競賽|He ran fast and won the race.|他跑得快，贏了賽跑。
-team|n|隊伍|Our team won the game.|我們這隊贏了比賽。
-player|n|選手；玩家|He is the best player here.|他是這裡最佳選手。
-play|v|玩；打（球）；演奏|Let's play chess.|我們來下棋吧。
-win|v|贏|I think we can win.|我認為我們能贏。
-point|n|分數；重點|We need one more point.|我們還需要一分。
-prize|n|獎品；獎項|The first prize is a bike.|頭獎是腳踏車。
-cheer|v|歡呼；加油|Let's cheer for our team!|為我們這隊加油吧！
-clap|v|拍手|Please clap for the singers.|請為歌手們拍手。
-jog|v|慢跑|I jog around the park.|我繞著公園慢跑。
-hike|v|健行|We hike in the mountains on Sundays.|我們週日在山裡健行。
-surf|v|衝浪；瀏覽網路|He learned to surf last summer.|他去年夏天學會衝浪。
-camp|v|露營|Let's camp by the lake.|我們在湖邊露營吧。
-picnic|n|野餐|We had a picnic in the park.|我們在公園野餐。
-party|n|派對|Are you coming to my party?|你會來我的派對嗎？
-birthday|n|生日|Happy birthday to you!|祝你生日快樂！
-present|n|禮物；現在|I opened my birthday present.|我打開生日禮物。
-holiday|n|假日；節日|Tomorrow is a holiday.|明天是假日。
-festival|n|節慶|The Moon Festival is in fall.|中秋節在秋天。
-Christmas|n|聖誕節|We sing songs at Christmas.|我們聖誕節唱歌。
-Halloween|n|萬聖節|Kids get candy on Halloween.|孩子萬聖節拿糖果。
-Easter|n|復活節|Children look for eggs at Easter.|孩子復活節找彩蛋。
-eve|n|前夕|We stay up on New Year's Eve.|我們除夕夜熬夜。
-celebrate|v|慶祝|We celebrate her birthday every year.|我們每年慶祝她生日。
-dance|v|跳舞|Can you dance to this song?|你會跟這首歌跳舞嗎？
-sing|v|唱歌|They sing in the school band.|他們在學校樂團唱歌。
-singer|n|歌手|The singer is on stage now.|歌手現在在台上。
-song|n|歌曲|This song makes me happy.|這首歌讓我快樂。
-music|n|音樂|I listen to music every night.|我每晚聽音樂。
-band|n|樂團|My brother plays in a rock band.|我哥哥在搖滾樂團演奏。
-piano|n|鋼琴|She plays the piano well.|她鋼琴彈得好。
-guitar|n|吉他|He got a guitar for his birthday.|他生日得到一把吉他。
-violin|n|小提琴|The violin has four strings.|小提琴有四條弦。
-drum|n|鼓|He hits the drum loudly.|他大聲打鼓。
-movie|n|電影|Let's see a movie tonight.|我們今晚看電影吧。
-video|n|影片|The cat video is so funny.|那支貓影片好好笑。
-show|v|展示；給…看|Show me your new toy.|給我看你的新玩具。
-comic|n|漫畫|I read a comic before bed.|我睡前看漫畫。
-pop|adj|流行的|I love Korean pop music.|我愛韓國流行音樂。
-hobby|n|嗜好|My hobby is taking pictures.|我的嗜好是拍照。
-toy|n|玩具|The toy car is broken.|玩具車壞了。
-doll|n|洋娃娃|The doll has blue eyes.|那洋娃娃有藍眼睛。
-kite|n|風箏|We flew a kite on the beach.|我們在海灘放風箏。
-robot|n|機器人|The robot can dance and talk.|機器人會跳舞說話。
-swing|n|鞦韆|The girl is on the swing.|女孩在盪鞦韆。
-seesaw|n|蹺蹺板|Two kids are on the seesaw.|兩個孩子在蹺蹺板上。
-magic|n|魔術；魔法|He showed us some magic.|他表演一些魔術給我們看。
-trick|n|把戲；惡作劇|The dog learned a new trick.|狗學會新把戲。
-joke|n|笑話|That joke isn't funny.|那笑話不好笑。
-fun|n|樂趣|We had fun at the party.|我們在派對玩得開心。
-funny|adj|好笑的|The movie was really funny.|那部電影真好笑。
-interesting|adj|有趣的|I read an interesting story.|我讀了有趣的故事。
-exciting|adj|令人興奮的|The last game was exciting.|上一場比賽很刺激。
-boring|adj|令人無聊的|The long movie was boring.|那部長片很無聊。
-popular|adj|受歡迎的|This game is popular with teenagers.|這遊戲受青少年歡迎。
-favorite|adj|最喜愛的|What's your favorite movie?|你最愛的電影是什麼？
-interest|n|興趣|She has an interest in music.|她對音樂有興趣。
-club|n|社團；俱樂部|I joined the guitar club.|我加入吉他社。
-join|v|加入|Do you want to join us?|你想加入我們嗎？
-collect|v|收集|I collect baseball cards.|我收集棒球卡。
-draw|v|畫；抽（籤）|Can you draw a horse?|你會畫馬嗎？
-fight|v|打架；戰鬥|Don't fight with your brother.|別跟你弟弟打架。
-weekend|n|週末|What did you do last weekend?|你上週末做了什麼？
-free|adj|有空的；免費的|Are you free this Saturday?|你這週六有空嗎？
-busy|adj|忙碌的|I'm busy with my homework.|我忙著寫作業。
-lucky|adj|幸運的|Seven is my lucky number.|七是我的幸運數字。
-successful|adj|成功的|She is a successful singer.|她是成功的歌手。
-chance|n|機會|Give me one more chance.|再給我一次機會。
-surprise|n|驚喜|Don't tell her. It's a surprise.|別告訴她，這是驚喜。
-sound|n|聲音（聲響）|I like the sound of rain.|我喜歡雨聲。
-loud|adj|大聲的|The music is too loud.|音樂太大聲。
-act|v|表演；行動|She will act in the school play.|她會在學校話劇演出。
-finish|v|完成|We must finish the game today.|我們今天必須完成比賽。
-bow|v|鞠躬|The singers bow after the show.|歌手們表演後鞠躬。
-habit|n|習慣|Jogging is a good habit.|慢跑是好習慣。
-row|n|一排|We sat in the first row.|我們坐在第一排。
-ready|adj|準備好的|Are you ready for the race?|你準備好賽跑了嗎？
-start|v|開始|The game will start at two.|比賽兩點開始。
-plan|n|計畫|What's your plan for the weekend?|你週末有什麼計畫？
+sports|n|運動（總稱）|He is good at sports.|他擅長運動。|⚽🏀
+baseball|n|棒球|Baseball is popular in Taiwan.|棒球在台灣很受歡迎。|⚾
+basketball|n|籃球|We play basketball after school.|我們放學後打籃球。|🏀
+soccer|n|足球|Soccer is played with your feet.|足球是用腳踢的。|⚽
+tennis|n|網球|She won the tennis game.|她贏了網球賽。|🎾
+badminton|n|羽毛球|Dad and I play badminton together.|爸爸和我一起打羽毛球。|🏸
+game|n|遊戲；比賽|This game is for two players.|這遊戲適合兩個玩家。|🎮
+race|n|賽跑；競賽|He ran fast and won the race.|他跑得快，贏了賽跑。|🏁
+team|n|隊伍|Our team won the game.|我們這隊贏了比賽。|⚽👥
+player|n|選手；玩家|He is the best player here.|他是這裡最佳選手。|⛹️
+play|v|玩；打（球）；演奏|Let's play chess.|我們來下棋吧。|
+win|v|贏|I think we can win.|我認為我們能贏。|🏆
+point|n|分數；重點|We need one more point.|我們還需要一分。|
+prize|n|獎品；獎項|The first prize is a bike.|頭獎是腳踏車。|🎖️
+cheer|v|歡呼；加油|Let's cheer for our team!|為我們這隊加油吧！|📣🎉
+clap|v|拍手|Please clap for the singers.|請為歌手們拍手。|👏
+jog|v|慢跑|I jog around the park.|我繞著公園慢跑。|🏃‍♀️
+hike|v|健行|We hike in the mountains on Sundays.|我們週日在山裡健行。|🥾
+surf|v|衝浪；瀏覽網路|He learned to surf last summer.|他去年夏天學會衝浪。|🏄
+camp|v|露營|Let's camp by the lake.|我們在湖邊露營吧。|🏕️
+picnic|n|野餐|We had a picnic in the park.|我們在公園野餐。|🧺🍎
+party|n|派對|Are you coming to my party?|你會來我的派對嗎？|🎉
+birthday|n|生日|Happy birthday to you!|祝你生日快樂！|🎂
+present|n|禮物；現在|I opened my birthday present.|我打開生日禮物。|🎁🎀
+holiday|n|假日；節日|Tomorrow is a holiday.|明天是假日。|
+festival|n|節慶|The Moon Festival is in fall.|中秋節在秋天。|🏮
+Christmas|n|聖誕節|We sing songs at Christmas.|我們聖誕節唱歌。|🎄
+Halloween|n|萬聖節|Kids get candy on Halloween.|孩子萬聖節拿糖果。|🎃👻
+Easter|n|復活節|Children look for eggs at Easter.|孩子復活節找彩蛋。|🐰🥚
+eve|n|前夕|We stay up on New Year's Eve.|我們除夕夜熬夜。|🎆
+celebrate|v|慶祝|We celebrate her birthday every year.|我們每年慶祝她生日。|🎊
+dance|v|跳舞|Can you dance to this song?|你會跟這首歌跳舞嗎？|💃
+sing|v|唱歌|They sing in the school band.|他們在學校樂團唱歌。|🎤
+singer|n|歌手|The singer is on stage now.|歌手現在在台上。|🧑‍🎤
+song|n|歌曲|This song makes me happy.|這首歌讓我快樂。|🎵
+music|n|音樂|I listen to music every night.|我每晚聽音樂。|🎶
+band|n|樂團|My brother plays in a rock band.|我哥哥在搖滾樂團演奏。|🎸🥁
+piano|n|鋼琴|She plays the piano well.|她鋼琴彈得好。|🎹
+guitar|n|吉他|He got a guitar for his birthday.|他生日得到一把吉他。|🎸
+violin|n|小提琴|The violin has four strings.|小提琴有四條弦。|🎻
+drum|n|鼓|He hits the drum loudly.|他大聲打鼓。|🥁
+movie|n|電影|Let's see a movie tonight.|我們今晚看電影吧。|🎬
+video|n|影片|The cat video is so funny.|那支貓影片好好笑。|📹
+show|v|展示；給…看|Show me your new toy.|給我看你的新玩具。|
+comic|n|漫畫|I read a comic before bed.|我睡前看漫畫。|📖💥
+pop|adj|流行的|I love Korean pop music.|我愛韓國流行音樂。|
+hobby|n|嗜好|My hobby is taking pictures.|我的嗜好是拍照。|
+toy|n|玩具|The toy car is broken.|玩具車壞了。|🧸
+doll|n|洋娃娃|The doll has blue eyes.|那洋娃娃有藍眼睛。|🪆
+kite|n|風箏|We flew a kite on the beach.|我們在海灘放風箏。|🪁
+robot|n|機器人|The robot can dance and talk.|機器人會跳舞說話。|🤖
+swing|n|鞦韆|The girl is on the swing.|女孩在盪鞦韆。|s:swing
+seesaw|n|蹺蹺板|Two kids are on the seesaw.|兩個孩子在蹺蹺板上。|s:seesaw
+magic|n|魔術；魔法|He showed us some magic.|他表演一些魔術給我們看。|🪄
+trick|n|把戲；惡作劇|The dog learned a new trick.|狗學會新把戲。|🎩
+joke|n|笑話|That joke isn't funny.|那笑話不好笑。|🤡
+fun|n|樂趣|We had fun at the party.|我們在派對玩得開心。|🎡
+funny|adj|好笑的|The movie was really funny.|那部電影真好笑。|🤣
+interesting|adj|有趣的|I read an interesting story.|我讀了有趣的故事。|
+exciting|adj|令人興奮的|The last game was exciting.|上一場比賽很刺激。|🎢
+boring|adj|令人無聊的|The long movie was boring.|那部長片很無聊。|
+popular|adj|受歡迎的|This game is popular with teenagers.|這遊戲受青少年歡迎。|
+favorite|adj|最喜愛的|What's your favorite movie?|你最愛的電影是什麼？|💖
+interest|n|興趣|She has an interest in music.|她對音樂有興趣。|
+club|n|社團；俱樂部|I joined the guitar club.|我加入吉他社。|
+join|v|加入|Do you want to join us?|你想加入我們嗎？|
+collect|v|收集|I collect baseball cards.|我收集棒球卡。|
+draw|v|畫；抽（籤）|Can you draw a horse?|你會畫馬嗎？|🖍️📄
+fight|v|打架；戰鬥|Don't fight with your brother.|別跟你弟弟打架。|🥊
+weekend|n|週末|What did you do last weekend?|你上週末做了什麼？|k:六日
+free|adj|有空的；免費的|Are you free this Saturday?|你這週六有空嗎？|🆓
+busy|adj|忙碌的|I'm busy with my homework.|我忙著寫作業。|
+lucky|adj|幸運的|Seven is my lucky number.|七是我的幸運數字。|🍀
+successful|adj|成功的|She is a successful singer.|她是成功的歌手。|
+chance|n|機會|Give me one more chance.|再給我一次機會。|
+surprise|n|驚喜|Don't tell her. It's a surprise.|別告訴她，這是驚喜。|🎁😲
+sound|n|聲音（聲響）|I like the sound of rain.|我喜歡雨聲。|🔉
+loud|adj|大聲的|The music is too loud.|音樂太大聲。|📢🔊
+act|v|表演；行動|She will act in the school play.|她會在學校話劇演出。|
+finish|v|完成|We must finish the game today.|我們今天必須完成比賽。|
+bow|v|鞠躬|The singers bow after the show.|歌手們表演後鞠躬。|🙇
+habit|n|習慣|Jogging is a good habit.|慢跑是好習慣。|
+row|n|一排|We sat in the first row.|我們坐在第一排。|🪑🪑🪑
+ready|adj|準備好的|Are you ready for the race?|你準備好賽跑了嗎？|
+start|v|開始|The game will start at two.|比賽兩點開始。|▶️
+plan|n|計畫|What's your plan for the weekend?|你週末有什麼計畫？|🗓️

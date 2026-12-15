@@ -1,99 +1,99 @@
-clothes|n|衣服|These clothes are too small.|這些衣服太小了。
-shirt|n|襯衫|He wore a white shirt.|他穿了白襯衫。
-T-shirt|n|T恤|This T-shirt is only $200.|這件T恤只要兩百元。
-jacket|n|夾克|Take your jacket. It's cold.|帶著夾克，天氣冷。
-coat|n|外套；大衣|Her winter coat is very warm.|她的冬天大衣很暖。
-sweater|n|毛衣|Grandma made me a sweater.|奶奶織了毛衣給我。
-dress|n|洋裝|She bought a blue dress.|她買了藍色洋裝。
-skirt|n|裙子|This skirt is too short.|這裙子太短了。
-pants|n|長褲|These pants are too long.|這條長褲太長。
-jeans|n|牛仔褲|I wear jeans on weekends.|我週末穿牛仔褲。
-shorts|n|短褲|He wears shorts in winter.|他冬天穿短褲。
-shoe|n|鞋子（一隻）|I can't find my left shoe.|我找不到左腳的鞋。
-socks|n|襪子|His socks have holes.|他的襪子有破洞。
-hat|n|（有邊的）帽子|The lady has a big hat.|那位女士戴大帽子。
-cap|n|鴨舌帽|He wears a baseball cap.|他戴棒球帽。
-belt|n|皮帶|I need a belt for these pants.|這條褲子需要皮帶。
-glove|n|手套（一隻）|I lost a glove on the bus.|我在公車上掉了一隻手套。
-glasses|n|眼鏡|My father wears glasses.|我父親戴眼鏡。
-ring|n|戒指|She has a gold ring.|她有一枚金戒指。
-button|n|鈕扣；按鈕|A button fell off my coat.|我大衣掉了一顆鈕扣。
-pocket|n|口袋|The key is in my pocket.|鑰匙在我口袋裡。
-bag|n|袋子；包包|Her bag is full of books.|她的包包裝滿書。
-wallet|n|皮夾|I left my wallet at home.|我把皮夾忘在家裡。
-umbrella|n|雨傘|Take an umbrella with you.|帶把雨傘。
-wear|v|穿；戴|What will you wear tomorrow?|你明天要穿什麼？
-pair|n|一雙；一副|I need a new pair of shoes.|我需要一雙新鞋。
-size|n|尺寸|What size do you wear?|你穿什麼尺寸？
-color|n|顏色|What color is your bag?|你的包包是什麼顏色？
-black|adj|黑色的|He has a black cat.|他有一隻黑貓。
-white|adj|白色的|Snow is white.|雪是白色的。
-red|adj|紅色的|Stop at the red light.|看到紅燈要停。
-blue|adj|藍色的|The sky is blue today.|今天天空是藍色的。
-green|adj|綠色的|The grass is green in spring.|春天草是綠色的。
-yellow|adj|黃色的|A banana is yellow.|香蕉是黃色的。
-brown|adj|棕色的|The bear has brown hair.|那隻熊有棕色的毛。
-gray|adj|灰色的|The elephant is gray.|大象是灰色的。
-pink|adj|粉紅色的|The little pig is pink.|小豬是粉紅色的。
-purple|adj|紫色的|Those grapes are purple.|那些葡萄是紫色的。
-beautiful|adj|美麗的|What a beautiful garden!|多美的花園啊！
-pretty|adj|漂亮的|She has a pretty smile.|她有漂亮的笑容。
-handsome|adj|英俊的|The actor is tall and handsome.|那位演員又高又英俊。
-cute|adj|可愛的|Your puppy is so cute.|你的小狗好可愛。
-lovely|adj|可愛的；美好的|We had a lovely evening.|我們度過美好的夜晚。
-ugly|adj|醜的|The ugly duck became a swan.|醜小鴨變成天鵝。
-tall|adj|高的|He is tall for his age.|以年紀來說他很高。
-short|adj|矮的；短的|My grandma is short.|我奶奶很矮。
-fat|adj|胖的|The fat cat can't jump.|那隻胖貓跳不起來。
-thin|adj|瘦的；薄的|The dog is too thin.|那隻狗太瘦了。
-slim|adj|苗條的|The dancer is slim.|那位舞者很苗條。
-heavy|adj|重的|This box is too heavy.|這箱子太重了。
-light|adj|輕的；明亮的|My new phone is very light.|我的新手機很輕。
-thick|adj|厚的|That is a thick book.|那是本厚書。
-height|n|高度；身高|We are the same height.|我們身高一樣。
-long|adj|長的|It's a long story.|說來話長。
-wide|adj|寬的|The river is wide.|這條河很寬。
-large|adj|大的（尺寸）|Do you have a large size?|你們有大尺寸嗎？
-big|adj|大的|They live in a big house.|他們住在大房子裡。
-small|adj|小的|The room is small but clean.|房間小但乾淨。
-medium|adj|中等的|I'd like a medium cola.|我想要中杯可樂。
-new|adj|新的|I got a new bicycle.|我有了新腳踏車。
-old|adj|舊的；老的|These old shoes are comfortable.|這雙舊鞋很舒服。
-clean|adj|乾淨的|Put on a clean shirt.|穿上乾淨的襯衫。
-dirty|adj|髒的|Your shoes are dirty.|你的鞋子很髒。
-wet|adj|濕的|My socks are wet.|我的襪子濕了。
-dry|adj|乾的|The clothes are dry now.|衣服現在乾了。
-modern|adj|現代的|I like modern art.|我喜歡現代藝術。
-shape|n|形狀|The cake has a heart shape.|蛋糕是心的形狀。
-round|adj|圓的|The moon is round tonight.|今晚月亮是圓的。
-square|n|正方形；廣場|Cut the paper into a square.|把紙剪成正方形。
-line|n|線；隊伍|Please wait in line.|請排隊等候。
-mark|n|記號；痕跡|There is a mark on your shirt.|你襯衫上有個痕跡。
-tape|n|膠帶|Fix the box with tape.|用膠帶修好盒子。
-pin|n|別針；大頭針|She used a pin on her dress.|她在洋裝上用了別針。
-string|n|細繩|Tie the box with string.|用細繩綁箱子。
-tie|v|綁；繫|Tie your shoes first.|先綁好鞋帶。
-shop|n|商店|This shop sells hats.|這家商店賣帽子。
-store|n|商店（美式）|The store closes at ten.|這家店十點打烊。
-department store|n|百貨公司|We met at the department store.|我們在百貨公司碰面。
-buy|v|買|I want to buy a watch.|我想買手錶。
-sell|v|賣|They sell shoes here.|他們在這裡賣鞋。
-sale|n|拍賣；出售|The coats are on sale.|那些大衣在特價。
-pay|v|付錢|Can I pay by card?|我可以刷卡付錢嗎？
-spend|v|花（錢、時間）|Don't spend all your money.|別把錢花光。
-cost|v|花費（價錢為）|How much does it cost?|這個多少錢？
-price|n|價格|The price is too high.|價格太高了。
-money|n|錢|I don't have any money.|我沒有錢。
-dollar|n|元；美元|It is only one dollar.|只要一元。
-cent|n|一分錢|I don't have a cent.|我一分錢也沒有。
-cheap|adj|便宜的|The shoes are cheap but good.|這雙鞋便宜又好。
-expensive|adj|昂貴的|That bag is too expensive.|那包包太貴了。
-choose|v|選擇|Choose the color you like.|選你喜歡的顏色。
-choice|n|選擇（名詞）|You made a good choice.|你做了好選擇。
-pick|v|挑選；摘|You can pick one for free.|你可以免費挑一個。
-try|v|嘗試|Can I try it on?|我可以試穿嗎？
-change|v|改變；更換|I need to change my clothes.|我需要換衣服。
-need|v|需要|I need a new jacket.|我需要新夾克。
-want|v|想要|What do you want for Christmas?|你聖誕節想要什麼？
-rich|adj|有錢的|The rich man has six cars.|那位有錢人有六輛車。
-poor|adj|貧窮的；可憐的|He was poor as a child.|他小時候很窮。
+clothes|n|衣服|These clothes are too small.|這些衣服太小了。|👚
+shirt|n|襯衫|He wore a white shirt.|他穿了白襯衫。|👔
+T-shirt|n|T恤|This T-shirt is only $200.|這件T恤只要兩百元。|👕
+jacket|n|夾克|Take your jacket. It's cold.|帶著夾克，天氣冷。|🧥
+coat|n|外套；大衣|Her winter coat is very warm.|她的冬天大衣很暖。|🧥❄️
+sweater|n|毛衣|Grandma made me a sweater.|奶奶織了毛衣給我。|🧶
+dress|n|洋裝|She bought a blue dress.|她買了藍色洋裝。|👗
+skirt|n|裙子|This skirt is too short.|這裙子太短了。|s:skirt
+pants|n|長褲|These pants are too long.|這條長褲太長。|👖
+jeans|n|牛仔褲|I wear jeans on weekends.|我週末穿牛仔褲。|👖💙
+shorts|n|短褲|He wears shorts in winter.|他冬天穿短褲。|🩳
+shoe|n|鞋子（一隻）|I can't find my left shoe.|我找不到左腳的鞋。|👟
+socks|n|襪子|His socks have holes.|他的襪子有破洞。|🧦
+hat|n|（有邊的）帽子|The lady has a big hat.|那位女士戴大帽子。|👒
+cap|n|鴨舌帽|He wears a baseball cap.|他戴棒球帽。|🧢
+belt|n|皮帶|I need a belt for these pants.|這條褲子需要皮帶。|s:belt
+glove|n|手套（一隻）|I lost a glove on the bus.|我在公車上掉了一隻手套。|🧤
+glasses|n|眼鏡|My father wears glasses.|我父親戴眼鏡。|👓
+ring|n|戒指|She has a gold ring.|她有一枚金戒指。|💍
+button|n|鈕扣；按鈕|A button fell off my coat.|我大衣掉了一顆鈕扣。|🔘
+pocket|n|口袋|The key is in my pocket.|鑰匙在我口袋裡。|s:pocket
+bag|n|袋子；包包|Her bag is full of books.|她的包包裝滿書。|👜
+wallet|n|皮夾|I left my wallet at home.|我把皮夾忘在家裡。|👛
+umbrella|n|雨傘|Take an umbrella with you.|帶把雨傘。|☂️
+wear|v|穿；戴|What will you wear tomorrow?|你明天要穿什麼？|
+pair|n|一雙；一副|I need a new pair of shoes.|我需要一雙新鞋。|🧦🧦
+size|n|尺寸|What size do you wear?|你穿什麼尺寸？|t:SML
+color|n|顏色|What color is your bag?|你的包包是什麼顏色？|s:color
+black|adj|黑色的|He has a black cat.|他有一隻黑貓。|c:#15131a
+white|adj|白色的|Snow is white.|雪是白色的。|c:#ffffff
+red|adj|紅色的|Stop at the red light.|看到紅燈要停。|c:#e5322d
+blue|adj|藍色的|The sky is blue today.|今天天空是藍色的。|c:#2a6fdb
+green|adj|綠色的|The grass is green in spring.|春天草是綠色的。|c:#2fa84f
+yellow|adj|黃色的|A banana is yellow.|香蕉是黃色的。|c:#ffd400
+brown|adj|棕色的|The bear has brown hair.|那隻熊有棕色的毛。|c:#8a5a2b
+gray|adj|灰色的|The elephant is gray.|大象是灰色的。|c:#8f8f99
+pink|adj|粉紅色的|The little pig is pink.|小豬是粉紅色的。|c:#ff8fc0
+purple|adj|紫色的|Those grapes are purple.|那些葡萄是紫色的。|c:#8e44c9
+beautiful|adj|美麗的|What a beautiful garden!|多美的花園啊！|
+pretty|adj|漂亮的|She has a pretty smile.|她有漂亮的笑容。|
+handsome|adj|英俊的|The actor is tall and handsome.|那位演員又高又英俊。|
+cute|adj|可愛的|Your puppy is so cute.|你的小狗好可愛。|
+lovely|adj|可愛的；美好的|We had a lovely evening.|我們度過美好的夜晚。|
+ugly|adj|醜的|The ugly duck became a swan.|醜小鴨變成天鵝。|
+tall|adj|高的|He is tall for his age.|以年紀來說他很高。|m:tall
+short|adj|矮的；短的|My grandma is short.|我奶奶很矮。|m:short
+fat|adj|胖的|The fat cat can't jump.|那隻胖貓跳不起來。|
+thin|adj|瘦的；薄的|The dog is too thin.|那隻狗太瘦了。|m:thin
+slim|adj|苗條的|The dancer is slim.|那位舞者很苗條。|
+heavy|adj|重的|This box is too heavy.|這箱子太重了。|🐘⚖️
+light|adj|輕的；明亮的|My new phone is very light.|我的新手機很輕。|🪶
+thick|adj|厚的|That is a thick book.|那是本厚書。|m:thick
+height|n|高度；身高|We are the same height.|我們身高一樣。|📏🧍
+long|adj|長的|It's a long story.|說來話長。|m:long
+wide|adj|寬的|The river is wide.|這條河很寬。|m:wide
+large|adj|大的（尺寸）|Do you have a large size?|你們有大尺寸嗎？|m:large
+big|adj|大的|They live in a big house.|他們住在大房子裡。|m:big
+small|adj|小的|The room is small but clean.|房間小但乾淨。|m:small
+medium|adj|中等的|I'd like a medium cola.|我想要中杯可樂。|m:medium
+new|adj|新的|I got a new bicycle.|我有了新腳踏車。|🆕
+old|adj|舊的；老的|These old shoes are comfortable.|這雙舊鞋很舒服。|🏚️
+clean|adj|乾淨的|Put on a clean shirt.|穿上乾淨的襯衫。|🧼✨
+dirty|adj|髒的|Your shoes are dirty.|你的鞋子很髒。|
+wet|adj|濕的|My socks are wet.|我的襪子濕了。|💦
+dry|adj|乾的|The clothes are dry now.|衣服現在乾了。|🌵
+modern|adj|現代的|I like modern art.|我喜歡現代藝術。|
+shape|n|形狀|The cake has a heart shape.|蛋糕是心的形狀。|🔺🔷
+round|adj|圓的|The moon is round tonight.|今晚月亮是圓的。|🌕
+square|n|正方形；廣場|Cut the paper into a square.|把紙剪成正方形。|s:square
+line|n|線；隊伍|Please wait in line.|請排隊等候。|s:line
+mark|n|記號；痕跡|There is a mark on your shirt.|你襯衫上有個痕跡。|
+tape|n|膠帶|Fix the box with tape.|用膠帶修好盒子。|s:tape
+pin|n|別針；大頭針|She used a pin on her dress.|她在洋裝上用了別針。|📌
+string|n|細繩|Tie the box with string.|用細繩綁箱子。|🧵
+tie|v|綁；繫|Tie your shoes first.|先綁好鞋帶。|🎀
+shop|n|商店|This shop sells hats.|這家商店賣帽子。|🏪
+store|n|商店（美式）|The store closes at ten.|這家店十點打烊。|🏬
+department store|n|百貨公司|We met at the department store.|我們在百貨公司碰面。|🏬🛍️
+buy|v|買|I want to buy a watch.|我想買手錶。|🛍️
+sell|v|賣|They sell shoes here.|他們在這裡賣鞋。|🤝💰
+sale|n|拍賣；出售|The coats are on sale.|那些大衣在特價。|🏷️
+pay|v|付錢|Can I pay by card?|我可以刷卡付錢嗎？|💳
+spend|v|花（錢、時間）|Don't spend all your money.|別把錢花光。|💸
+cost|v|花費（價錢為）|How much does it cost?|這個多少錢？|💲
+price|n|價格|The price is too high.|價格太高了。|🏷️💲
+money|n|錢|I don't have any money.|我沒有錢。|💰
+dollar|n|元；美元|It is only one dollar.|只要一元。|💵
+cent|n|一分錢|I don't have a cent.|我一分錢也沒有。|🪙
+cheap|adj|便宜的|The shoes are cheap but good.|這雙鞋便宜又好。|
+expensive|adj|昂貴的|That bag is too expensive.|那包包太貴了。|💎
+choose|v|選擇|Choose the color you like.|選你喜歡的顏色。|
+choice|n|選擇（名詞）|You made a good choice.|你做了好選擇。|
+pick|v|挑選；摘|You can pick one for free.|你可以免費挑一個。|🤏🍒
+try|v|嘗試|Can I try it on?|我可以試穿嗎？|
+change|v|改變；更換|I need to change my clothes.|我需要換衣服。|🔄
+need|v|需要|I need a new jacket.|我需要新夾克。|
+want|v|想要|What do you want for Christmas?|你聖誕節想要什麼？|
+rich|adj|有錢的|The rich man has six cars.|那位有錢人有六輛車。|🤑
+poor|adj|貧窮的；可憐的|He was poor as a child.|他小時候很窮。|

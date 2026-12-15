@@ -1,95 +1,95 @@
-home|n|家|I left my keys at home.|我把鑰匙忘在家。
-house|n|房子|Their house has a red door.|他們的房子有紅門。
-apartment|n|公寓|We live in a small apartment.|我們住在小公寓。
-room|n|房間|My room is on the second floor.|我的房間在二樓。
-bedroom|n|臥室|My bedroom has two windows.|我的臥室有兩扇窗。
-bathroom|n|浴室|Who is in the bathroom?|誰在浴室裡？
-restroom|n|洗手間|Excuse me, where is the restroom?|請問洗手間在哪？
-kitchen|n|廚房|Dad is cooking in the kitchen.|爸爸在廚房煮飯。
-living room|n|客廳|The TV is in the living room.|電視在客廳。
-dining room|n|飯廳|We eat in the dining room.|我們在飯廳吃飯。
-balcony|n|陽台|She grows flowers on the balcony.|她在陽台種花。
-garden|n|花園|There are roses in the garden.|花園裡有玫瑰。
-yard|n|院子|The dog is in the yard.|狗在院子裡。
-door|n|門|Please close the door.|請關門。
-window|n|窗戶|Open the window, please.|請打開窗戶。
-wall|n|牆壁|There is a map on the wall.|牆上有一張地圖。
-floor|n|地板；樓層|The floor is wet. Be careful.|地板濕，小心。
-stairs|n|樓梯|He ran up the stairs.|他跑上樓梯。
-gate|n|大門|Wait for me at the school gate.|在校門口等我。
-table|n|桌子|Dinner is on the table.|晚餐在桌上。
-desk|n|書桌|My desk is always clean.|我的書桌總是乾淨。
-chair|n|椅子|Sit on this chair.|坐這張椅子。
-seat|n|座位|Is this seat free?|這座位有人嗎？
-bench|n|長椅|They sat on a bench in the park.|他們坐在公園長椅上。
-sofa|n|沙發|The cat sleeps on the sofa.|貓睡在沙發上。
-couch|n|長沙發|Dad fell asleep on the couch.|爸爸在長沙發上睡著。
-bed|n|床|Go to bed before eleven.|十一點前上床睡覺。
-blanket|n|毯子|I need another blanket.|我需要另一條毯子。
-lamp|n|檯燈|Turn on the lamp, please.|請打開檯燈。
-candle|n|蠟燭|We lit a candle in the dark.|我們在黑暗中點蠟燭。
-drawer|n|抽屜|The pens are in the drawer.|筆在抽屜裡。
-box|n|盒子；箱子|What's in the box?|盒子裡有什麼？
-basket|n|籃子|The basket is full of eggs.|籃子裝滿蛋。
-package|n|包裹|A package came for you.|有你的包裹。
-key|n|鑰匙|I can't find my key.|我找不到鑰匙。
-clock|n|時鐘|The clock on the wall stopped.|牆上的時鐘停了。
-fan|n|電扇；粉絲|Turn on the fan. It's hot.|開電扇，好熱。
-television=TV|n|電視|We bought a new television.|我們買了新電視。
-radio|n|收音機|Grandpa listens to the radio.|爺爺聽收音機。
-telephone=phone|n|電話|The telephone is ringing.|電話在響。
-cellphone|n|手機|Turn off your cellphone in class.|上課關手機。
-refrigerator=fridge|n|冰箱|The milk is in the refrigerator.|牛奶在冰箱。
-machine|n|機器|The washing machine is broken.|洗衣機壞了。
-camera|n|相機|He took photos with my camera.|他用我的相機拍照。
-screen|n|螢幕|Don't sit close to the screen.|別坐離螢幕太近。
-towel|n|毛巾|Dry your hair with a towel.|用毛巾擦乾頭髮。
-comb|n|梳子|There is a comb in her bag.|她包包裡有把梳子。
-mop|n|拖把|Clean the floor with a mop.|用拖把清潔地板。
-garbage|n|垃圾|Please take out the garbage.|請把垃圾拿出去。
-trash|n|垃圾（美式）|Don't throw trash on the street.|別在街上丟垃圾。
-tool|n|工具|A phone is a useful tool.|手機是有用的工具。
-rope|n|繩子|Pull the rope hard!|用力拉繩子！
-glue|n|膠水|Fix the toy with glue.|用膠水修玩具。
-bell|n|鐘；鈴|The bell rang at noon.|鐘在中午響。
-gift|n|禮物|This gift is for you.|這禮物給你。
-card|n|卡片|I made a card for Mom.|我做了卡片給媽媽。
-envelope|n|信封|Put the letter in the envelope.|把信放進信封。
-stamp|n|郵票|You need a stamp for this letter.|這封信需要郵票。
-mail|n|郵件|Is there any mail today?|今天有郵件嗎？
-newspaper|n|報紙|Grandpa reads the newspaper every morning.|爺爺每天早上看報紙。
-news|n|新聞；消息|I have good news for you.|我有好消息告訴你。
-photo|n|照片|This photo was taken in Hualien.|這張照片在花蓮拍的。
-picture|n|圖畫；照片|She drew a picture of me.|她畫了一張我的圖。
-pipe|n|管子|Water is coming from the pipe.|水從管子流出來。
-paint|v|油漆；繪畫|We will paint the wall white.|我們會把牆漆成白色。
-build|v|建造|They plan to build a new house.|他們計劃蓋新房子。
-fix|v|修理|Can you fix my bike?|你能修我的腳踏車嗎？
-hang|v|懸掛|Hang your coat here.|把外套掛這裡。
-keep|v|保持；保留|Keep your room clean.|保持房間乾淨。
-open|v|打開|Can you open this bottle?|你能打開這瓶子嗎？
-close|v|關上|Close your books, please.|請闔上書。
-knock|v|敲|Please knock before you come in.|進來前請敲門。
-shake|v|搖動|Shake the bottle before you open it.|打開前搖一搖瓶子。
-cut|v|切；剪|Cut the apple in half.|把蘋果切半。
-break|v|打破；弄壞|Don't break the window!|別打破窗戶！
-drop|v|掉落；放下|Don't drop my phone.|別摔了我的手機。
-throw|v|丟|Throw the ball to me.|把球丟給我。
-put|v|放|Put the cup on the table.|把杯子放桌上。
-hold|v|握住；舉行|Please hold this for me.|請幫我拿著這個。
-cover|v|覆蓋|Cover the food with a plate.|用盤子蓋住食物。
-fill|v|裝滿；填|Fill the glass with water.|把杯子裝滿水。
-tidy|adj|整齊的|Her desk is always tidy.|她的書桌總是整齊。
-quiet|adj|安靜的|Be quiet! The baby is sleeping.|安靜！寶寶在睡。
-noisy|adj|吵鬧的|My neighbors are noisy at night.|我鄰居晚上很吵。
-noise|n|噪音|What was that noise?|那是什麼聲音？
-dark|adj|黑暗的|It's dark in here.|這裡很暗。
-bright|adj|明亮的|The sun is very bright.|太陽很亮。
-safe|adj|安全的|You are safe at home.|你在家很安全。
-inside|prep|在…裡面|The cat is inside the box.|貓在盒子裡。
-outside|prep|在…外面|He waited outside the door.|他在門外等。
-corner|n|角落；轉角|There is a chair in the corner.|角落有張椅子。
-side|n|側；邊|Write on the other side.|寫在另一面。
-top|n|頂端|The cat is on top of the car.|貓在車頂。
-bottom|n|底部|Sign at the bottom of the page.|在頁面底部簽名。
-block|n|街區；積木|The school is one block away.|學校在一個街區外。
+home|n|家|I left my keys at home.|我把鑰匙忘在家。|🏡
+house|n|房子|Their house has a red door.|他們的房子有紅門。|🏠
+apartment|n|公寓|We live in a small apartment.|我們住在小公寓。|🏢🏠
+room|n|房間|My room is on the second floor.|我的房間在二樓。|s:room
+bedroom|n|臥室|My bedroom has two windows.|我的臥室有兩扇窗。|🛏️🌙
+bathroom|n|浴室|Who is in the bathroom?|誰在浴室裡？|🛁🚽
+restroom|n|洗手間|Excuse me, where is the restroom?|請問洗手間在哪？|🚻
+kitchen|n|廚房|Dad is cooking in the kitchen.|爸爸在廚房煮飯。|🍳🔪
+living room|n|客廳|The TV is in the living room.|電視在客廳。|🛋️📺
+dining room|n|飯廳|We eat in the dining room.|我們在飯廳吃飯。|🍽️🪑
+balcony|n|陽台|She grows flowers on the balcony.|她在陽台種花。|s:balcony
+garden|n|花園|There are roses in the garden.|花園裡有玫瑰。|🌷🏡
+yard|n|院子|The dog is in the yard.|狗在院子裡。|🌳🏠
+door|n|門|Please close the door.|請關門。|🚪
+window|n|窗戶|Open the window, please.|請打開窗戶。|🪟
+wall|n|牆壁|There is a map on the wall.|牆上有一張地圖。|🧱
+floor|n|地板；樓層|The floor is wet. Be careful.|地板濕，小心。|s:floor
+stairs|n|樓梯|He ran up the stairs.|他跑上樓梯。|s:stairs
+gate|n|大門|Wait for me at the school gate.|在校門口等我。|s:gate
+table|n|桌子|Dinner is on the table.|晚餐在桌上。|s:table
+desk|n|書桌|My desk is always clean.|我的書桌總是乾淨。|💻🪑
+chair|n|椅子|Sit on this chair.|坐這張椅子。|🪑
+seat|n|座位|Is this seat free?|這座位有人嗎？|💺
+bench|n|長椅|They sat on a bench in the park.|他們坐在公園長椅上。|s:bench
+sofa|n|沙發|The cat sleeps on the sofa.|貓睡在沙發上。|🛋️
+couch|n|長沙發|Dad fell asleep on the couch.|爸爸在長沙發上睡著。|🛋️🐈
+bed|n|床|Go to bed before eleven.|十一點前上床睡覺。|🛏️
+blanket|n|毯子|I need another blanket.|我需要另一條毯子。|s:blanket
+lamp|n|檯燈|Turn on the lamp, please.|請打開檯燈。|💡🛏️
+candle|n|蠟燭|We lit a candle in the dark.|我們在黑暗中點蠟燭。|🕯️
+drawer|n|抽屜|The pens are in the drawer.|筆在抽屜裡。|🗄️
+box|n|盒子；箱子|What's in the box?|盒子裡有什麼？|📦
+basket|n|籃子|The basket is full of eggs.|籃子裝滿蛋。|🧺
+package|n|包裹|A package came for you.|有你的包裹。|📦✉️
+key|n|鑰匙|I can't find my key.|我找不到鑰匙。|🔑
+clock|n|時鐘|The clock on the wall stopped.|牆上的時鐘停了。|🕒
+fan|n|電扇；粉絲|Turn on the fan. It's hot.|開電扇，好熱。|s:fan
+television=TV|n|電視|We bought a new television.|我們買了新電視。|📺
+radio|n|收音機|Grandpa listens to the radio.|爺爺聽收音機。|📻
+telephone=phone|n|電話|The telephone is ringing.|電話在響。|☎️
+cellphone|n|手機|Turn off your cellphone in class.|上課關手機。|📱
+refrigerator=fridge|n|冰箱|The milk is in the refrigerator.|牛奶在冰箱。|s:fridge
+machine|n|機器|The washing machine is broken.|洗衣機壞了。|⚙️
+camera|n|相機|He took photos with my camera.|他用我的相機拍照。|📷
+screen|n|螢幕|Don't sit close to the screen.|別坐離螢幕太近。|🖥️
+towel|n|毛巾|Dry your hair with a towel.|用毛巾擦乾頭髮。|s:towel
+comb|n|梳子|There is a comb in her bag.|她包包裡有把梳子。|s:comb
+mop|n|拖把|Clean the floor with a mop.|用拖把清潔地板。|🧹💦
+garbage|n|垃圾|Please take out the garbage.|請把垃圾拿出去。|🗑️
+trash|n|垃圾（美式）|Don't throw trash on the street.|別在街上丟垃圾。|🚮
+tool|n|工具|A phone is a useful tool.|手機是有用的工具。|🔧
+rope|n|繩子|Pull the rope hard!|用力拉繩子！|🪢
+glue|n|膠水|Fix the toy with glue.|用膠水修玩具。|s:glue
+bell|n|鐘；鈴|The bell rang at noon.|鐘在中午響。|🔔
+gift|n|禮物|This gift is for you.|這禮物給你。|🎁
+card|n|卡片|I made a card for Mom.|我做了卡片給媽媽。|🎂💌
+envelope|n|信封|Put the letter in the envelope.|把信放進信封。|📩
+stamp|n|郵票|You need a stamp for this letter.|這封信需要郵票。|s:stamp
+mail|n|郵件|Is there any mail today?|今天有郵件嗎？|📬
+newspaper|n|報紙|Grandpa reads the newspaper every morning.|爺爺每天早上看報紙。|📰
+news|n|新聞；消息|I have good news for you.|我有好消息告訴你。|🗞️
+photo|n|照片|This photo was taken in Hualien.|這張照片在花蓮拍的。|📸
+picture|n|圖畫；照片|She drew a picture of me.|她畫了一張我的圖。|🖼️
+pipe|n|管子|Water is coming from the pipe.|水從管子流出來。|s:pipe
+paint|v|油漆；繪畫|We will paint the wall white.|我們會把牆漆成白色。|🖌️
+build|v|建造|They plan to build a new house.|他們計劃蓋新房子。|🏗️
+fix|v|修理|Can you fix my bike?|你能修我的腳踏車嗎？|🛠️
+hang|v|懸掛|Hang your coat here.|把外套掛這裡。|
+keep|v|保持；保留|Keep your room clean.|保持房間乾淨。|
+open|v|打開|Can you open this bottle?|你能打開這瓶子嗎？|🔓
+close|v|關上|Close your books, please.|請闔上書。|🔒
+knock|v|敲|Please knock before you come in.|進來前請敲門。|✊🚪
+shake|v|搖動|Shake the bottle before you open it.|打開前搖一搖瓶子。|
+cut|v|切；剪|Cut the apple in half.|把蘋果切半。|✂️
+break|v|打破；弄壞|Don't break the window!|別打破窗戶！|🥚💥
+drop|v|掉落；放下|Don't drop my phone.|別摔了我的手機。|
+throw|v|丟|Throw the ball to me.|把球丟給我。|🤾
+put|v|放|Put the cup on the table.|把杯子放桌上。|
+hold|v|握住；舉行|Please hold this for me.|請幫我拿著這個。|
+cover|v|覆蓋|Cover the food with a plate.|用盤子蓋住食物。|
+fill|v|裝滿；填|Fill the glass with water.|把杯子裝滿水。|
+tidy|adj|整齊的|Her desk is always tidy.|她的書桌總是整齊。|
+quiet|adj|安靜的|Be quiet! The baby is sleeping.|安靜！寶寶在睡。|🤫
+noisy|adj|吵鬧的|My neighbors are noisy at night.|我鄰居晚上很吵。|📢
+noise|n|噪音|What was that noise?|那是什麼聲音？|🔊
+dark|adj|黑暗的|It's dark in here.|這裡很暗。|🌑
+bright|adj|明亮的|The sun is very bright.|太陽很亮。|🔆
+safe|adj|安全的|You are safe at home.|你在家很安全。|🛡️
+inside|prep|在…裡面|The cat is inside the box.|貓在盒子裡。|p:in
+outside|prep|在…外面|He waited outside the door.|他在門外等。|p:outside
+corner|n|角落；轉角|There is a chair in the corner.|角落有張椅子。|p:corner
+side|n|側；邊|Write on the other side.|寫在另一面。|
+top|n|頂端|The cat is on top of the car.|貓在車頂。|p:top
+bottom|n|底部|Sign at the bottom of the page.|在頁面底部簽名。|p:bottom
+block|n|街區；積木|The school is one block away.|學校在一個街區外。|s:block

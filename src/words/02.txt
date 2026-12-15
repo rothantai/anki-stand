@@ -1,110 +1,110 @@
-school|n|學校|I walk to school every day.|我每天走路上學。
-elementary school|n|小學|My sister goes to elementary school.|我妹妹在念小學。
-junior high school|n|國中|I study at a junior high school.|我就讀國中。
-senior high school|n|高中|My brother is in senior high school.|我哥哥在念高中。
-class|n|班級；課|Our class has thirty students.|我們班有三十個學生。
-classmate|n|同班同學|My classmate sits behind me.|我同學坐在我後面。
-classroom|n|教室|Please clean the classroom.|請打掃教室。
-student|n|學生|Every student has a locker.|每個學生都有置物櫃。
-teacher|n|老師|Our teacher is never angry.|我們老師從不生氣。
-teach|v|教|Can you teach me math?|你可以教我數學嗎？
-learn|v|學習|I want to learn Japanese.|我想學日文。
-study|v|讀書；研讀|I study in the library.|我在圖書館讀書。
-read|v|閱讀|I read a book every month.|我每個月讀一本書。
-write|v|寫|Please write your answer here.|請把答案寫在這裡。
-spell|v|拼字|How do you spell your name?|你的名字怎麼拼？
-practice|v|練習|We practice English every morning.|我們每天早上練習英文。
-repeat|v|重複|Please repeat after me.|請跟著我複誦。
-answer|n|答案|The answer is on page ten.|答案在第十頁。
-question|n|問題|May I ask a question?|我可以問一個問題嗎？
-ask|v|問；要求|You can ask your teacher.|你可以問老師。
-book|n|書|This book is about space.|這本書是關於太空的。
-notebook|n|筆記本|I left my notebook at home.|我把筆記本忘在家了。
-workbook|n|習作；練習簿|Open your workbook to page six.|打開習作第六頁。
-dictionary|n|字典|Look it up in the dictionary.|在字典裡查它。
-pen|n|原子筆|Can I borrow your pen?|可以借我你的原子筆嗎？
-pencil|n|鉛筆|Please write with a pencil.|請用鉛筆寫。
-eraser|n|橡皮擦|My eraser is too small.|我的橡皮擦太小了。
-ruler|n|尺|Draw the line with a ruler.|用尺畫線。
-marker|n|麥克筆|She drew it with a red marker.|她用紅色麥克筆畫的。
-chalk|n|粉筆|The teacher needs some white chalk.|老師需要一些白色粉筆。
-blackboard|n|黑板|Look at the blackboard, please.|請看黑板。
-paper|n|紙|I need a piece of paper.|我需要一張紙。
-page|n|頁|Turn to the next page.|翻到下一頁。
-lesson|n|課；課程|Today's lesson is very easy.|今天的課很簡單。
-course|n|課程|I took a cooking course.|我上了一門烹飪課。
-subject|n|科目；主題|English is my favorite subject.|英文是我最愛的科目。
-Chinese|n|中文；中國人|She speaks Chinese at home.|她在家說中文。
-English|n|英文|We have English on Monday.|我們週一有英文課。
-math=mathematics|n|數學|I am good at math.|我擅長數學。
-science|n|科學；自然科|We did a test in science class.|我們在自然課做了試驗。
-history|n|歷史|I like reading Taiwan's history.|我喜歡讀台灣歷史。
-art|n|藝術；美術|We draw in art class.|我們在美術課畫畫。
-PE=physical education|n|體育課|We played basketball in PE class.|我們在體育課打籃球。
-language|n|語言|English is a useful language.|英文是有用的語言。
-homework|n|回家作業|I finished my homework at nine.|我九點寫完作業。
-test|n|測驗|We have a math test tomorrow.|我們明天有數學測驗。
-quiz|n|小考|The quiz had ten questions.|那次小考有十題。
-grade|n|成績；年級|He got a good grade in art.|他美術拿到好成績。
-mistake|n|錯誤|Everyone makes a mistake sometimes.|每個人有時都會犯錯。
-error|n|錯誤（較正式）|There is an error on this page.|這頁有一個錯誤。
-correct|adj|正確的|Is this answer correct?|這個答案正確嗎？
-wrong|adj|錯的|You took the wrong bus.|你搭錯公車了。
-word|n|單字|I learned a new word today.|我今天學了一個新單字。
-sentence|n|句子|Make a sentence with this word.|用這個字造句。
-letter|n|信；字母|I got a letter from Japan.|我收到一封日本來的信。
-story|n|故事|Tell me a story, please.|請講個故事給我聽。
-example|n|例子|Can you give me an example?|可以給我一個例子嗎？
-topic|n|主題|The topic today is food.|今天的主題是食物。
-list|n|清單|Make a list of new words.|把新單字列成清單。
-item|n|項目；物品|Choose one item from the list.|從清單中選一個項目。
-note|n|筆記；便條|She left a note on my desk.|她在我桌上留了便條。
-report|n|報告|Our report is about dolphins.|我們的報告是關於海豚。
-program|n|節目；程式|This TV program is interesting.|這個電視節目很有趣。
-library|n|圖書館|The library is very quiet.|圖書館很安靜。
-office|n|辦公室|Go to the teachers' office.|去老師辦公室。
-playground|n|操場；遊樂場|Children are playing in the playground.|孩子們在遊樂場玩。
-gym|n|體育館；健身房|We play badminton in the gym.|我們在體育館打羽毛球。
-uniform|n|制服|We wear a uniform at school.|我們在學校穿制服。
-knowledge|n|知識|Books give us knowledge.|書給我們知識。
-level|n|程度；等級|This level is too hard.|這個等級太難了。
-rule|n|規則|This is a new school rule.|這是新的校規。
-computer|n|電腦|My computer is very slow.|我的電腦很慢。
-Internet=Net|n|網際網路|I found it on the Internet.|我在網路上找到的。
-e-mail|n|電子郵件|I will send you an e-mail.|我會寄電子郵件給你。
-download|v|下載|You can download the song here.|你可以在這裡下載那首歌。
-upload|v|上傳|Please upload your photos tonight.|請今晚上傳你的照片。
-know|v|知道；認識|I know the answer.|我知道答案。
-think|v|想；認為|I think you are right.|我認為你是對的。
-understand|v|了解|I don't understand this question.|我不了解這個問題。
-remember|v|記得|Do you remember me?|你記得我嗎？
-forget|v|忘記|Don't forget your lunch box.|別忘了你的便當盒。
-guess|v|猜|Can you guess my age?|你猜得到我的年紀嗎？
-explain|v|解釋|Can you explain it again?|你可以再解釋一次嗎？
-mean|v|意思是|What does this word mean?|這個字是什麼意思？
-say|v|說|What did he say to you?|他對你說了什麼？
-speak|v|說（語言）；講話|Can you speak English?|你會說英文嗎？
-talk|v|談話|Don't talk in the library.|別在圖書館聊天。
-tell|v|告訴|Please tell me the truth.|請告訴我實話。
-listen|v|聽（專心聽）|Please listen to the teacher.|請聽老師說。
-pass|v|通過；傳遞|I hope I pass the test.|希望我通過測驗。
-fail|v|失敗；不及格|Don't be afraid to fail.|別害怕失敗。
-cheat|v|作弊；欺騙|Never cheat on a test.|考試絕不要作弊。
-check|v|檢查|Please check your answers again.|請再檢查一次答案。
-circle|n|圓圈|Draw a circle on the paper.|在紙上畫一個圓圈。
-blank|n|空格|Fill in the blank, please.|請填入空格。
-copy|v|抄寫；複製|Please copy these words.|請抄寫這些字。
-paste|v|貼上|Copy the words and paste them here.|複製這些字並貼在這裡。
-define|v|下定義|Can you define this word?|你能定義這個字嗎？
-idea|n|主意；想法|That's a great idea!|那是個好主意！
-problem|n|問題；難題|We have a big problem.|我們遇到大難題。
-reason|n|理由|Tell me the reason.|告訴我理由。
-smart|adj|聰明的|The smart girl reads a lot.|那個聰明的女孩讀很多書。
-stupid|adj|愚蠢的|It was a stupid mistake.|那是個愚蠢的錯誤。
-hard-working|adj|努力的；勤勞的|He is a hard-working student.|他是個努力的學生。
-excellent|adj|優秀的；極好的|Your English is excellent.|你的英文非常優秀。
-difficult|adj|困難的|The last question was difficult.|最後一題很困難。
-easy|adj|容易的|The quiz was easy for me.|小考對我來說很容易。
-angle|n|角度|This angle is 90 degrees.|這個角度是90度。
-dot|n|點|Put a dot over the "i."|在 i 上面加一點。
-file|n|檔案|I can't open this file.|我打不開這個檔案。
+school|n|學校|I walk to school every day.|我每天走路上學。|🏫
+elementary school|n|小學|My sister goes to elementary school.|我妹妹在念小學。|🏫🎒
+junior high school|n|國中|I study at a junior high school.|我就讀國中。|
+senior high school|n|高中|My brother is in senior high school.|我哥哥在念高中。|
+class|n|班級；課|Our class has thirty students.|我們班有三十個學生。|🧑‍🏫👥
+classmate|n|同班同學|My classmate sits behind me.|我同學坐在我後面。|
+classroom|n|教室|Please clean the classroom.|請打掃教室。|🏫🪑
+student|n|學生|Every student has a locker.|每個學生都有置物櫃。|🧑‍🎓
+teacher|n|老師|Our teacher is never angry.|我們老師從不生氣。|🧑‍🏫
+teach|v|教|Can you teach me math?|你可以教我數學嗎？|🧑‍🏫💬
+learn|v|學習|I want to learn Japanese.|我想學日文。|🧠📖
+study|v|讀書；研讀|I study in the library.|我在圖書館讀書。|📖
+read|v|閱讀|I read a book every month.|我每個月讀一本書。|👀📖
+write|v|寫|Please write your answer here.|請把答案寫在這裡。|✍️📝
+spell|v|拼字|How do you spell your name?|你的名字怎麼拼？|🔤
+practice|v|練習|We practice English every morning.|我們每天早上練習英文。|
+repeat|v|重複|Please repeat after me.|請跟著我複誦。|🔁
+answer|n|答案|The answer is on page ten.|答案在第十頁。|🅰️
+question|n|問題|May I ask a question?|我可以問一個問題嗎？|❓
+ask|v|問；要求|You can ask your teacher.|你可以問老師。|🙋❓
+book|n|書|This book is about space.|這本書是關於太空的。|📕
+notebook|n|筆記本|I left my notebook at home.|我把筆記本忘在家了。|📓
+workbook|n|習作；練習簿|Open your workbook to page six.|打開習作第六頁。|📝
+dictionary|n|字典|Look it up in the dictionary.|在字典裡查它。|📚🔍
+pen|n|原子筆|Can I borrow your pen?|可以借我你的原子筆嗎？|🖊️
+pencil|n|鉛筆|Please write with a pencil.|請用鉛筆寫。|✏️
+eraser|n|橡皮擦|My eraser is too small.|我的橡皮擦太小了。|s:eraser
+ruler|n|尺|Draw the line with a ruler.|用尺畫線。|📏
+marker|n|麥克筆|She drew it with a red marker.|她用紅色麥克筆畫的。|🖍️
+chalk|n|粉筆|The teacher needs some white chalk.|老師需要一些白色粉筆。|s:chalk
+blackboard|n|黑板|Look at the blackboard, please.|請看黑板。|s:board
+paper|n|紙|I need a piece of paper.|我需要一張紙。|📄
+page|n|頁|Turn to the next page.|翻到下一頁。|📃
+lesson|n|課；課程|Today's lesson is very easy.|今天的課很簡單。|
+course|n|課程|I took a cooking course.|我上了一門烹飪課。|
+subject|n|科目；主題|English is my favorite subject.|英文是我最愛的科目。|
+Chinese|n|中文；中國人|She speaks Chinese at home.|她在家說中文。|t:中
+English|n|英文|We have English on Monday.|我們週一有英文課。|t:EN
+math=mathematics|n|數學|I am good at math.|我擅長數學。|🧮
+science|n|科學；自然科|We did a test in science class.|我們在自然課做了試驗。|🔬
+history|n|歷史|I like reading Taiwan's history.|我喜歡讀台灣歷史。|🏺
+art|n|藝術；美術|We draw in art class.|我們在美術課畫畫。|🎨
+PE=physical education|n|體育課|We played basketball in PE class.|我們在體育課打籃球。|🏃🏫
+language|n|語言|English is a useful language.|英文是有用的語言。|🌐💬
+homework|n|回家作業|I finished my homework at nine.|我九點寫完作業。|📝🏠
+test|n|測驗|We have a math test tomorrow.|我們明天有數學測驗。|💯
+quiz|n|小考|The quiz had ten questions.|那次小考有十題。|📝❓
+grade|n|成績；年級|He got a good grade in art.|他美術拿到好成績。|📊
+mistake|n|錯誤|Everyone makes a mistake sometimes.|每個人有時都會犯錯。|❌
+error|n|錯誤（較正式）|There is an error on this page.|這頁有一個錯誤。|⚠️
+correct|adj|正確的|Is this answer correct?|這個答案正確嗎？|✅
+wrong|adj|錯的|You took the wrong bus.|你搭錯公車了。|🙅❌
+word|n|單字|I learned a new word today.|我今天學了一個新單字。|t:abc
+sentence|n|句子|Make a sentence with this word.|用這個字造句。|
+letter|n|信；字母|I got a letter from Japan.|我收到一封日本來的信。|✉️
+story|n|故事|Tell me a story, please.|請講個故事給我聽。|📖🐉
+example|n|例子|Can you give me an example?|可以給我一個例子嗎？|
+topic|n|主題|The topic today is food.|今天的主題是食物。|
+list|n|清單|Make a list of new words.|把新單字列成清單。|📋
+item|n|項目；物品|Choose one item from the list.|從清單中選一個項目。|
+note|n|筆記；便條|She left a note on my desk.|她在我桌上留了便條。|🗒️
+report|n|報告|Our report is about dolphins.|我們的報告是關於海豚。|📑
+program|n|節目；程式|This TV program is interesting.|這個電視節目很有趣。|
+library|n|圖書館|The library is very quiet.|圖書館很安靜。|📚🤫
+office|n|辦公室|Go to the teachers' office.|去老師辦公室。|🏢💼
+playground|n|操場；遊樂場|Children are playing in the playground.|孩子們在遊樂場玩。|s:playground
+gym|n|體育館；健身房|We play badminton in the gym.|我們在體育館打羽毛球。|🏋️
+uniform|n|制服|We wear a uniform at school.|我們在學校穿制服。|
+knowledge|n|知識|Books give us knowledge.|書給我們知識。|🧠
+level|n|程度；等級|This level is too hard.|這個等級太難了。|📶
+rule|n|規則|This is a new school rule.|這是新的校規。|📜
+computer|n|電腦|My computer is very slow.|我的電腦很慢。|💻
+Internet=Net|n|網際網路|I found it on the Internet.|我在網路上找到的。|🌐
+e-mail|n|電子郵件|I will send you an e-mail.|我會寄電子郵件給你。|📧
+download|v|下載|You can download the song here.|你可以在這裡下載那首歌。|📥
+upload|v|上傳|Please upload your photos tonight.|請今晚上傳你的照片。|📤
+know|v|知道；認識|I know the answer.|我知道答案。|
+think|v|想；認為|I think you are right.|我認為你是對的。|🤔
+understand|v|了解|I don't understand this question.|我不了解這個問題。|
+remember|v|記得|Do you remember me?|你記得我嗎？|🧠📌
+forget|v|忘記|Don't forget your lunch box.|別忘了你的便當盒。|
+guess|v|猜|Can you guess my age?|你猜得到我的年紀嗎？|🎲
+explain|v|解釋|Can you explain it again?|你可以再解釋一次嗎？|
+mean|v|意思是|What does this word mean?|這個字是什麼意思？|
+say|v|說|What did he say to you?|他對你說了什麼？|💬
+speak|v|說（語言）；講話|Can you speak English?|你會說英文嗎？|🗣️
+talk|v|談話|Don't talk in the library.|別在圖書館聊天。|💬💬
+tell|v|告訴|Please tell me the truth.|請告訴我實話。|
+listen|v|聽（專心聽）|Please listen to the teacher.|請聽老師說。|🎧
+pass|v|通過；傳遞|I hope I pass the test.|希望我通過測驗。|
+fail|v|失敗；不及格|Don't be afraid to fail.|別害怕失敗。|📉
+cheat|v|作弊；欺騙|Never cheat on a test.|考試絕不要作弊。|👀📝
+check|v|檢查|Please check your answers again.|請再檢查一次答案。|☑️
+circle|n|圓圈|Draw a circle on the paper.|在紙上畫一個圓圈。|s:circle
+blank|n|空格|Fill in the blank, please.|請填入空格。|s:blank
+copy|v|抄寫；複製|Please copy these words.|請抄寫這些字。|📄📄
+paste|v|貼上|Copy the words and paste them here.|複製這些字並貼在這裡。|
+define|v|下定義|Can you define this word?|你能定義這個字嗎？|
+idea|n|主意；想法|That's a great idea!|那是個好主意！|💡
+problem|n|問題；難題|We have a big problem.|我們遇到大難題。|🧩
+reason|n|理由|Tell me the reason.|告訴我理由。|
+smart|adj|聰明的|The smart girl reads a lot.|那個聰明的女孩讀很多書。|🤓
+stupid|adj|愚蠢的|It was a stupid mistake.|那是個愚蠢的錯誤。|
+hard-working|adj|努力的；勤勞的|He is a hard-working student.|他是個努力的學生。|💪📚
+excellent|adj|優秀的；極好的|Your English is excellent.|你的英文非常優秀。|🏅
+difficult|adj|困難的|The last question was difficult.|最後一題很困難。|
+easy|adj|容易的|The quiz was easy for me.|小考對我來說很容易。|
+angle|n|角度|This angle is 90 degrees.|這個角度是90度。|📐
+dot|n|點|Put a dot over the "i."|在 i 上面加一點。|s:dot
+file|n|檔案|I can't open this file.|我打不開這個檔案。|📁

@@ -1,137 +1,137 @@
-zero|num|零|Ten minus ten is zero.|十減十是零。
-one|num|一|I only have one brother.|我只有一個兄弟。
-two|num|二|She has two cats at home.|她家有兩隻貓。
-three|num|三|I eat three meals a day.|我一天吃三餐。
-four|num|四|A dog has four legs.|狗有四條腿。
-five|num|五|One hand has five fingers.|一隻手有五根手指。
-six|num|六|I get up at six.|我六點起床。
-seven|num|七|A week has seven days.|一週有七天。
-eight|num|八|School starts at eight.|學校八點開始。
-nine|num|九|The shop opens at nine.|商店九點開。
-ten|num|十|Count from one to ten.|從一數到十。
-eleven|num|十一|I go to bed at eleven.|我十一點睡覺。
-twelve|num|十二|A year has twelve months.|一年有十二個月。
-thirteen|num|十三|My sister is thirteen years old.|我妹妹十三歲。
-fourteen|num|十四|I was fourteen last year.|我去年十四歲。
-fifteen|num|十五|Wait for fifteen minutes.|等十五分鐘。
-sixteen|num|十六|There are sixteen girls in my class.|我班上有十六個女生。
-seventeen|num|十七|My brother is seventeen.|我哥哥十七歲。
-eighteen|num|十八|You can drive at eighteen.|你十八歲可以開車。
-nineteen|num|十九|She left home at nineteen.|她十九歲離家。
-twenty|num|二十|Twenty students passed the test.|二十個學生通過測驗。
-thirty|num|三十|It takes thirty minutes by bus.|搭公車要三十分鐘。
-forty|num|四十|My father is forty years old.|我父親四十歲。
-fifty|num|五十|The ticket is fifty dollars.|票價五十元。
-sixty|num|六十|An hour has sixty minutes.|一小時有六十分鐘。
-seventy|num|七十|My grandma is seventy this year.|我奶奶今年七十歲。
-eighty|num|八十|I got eighty on the quiz.|我小考得八十分。
-ninety|num|九十|He got ninety points in math.|他數學得九十分。
-hundred|num|百|This book is one hundred pages long.|這本書有一百頁。
-thousand|num|千|The bag costs one thousand dollars.|這包包要一千元。
-million|num|百萬|Two million people live here.|兩百萬人住在這裡。
-second|adj|第二的|This is my second time here.|這是我第二次來。
-first|adj|第一的|Today is my first day of school.|今天是我上學第一天。
-third|adj|第三的|He was third in the race.|他賽跑第三名。
-last|adj|最後的；上一個的|December is the last month.|十二月是最後一個月。
-next|adj|下一個的|See you next week.|下週見。
-number|n|數字；號碼|What's your phone number?|你的電話號碼是幾號？
-count|v|數|Can you count to one hundred?|你會數到一百嗎？
-half|n|一半|I ate half of the pizza.|我吃了半個披薩。
-quarter|n|四分之一；一刻鐘|It's a quarter past ten.|現在十點十五分。
-total|n|總數|The total is five hundred dollars.|總數是五百元。
-Monday|n|星期一|Monday comes after Sunday.|星期一在星期日之後。
-Tuesday|n|星期二|The day after Monday is Tuesday.|星期一的隔天是星期二。
-Wednesday|n|星期三|We have no class on Wednesday afternoon.|星期三下午我們沒課。
-Thursday|n|星期四|The test is on Thursday.|測驗在星期四。
-Friday|n|星期五|I'm always happy on Friday.|我星期五總是很開心。
-Saturday|n|星期六|We sleep late on Saturday.|我們星期六睡很晚。
-Sunday|n|星期日|The family goes hiking on Sunday.|那家人星期日去健行。
-January|n|一月|January is the first month.|一月是第一個月。
-February|n|二月|February has only 28 days.|二月只有28天。
-March|n|三月|The trees turn green in March.|三月樹木變綠。
-April|n|四月|It rains a lot in April.|四月常下雨。
-May|n|五月|Mother's Day is in May.|母親節在五月。
-June|n|六月|We finish school in June.|我們六月畢業。
-July|n|七月|July is hot in Taiwan.|台灣七月很熱。
-August|n|八月|Father's Day is in August here.|這裡父親節在八月。
-September|n|九月|School starts in September.|學校九月開學。
-October|n|十月|Halloween is in October.|萬聖節在十月。
-November|n|十一月|November comes before December.|十一月在十二月之前。
-December|n|十二月|Christmas is in December.|聖誕節在十二月。
-spring|n|春天|Flowers grow in spring.|花在春天生長。
-summer|n|夏天|I swim every day in summer.|我夏天每天游泳。
-autumn=fall|n|秋天|Leaves turn red in autumn.|葉子秋天變紅。
-winter|n|冬天|It snows there in winter.|那裡冬天下雪。
-season|n|季節|Which season do you like?|你喜歡哪個季節？
-time|n|時間|What time is it now?|現在幾點？
-day|n|天；白天|It was a long day.|那是漫長的一天。
-week|n|週|I exercise three times a week.|我一週運動三次。
-month|n|月|I will be back next month.|我下個月回來。
-year|n|年|This year is almost over.|今年快結束了。
-hour|n|小時|I waited for an hour.|我等了一小時。
-minute|n|分鐘|Give me one minute.|給我一分鐘。
-moment|n|片刻；時刻|Please wait a moment.|請等一下。
-date|n|日期；約會|What's the date today?|今天幾月幾號？
-morning|n|早上|Good morning, everyone.|大家早安。
-noon|n|中午|The sun is high at noon.|中午太陽很高。
-afternoon|n|下午|I took a nap this afternoon.|我今天下午睡了午覺。
-evening|n|傍晚；晚上|We walk the dog in the evening.|我們傍晚遛狗。
-night|n|夜晚|I can't sleep at night.|我晚上睡不著。
-a.m.|adv|上午|The train leaves at 8 a.m.|火車上午八點開。
-p.m.|adv|下午|The party starts at 7 p.m.|派對下午七點開始。
-o'clock|adv|…點鐘|It's three o'clock now.|現在三點鐘。
-today|adv|今天|What day is it today?|今天星期幾？
-tonight|adv|今晚|Are you free tonight?|你今晚有空嗎？
-tomorrow|adv|明天|See you tomorrow!|明天見！
-yesterday|adv|昨天|It was raining yesterday.|昨天在下雨。
-now|adv|現在|I have to go now.|我現在得走了。
-future|n|未來|What will you do in the future?|你未來要做什麼？
-past|n|過去|Don't think about the past.|別想過去的事。
-early|adv|早地|I got up early today.|我今天早起。
-late|adj|遲到的；晚的|Sorry, I'm late.|抱歉，我遲到了。
-later|adv|稍後|I'll call you later.|我稍後打給你。
-soon|adv|很快；不久|Dinner will be ready soon.|晚餐很快就好。
-ago|adv|…以前|I met him two years ago.|我兩年前認識他。
-already|adv|已經|I have already finished my homework.|我已經寫完作業。
-yet|adv|尚未；已經（疑問）|I'm not ready yet.|我還沒準備好。
-still|adv|仍然|Are you still angry?|你還在生氣嗎？
-always|adv|總是|He is always on time.|他總是準時。
-usually|adv|通常|I usually walk to school.|我通常走路上學。
-often|adv|常常|How often do you exercise?|你多常運動？
-sometimes|adv|有時候|My dog sometimes sleeps on my bed.|我的狗有時睡我床上。
-seldom|adv|很少|He seldom eats breakfast.|他很少吃早餐。
-never|adv|從不|She never eats fish.|她從不吃魚。
-ever|adv|曾經|Have you ever seen snow?|你曾看過雪嗎？
-once|adv|一次；曾經|I've been there once.|我去過那裡一次。
-twice|adv|兩次|I called you twice.|我打給你兩次。
-again|adv|再一次|Please say it again.|請再說一次。
-before|prep|在…之前|Wash your hands before dinner.|晚餐前洗手。
-after|prep|在…之後|Let's talk after class.|我們下課後聊。
-during|prep|在…期間|He slept during the movie.|他看電影時睡著了。
-since|prep|自從|I've lived here since 2015.|我從2015年起住這裡。
-until|prep|直到|The shop is open until ten.|店開到十點。
-when|adv|什麼時候；當…時|I don't know when he left.|我不知道他何時離開。
-while|conj|當…的時候|He sang while he was cooking.|他煮飯時唱歌。
-a few|phr|幾個（可數）|I have a few questions.|我有幾個問題。
-a little|phr|一點點（不可數）|I can speak a little English.|我會說一點英文。
-a lot|phr|很多；非常|Thanks a lot!|非常感謝！
-all|adj|全部的|All the students are here.|全部學生都在。
-both|adj|兩者都|Both my parents are teachers.|我父母兩人都是老師。
-each|adj|每一個（個別）|Each student has a book.|每個學生有一本書。
-every|adj|每一個|I run every morning.|我每天早上跑步。
-few|adj|很少的（可數）|Few people know this place.|很少人知道這地方。
-little|adj|小的；很少的|The little girl is crying.|小女孩在哭。
-less|adj|較少的|You should eat less sugar.|你該少吃糖。
-least|adj|最少的|He has the least money.|他的錢最少。
-many|adj|許多的（可數）|How many books do you have?|你有幾本書？
-much|adj|許多的（不可數）|We don't have much time.|我們時間不多。
-more|adj|更多的|I need more time.|我需要更多時間。
-most|adj|大多數的；最多的|Most students like music.|大多數學生喜歡音樂。
-several|adj|數個的|I've seen it several times.|我看過好幾次。
-some|adj|一些|I need some help.|我需要一些幫忙。
-any|adj|任何的|Do you have any questions?|你有任何問題嗎？
-inch|n|英寸|The bug is one inch long.|那隻蟲一英寸長。
-centimeter|n|公分|One centimeter is very short.|一公分很短。
-gram|n|公克|One gram of gold is expensive.|一公克黃金很貴。
-kilogram|n|公斤|I bought one kilogram of rice.|我買了一公斤米。
-pound|n|磅；英鎊|I need one pound of beef.|我需要一磅牛肉。
+zero|num|零|Ten minus ten is zero.|十減十是零。|n:0
+one|num|一|I only have one brother.|我只有一個兄弟。|n:1
+two|num|二|She has two cats at home.|她家有兩隻貓。|n:2
+three|num|三|I eat three meals a day.|我一天吃三餐。|n:3
+four|num|四|A dog has four legs.|狗有四條腿。|n:4
+five|num|五|One hand has five fingers.|一隻手有五根手指。|n:5
+six|num|六|I get up at six.|我六點起床。|n:6
+seven|num|七|A week has seven days.|一週有七天。|n:7
+eight|num|八|School starts at eight.|學校八點開始。|n:8
+nine|num|九|The shop opens at nine.|商店九點開。|n:9
+ten|num|十|Count from one to ten.|從一數到十。|n:10
+eleven|num|十一|I go to bed at eleven.|我十一點睡覺。|n:11
+twelve|num|十二|A year has twelve months.|一年有十二個月。|n:12
+thirteen|num|十三|My sister is thirteen years old.|我妹妹十三歲。|n:13
+fourteen|num|十四|I was fourteen last year.|我去年十四歲。|n:14
+fifteen|num|十五|Wait for fifteen minutes.|等十五分鐘。|n:15
+sixteen|num|十六|There are sixteen girls in my class.|我班上有十六個女生。|n:16
+seventeen|num|十七|My brother is seventeen.|我哥哥十七歲。|n:17
+eighteen|num|十八|You can drive at eighteen.|你十八歲可以開車。|n:18
+nineteen|num|十九|She left home at nineteen.|她十九歲離家。|n:19
+twenty|num|二十|Twenty students passed the test.|二十個學生通過測驗。|n:20
+thirty|num|三十|It takes thirty minutes by bus.|搭公車要三十分鐘。|n:30
+forty|num|四十|My father is forty years old.|我父親四十歲。|n:40
+fifty|num|五十|The ticket is fifty dollars.|票價五十元。|n:50
+sixty|num|六十|An hour has sixty minutes.|一小時有六十分鐘。|n:60
+seventy|num|七十|My grandma is seventy this year.|我奶奶今年七十歲。|n:70
+eighty|num|八十|I got eighty on the quiz.|我小考得八十分。|n:80
+ninety|num|九十|He got ninety points in math.|他數學得九十分。|n:90
+hundred|num|百|This book is one hundred pages long.|這本書有一百頁。|n:100
+thousand|num|千|The bag costs one thousand dollars.|這包包要一千元。|n:1000
+million|num|百萬|Two million people live here.|兩百萬人住在這裡。|n:百萬
+second|adj|第二的|This is my second time here.|這是我第二次來。|🥈
+first|adj|第一的|Today is my first day of school.|今天是我上學第一天。|🥇
+third|adj|第三的|He was third in the race.|他賽跑第三名。|🥉
+last|adj|最後的；上一個的|December is the last month.|十二月是最後一個月。|
+next|adj|下一個的|See you next week.|下週見。|⏭️
+number|n|數字；號碼|What's your phone number?|你的電話號碼是幾號？|🔢
+count|v|數|Can you count to one hundred?|你會數到一百嗎？|🔢👆
+half|n|一半|I ate half of the pizza.|我吃了半個披薩。|n:½
+quarter|n|四分之一；一刻鐘|It's a quarter past ten.|現在十點十五分。|n:¼
+total|n|總數|The total is five hundred dollars.|總數是五百元。|
+Monday|n|星期一|Monday comes after Sunday.|星期一在星期日之後。|k:週一
+Tuesday|n|星期二|The day after Monday is Tuesday.|星期一的隔天是星期二。|k:週二
+Wednesday|n|星期三|We have no class on Wednesday afternoon.|星期三下午我們沒課。|k:週三
+Thursday|n|星期四|The test is on Thursday.|測驗在星期四。|k:週四
+Friday|n|星期五|I'm always happy on Friday.|我星期五總是很開心。|k:週五
+Saturday|n|星期六|We sleep late on Saturday.|我們星期六睡很晚。|k:週六
+Sunday|n|星期日|The family goes hiking on Sunday.|那家人星期日去健行。|k:週日
+January|n|一月|January is the first month.|一月是第一個月。|k:1月
+February|n|二月|February has only 28 days.|二月只有28天。|k:2月
+March|n|三月|The trees turn green in March.|三月樹木變綠。|k:3月
+April|n|四月|It rains a lot in April.|四月常下雨。|k:4月
+May|n|五月|Mother's Day is in May.|母親節在五月。|k:5月
+June|n|六月|We finish school in June.|我們六月畢業。|k:6月
+July|n|七月|July is hot in Taiwan.|台灣七月很熱。|k:7月
+August|n|八月|Father's Day is in August here.|這裡父親節在八月。|k:8月
+September|n|九月|School starts in September.|學校九月開學。|k:9月
+October|n|十月|Halloween is in October.|萬聖節在十月。|k:10月
+November|n|十一月|November comes before December.|十一月在十二月之前。|k:11月
+December|n|十二月|Christmas is in December.|聖誕節在十二月。|k:12月
+spring|n|春天|Flowers grow in spring.|花在春天生長。|🌷
+summer|n|夏天|I swim every day in summer.|我夏天每天游泳。|☀️🍉
+autumn=fall|n|秋天|Leaves turn red in autumn.|葉子秋天變紅。|🍁
+winter|n|冬天|It snows there in winter.|那裡冬天下雪。|⛄
+season|n|季節|Which season do you like?|你喜歡哪個季節？|🌸🍁
+time|n|時間|What time is it now?|現在幾點？|⌚
+day|n|天；白天|It was a long day.|那是漫長的一天。|📅
+week|n|週|I exercise three times a week.|我一週運動三次。|k:7天
+month|n|月|I will be back next month.|我下個月回來。|k:30天
+year|n|年|This year is almost over.|今年快結束了。|k:365
+hour|n|小時|I waited for an hour.|我等了一小時。|🕐
+minute|n|分鐘|Give me one minute.|給我一分鐘。|⏱️
+moment|n|片刻；時刻|Please wait a moment.|請等一下。|
+date|n|日期；約會|What's the date today?|今天幾月幾號？|📆
+morning|n|早上|Good morning, everyone.|大家早安。|🌄
+noon|n|中午|The sun is high at noon.|中午太陽很高。|🕛
+afternoon|n|下午|I took a nap this afternoon.|我今天下午睡了午覺。|🌇
+evening|n|傍晚；晚上|We walk the dog in the evening.|我們傍晚遛狗。|🌆
+night|n|夜晚|I can't sleep at night.|我晚上睡不著。|🌃
+a.m.|adv|上午|The train leaves at 8 a.m.|火車上午八點開。|t:AM
+p.m.|adv|下午|The party starts at 7 p.m.|派對下午七點開始。|t:PM
+o'clock|adv|…點鐘|It's three o'clock now.|現在三點鐘。|🕔
+today|adv|今天|What day is it today?|今天星期幾？|k:今天
+tonight|adv|今晚|Are you free tonight?|你今晚有空嗎？|k:今晚
+tomorrow|adv|明天|See you tomorrow!|明天見！|k:明天
+yesterday|adv|昨天|It was raining yesterday.|昨天在下雨。|k:昨天
+now|adv|現在|I have to go now.|我現在得走了。|
+future|n|未來|What will you do in the future?|你未來要做什麼？|
+past|n|過去|Don't think about the past.|別想過去的事。|
+early|adv|早地|I got up early today.|我今天早起。|🐓
+late|adj|遲到的；晚的|Sorry, I'm late.|抱歉，我遲到了。|
+later|adv|稍後|I'll call you later.|我稍後打給你。|
+soon|adv|很快；不久|Dinner will be ready soon.|晚餐很快就好。|
+ago|adv|…以前|I met him two years ago.|我兩年前認識他。|
+already|adv|已經|I have already finished my homework.|我已經寫完作業。|
+yet|adv|尚未；已經（疑問）|I'm not ready yet.|我還沒準備好。|
+still|adv|仍然|Are you still angry?|你還在生氣嗎？|
+always|adv|總是|He is always on time.|他總是準時。|
+usually|adv|通常|I usually walk to school.|我通常走路上學。|
+often|adv|常常|How often do you exercise?|你多常運動？|
+sometimes|adv|有時候|My dog sometimes sleeps on my bed.|我的狗有時睡我床上。|
+seldom|adv|很少|He seldom eats breakfast.|他很少吃早餐。|
+never|adv|從不|She never eats fish.|她從不吃魚。|
+ever|adv|曾經|Have you ever seen snow?|你曾看過雪嗎？|
+once|adv|一次；曾經|I've been there once.|我去過那裡一次。|n:×1
+twice|adv|兩次|I called you twice.|我打給你兩次。|n:×2
+again|adv|再一次|Please say it again.|請再說一次。|
+before|prep|在…之前|Wash your hands before dinner.|晚餐前洗手。|
+after|prep|在…之後|Let's talk after class.|我們下課後聊。|
+during|prep|在…期間|He slept during the movie.|他看電影時睡著了。|
+since|prep|自從|I've lived here since 2015.|我從2015年起住這裡。|
+until|prep|直到|The shop is open until ten.|店開到十點。|
+when|adv|什麼時候；當…時|I don't know when he left.|我不知道他何時離開。|
+while|conj|當…的時候|He sang while he was cooking.|他煮飯時唱歌。|
+a few|phr|幾個（可數）|I have a few questions.|我有幾個問題。|
+a little|phr|一點點（不可數）|I can speak a little English.|我會說一點英文。|
+a lot|phr|很多；非常|Thanks a lot!|非常感謝！|
+all|adj|全部的|All the students are here.|全部學生都在。|
+both|adj|兩者都|Both my parents are teachers.|我父母兩人都是老師。|
+each|adj|每一個（個別）|Each student has a book.|每個學生有一本書。|
+every|adj|每一個|I run every morning.|我每天早上跑步。|
+few|adj|很少的（可數）|Few people know this place.|很少人知道這地方。|
+little|adj|小的；很少的|The little girl is crying.|小女孩在哭。|
+less|adj|較少的|You should eat less sugar.|你該少吃糖。|
+least|adj|最少的|He has the least money.|他的錢最少。|
+many|adj|許多的（可數）|How many books do you have?|你有幾本書？|
+much|adj|許多的（不可數）|We don't have much time.|我們時間不多。|
+more|adj|更多的|I need more time.|我需要更多時間。|
+most|adj|大多數的；最多的|Most students like music.|大多數學生喜歡音樂。|
+several|adj|數個的|I've seen it several times.|我看過好幾次。|
+some|adj|一些|I need some help.|我需要一些幫忙。|
+any|adj|任何的|Do you have any questions?|你有任何問題嗎？|
+inch|n|英寸|The bug is one inch long.|那隻蟲一英寸長。|t:in
+centimeter|n|公分|One centimeter is very short.|一公分很短。|t:cm
+gram|n|公克|One gram of gold is expensive.|一公克黃金很貴。|t:g
+kilogram|n|公斤|I bought one kilogram of rice.|我買了一公斤米。|t:kg
+pound|n|磅；英鎊|I need one pound of beef.|我需要一磅牛肉。|t:lb

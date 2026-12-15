@@ -1,102 +1,102 @@
-baby|n|嬰兒；寶寶|The baby is sleeping now.|寶寶現在在睡覺。
-boy|n|男孩|That boy runs very fast.|那個男孩跑得很快。
-child|n|小孩|Every child needs love.|每個小孩都需要愛。
-girl|n|女孩|The girl is reading a comic.|那個女孩在看漫畫。
-giant|n|巨人|The giant lives on a mountain.|那個巨人住在山上。
-guy|n|傢伙；男生|He is a nice guy.|他是個不錯的傢伙。
-kid|n|小孩（口語）|The kid wants a new toy.|那小孩想要新玩具。
-king|n|國王|The king lives in a castle.|國王住在城堡裡。
-queen|n|女王；皇后|The queen wears a red dress.|女王穿著紅色洋裝。
-man|n|男人|The man is my teacher.|那個男人是我的老師。
-woman|n|女人|The woman sells flowers.|那個女人在賣花。
-person|n|人（單數）|She is a happy person.|她是個快樂的人。
-people|n|人們|Many people like music.|很多人喜歡音樂。
-teenager|n|青少年|The teenager plays online games.|那個青少年玩線上遊戲。
-neighbor|n|鄰居|Our neighbor has three dogs.|我們的鄰居有三隻狗。
-visitor|n|訪客；遊客|A visitor is at the door.|有位訪客在門口。
-stranger|n|陌生人|Don't talk to that stranger.|別跟那個陌生人說話。
-friend|n|朋友|My best friend moved away.|我最好的朋友搬走了。
-husband|n|丈夫|Her husband cooks every night.|她丈夫每晚煮飯。
-wife|n|妻子|His wife is a singer.|他的妻子是歌手。
-father=dad, daddy|n|父親|My father drives a truck.|我父親開卡車。
-mother=mom, mommy|n|母親|My mother gets up early.|我母親很早起。
-parent|n|父親或母親；家長|A parent came to our class.|一位家長來到我們班。
-brother|n|兄弟|My brother is taller than me.|我哥哥比我高。
-sister|n|姊妹|My sister loves pandas.|我妹妹很愛貓熊。
-son|n|兒子|Their son is in college.|他們的兒子在念大學。
-daughter|n|女兒|Her daughter is five years old.|她女兒五歲。
-grandfather=grandpa|n|祖父；外公|My grandfather tells good stories.|我爺爺很會講故事。
-grandmother=grandma|n|祖母；外婆|My grandmother grows vegetables.|我奶奶種菜。
-aunt|n|阿姨；姑姑|My aunt lives in Tainan.|我阿姨住在台南。
-uncle|n|叔叔；舅舅|My uncle fixes old cars.|我叔叔修理舊車。
-cousin|n|堂（表）兄弟姊妹|My cousin is my age.|我表哥跟我同年。
-family|n|家庭；家人|My family eats dinner together.|我們一家人一起吃晚餐。
-relative|n|親戚|We visited a relative on Sunday.|我們週日拜訪了一位親戚。
-ghost|n|鬼|He saw a ghost last night.|他昨晚看到鬼。
-god|n|神|They pray to the sea god.|他們向海神祈禱。
-actor|n|男演員|The actor is in a new movie.|那位男演員演了新電影。
-actress|n|女演員|The actress won a big prize.|那位女演員贏得大獎。
-boss|n|老闆|My boss gave me a day off.|老闆讓我放一天假。
-businessman|n|商人（男）|The businessman flies to Japan often.|那位商人常飛日本。
-clerk|n|店員；職員|The clerk helped me find it.|店員幫我找到它。
-driver|n|司機|The bus driver is friendly.|公車司機很友善。
-engineer|n|工程師|The engineer made a robot.|那位工程師做了機器人。
-farmer|n|農夫|The farmer has ten cows.|那位農夫有十頭牛。
-fisherman|n|漁夫|The fisherman went out to sea.|漁夫出海了。
-housewife|n|家庭主婦|The housewife is busy all day.|那位家庭主婦整天忙碌。
-lawyer|n|律師|The lawyer works in Taipei.|那位律師在台北工作。
-leader|n|領導者；隊長|Our leader has a good plan.|我們的隊長有個好計畫。
-mailman=mail carrier|n|郵差|The mailman comes at ten.|郵差十點來。
-member|n|成員|She is a member of the club.|她是社團的成員。
-officer|n|警官；官員|The officer stopped the car.|警官攔下那輛車。
-police|n|警方|Call the police right now!|馬上叫警察！
-reporter|n|記者|The reporter asked many questions.|記者問了很多問題。
-salesman|n|男業務員|The salesman sold me this phone.|業務員賣我這支手機。
-secretary|n|祕書|The secretary answers the phone.|祕書接電話。
-shopkeeper|n|商店老闆|The shopkeeper closed early today.|商店老闆今天提早打烊。
-soldier|n|軍人|The soldier stood in the rain.|那位軍人站在雨中。
-worker|n|工人；員工|The worker is fixing the road.|工人正在修路。
-writer|n|作家|The writer finished her third book.|那位作家完成第三本書。
-I=me, my, mine, myself|pron|我|You and I are friends.|你和我是朋友。
-he=him, his, himself|pron|他|Today he is late again.|今天他又遲到了。
-she=her, hers, herself|pron|她|I know she is right.|我知道她是對的。
-it=its, itself|pron|它；牠|Where did you buy it?|你在哪裡買到它的？
-we=us, our, ours, ourselves|pron|我們|Can we go home now?|我們現在可以回家嗎？
-you=your, yours, yourself, yourselves|pron|你；你們|Did you call me?|你有打給我嗎？
-they=them, their, theirs, themselves|pron|他們；她們；它們|Are they your classmates?|他們是你的同學嗎？
-who|pron|誰|Do you know who called?|你知道誰打來的嗎？
-whose|pron|誰的|Do you know whose bag this is?|你知道這是誰的包包嗎？
-anyone=anybody|pron|任何人|Is anyone home?|有人在家嗎？
-everyone=everybody|pron|每個人|In class, everyone likes him.|班上每個人都喜歡他。
-someone=somebody|pron|某人|Listen! There is someone outside.|聽！外面有人。
-nobody|pron|沒有人|At first, nobody believed him.|起初沒有人相信他。
-Mr.|n|先生（男士稱謂）|This is Mr. Wang, our teacher.|這是我們的老師王先生。
-Mrs.|n|太太（已婚女士稱謂）|Please ask Mrs. Lee and her husband.|請問李太太和她先生。
-Ms.|n|女士（不分婚姻）|Our art teacher is Ms. Lin.|我們的美術老師是林女士。
-Miss|n|小姐（未婚女士稱謂）|Good morning, Miss Chen.|早安，陳小姐。
-sir|n|先生（禮貌稱呼）|Can I help you, sir?|先生，需要幫忙嗎？
-name|n|名字|Please write your name here.|請在這裡寫下你的名字。
-hello|interj|哈囉；你好|Say hello to your aunt.|跟你阿姨說聲哈囉。
-hi|interj|嗨|She smiled and said hi to me.|她微笑跟我說嗨。
-hey|interj|嘿（引起注意）|We heard him shout, "Hey, wait!"|我們聽見他大喊：「嘿，等等！」
-good-bye=goodbye, bye|interj|再見|He left without saying good-bye.|他沒說再見就離開了。
-welcome|interj|歡迎|Hello, and welcome to Taiwan!|哈囉，歡迎來到台灣！
-born|adj|出生的|I was born in May.|我五月出生。
-married|adj|已婚的|They got married last year.|他們去年結婚了。
-live|v|居住；活著|My grandparents live in Taichung.|我祖父母住在台中。
-grow|v|成長；種植|Kids grow up very fast.|小孩長得很快。
-love|v|愛|I love my family.|我愛我的家人。
-kiss|v|親吻|They always kiss their baby good night.|他們總是親寶寶道晚安。
-meet|v|遇見；會面|Let's meet at the station.|我們在車站碰面吧。
-invite|v|邀請|Did you invite your neighbors?|你有邀請鄰居嗎？
-visit|v|拜訪；參觀|We visit our grandma every week.|我們每週探望奶奶。
-lonely|adj|孤單的|The old man feels lonely.|那位老人覺得孤單。
-young|adj|年輕的|She is too young to drive.|她太年輕不能開車。
-friendly|adj|友善的|Our new neighbor is friendly.|我們的新鄰居很友善。
-famous|adj|有名的|That singer is famous in Asia.|那位歌手在亞洲很有名。
-polite|adj|有禮貌的|Be polite to your teachers.|對老師要有禮貌。
-honest|adj|誠實的|An honest person never lies.|誠實的人從不說謊。
-foreigner|n|外國人|The foreigner speaks good Chinese.|那個外國人中文說得好。
-group|n|團體；小組|Our group has five people.|我們這組有五個人。
-age|n|年齡|We are the same age.|我們年齡一樣。
-job|n|工作（職業）|My sister got a new job.|我姊姊找到新工作。
+baby|n|嬰兒；寶寶|The baby is sleeping now.|寶寶現在在睡覺。|👶
+boy|n|男孩|That boy runs very fast.|那個男孩跑得很快。|👦
+child|n|小孩|Every child needs love.|每個小孩都需要愛。|🧒
+girl|n|女孩|The girl is reading a comic.|那個女孩在看漫畫。|👧
+giant|n|巨人|The giant lives on a mountain.|那個巨人住在山上。|
+guy|n|傢伙；男生|He is a nice guy.|他是個不錯的傢伙。|👱‍♂️
+kid|n|小孩（口語）|The kid wants a new toy.|那小孩想要新玩具。|🧒🎈
+king|n|國王|The king lives in a castle.|國王住在城堡裡。|🤴
+queen|n|女王；皇后|The queen wears a red dress.|女王穿著紅色洋裝。|👸
+man|n|男人|The man is my teacher.|那個男人是我的老師。|👨
+woman|n|女人|The woman sells flowers.|那個女人在賣花。|👩
+person|n|人（單數）|She is a happy person.|她是個快樂的人。|🧍
+people|n|人們|Many people like music.|很多人喜歡音樂。|👥
+teenager|n|青少年|The teenager plays online games.|那個青少年玩線上遊戲。|🧑🎧
+neighbor|n|鄰居|Our neighbor has three dogs.|我們的鄰居有三隻狗。|🏠👋
+visitor|n|訪客；遊客|A visitor is at the door.|有位訪客在門口。|🙋🚪
+stranger|n|陌生人|Don't talk to that stranger.|別跟那個陌生人說話。|👤❓
+friend|n|朋友|My best friend moved away.|我最好的朋友搬走了。|🧑‍🤝‍🧑
+husband|n|丈夫|Her husband cooks every night.|她丈夫每晚煮飯。|🤵
+wife|n|妻子|His wife is a singer.|他的妻子是歌手。|👰
+father=dad, daddy|n|父親|My father drives a truck.|我父親開卡車。|👨‍👧
+mother=mom, mommy|n|母親|My mother gets up early.|我母親很早起。|👩‍👦
+parent|n|父親或母親；家長|A parent came to our class.|一位家長來到我們班。|👨‍👩‍👧
+brother|n|兄弟|My brother is taller than me.|我哥哥比我高。|👬
+sister|n|姊妹|My sister loves pandas.|我妹妹很愛貓熊。|👭
+son|n|兒子|Their son is in college.|他們的兒子在念大學。|👨‍👦
+daughter|n|女兒|Her daughter is five years old.|她女兒五歲。|👩‍👧
+grandfather=grandpa|n|祖父；外公|My grandfather tells good stories.|我爺爺很會講故事。|👴
+grandmother=grandma|n|祖母；外婆|My grandmother grows vegetables.|我奶奶種菜。|👵
+aunt|n|阿姨；姑姑|My aunt lives in Tainan.|我阿姨住在台南。|
+uncle|n|叔叔；舅舅|My uncle fixes old cars.|我叔叔修理舊車。|
+cousin|n|堂（表）兄弟姊妹|My cousin is my age.|我表哥跟我同年。|
+family|n|家庭；家人|My family eats dinner together.|我們一家人一起吃晚餐。|👨‍👩‍👧‍👦
+relative|n|親戚|We visited a relative on Sunday.|我們週日拜訪了一位親戚。|
+ghost|n|鬼|He saw a ghost last night.|他昨晚看到鬼。|👻
+god|n|神|They pray to the sea god.|他們向海神祈禱。|
+actor|n|男演員|The actor is in a new movie.|那位男演員演了新電影。|🎭👨
+actress|n|女演員|The actress won a big prize.|那位女演員贏得大獎。|🎭👩
+boss|n|老闆|My boss gave me a day off.|老闆讓我放一天假。|💼👑
+businessman|n|商人（男）|The businessman flies to Japan often.|那位商人常飛日本。|👨‍💼
+clerk|n|店員；職員|The clerk helped me find it.|店員幫我找到它。|🧾🙂
+driver|n|司機|The bus driver is friendly.|公車司機很友善。|🧑🚗
+engineer|n|工程師|The engineer made a robot.|那位工程師做了機器人。|👷📐
+farmer|n|農夫|The farmer has ten cows.|那位農夫有十頭牛。|🧑‍🌾
+fisherman|n|漁夫|The fisherman went out to sea.|漁夫出海了。|🎣
+housewife|n|家庭主婦|The housewife is busy all day.|那位家庭主婦整天忙碌。|👩🧹
+lawyer|n|律師|The lawyer works in Taipei.|那位律師在台北工作。|⚖️
+leader|n|領導者；隊長|Our leader has a good plan.|我們的隊長有個好計畫。|🚩
+mailman=mail carrier|n|郵差|The mailman comes at ten.|郵差十點來。|👨✉️
+member|n|成員|She is a member of the club.|她是社團的成員。|
+officer|n|警官；官員|The officer stopped the car.|警官攔下那輛車。|👮
+police|n|警方|Call the police right now!|馬上叫警察！|🚓
+reporter|n|記者|The reporter asked many questions.|記者問了很多問題。|🎤📰
+salesman|n|男業務員|The salesman sold me this phone.|業務員賣我這支手機。|👨🛍️
+secretary|n|祕書|The secretary answers the phone.|祕書接電話。|📋☎️
+shopkeeper|n|商店老闆|The shopkeeper closed early today.|商店老闆今天提早打烊。|🏪🙂
+soldier|n|軍人|The soldier stood in the rain.|那位軍人站在雨中。|💂
+worker|n|工人；員工|The worker is fixing the road.|工人正在修路。|👷
+writer|n|作家|The writer finished her third book.|那位作家完成第三本書。|✍️
+I=me, my, mine, myself|pron|我|You and I are friends.|你和我是朋友。|🙋
+he=him, his, himself|pron|他|Today he is late again.|今天他又遲到了。|👉👨
+she=her, hers, herself|pron|她|I know she is right.|我知道她是對的。|👉👩
+it=its, itself|pron|它；牠|Where did you buy it?|你在哪裡買到它的？|
+we=us, our, ours, ourselves|pron|我們|Can we go home now?|我們現在可以回家嗎？|
+you=your, yours, yourself, yourselves|pron|你；你們|Did you call me?|你有打給我嗎？|👉
+they=them, their, theirs, themselves|pron|他們；她們；它們|Are they your classmates?|他們是你的同學嗎？|👉👥
+who|pron|誰|Do you know who called?|你知道誰打來的嗎？|
+whose|pron|誰的|Do you know whose bag this is?|你知道這是誰的包包嗎？|
+anyone=anybody|pron|任何人|Is anyone home?|有人在家嗎？|
+everyone=everybody|pron|每個人|In class, everyone likes him.|班上每個人都喜歡他。|
+someone=somebody|pron|某人|Listen! There is someone outside.|聽！外面有人。|
+nobody|pron|沒有人|At first, nobody believed him.|起初沒有人相信他。|
+Mr.|n|先生（男士稱謂）|This is Mr. Wang, our teacher.|這是我們的老師王先生。|
+Mrs.|n|太太（已婚女士稱謂）|Please ask Mrs. Lee and her husband.|請問李太太和她先生。|
+Ms.|n|女士（不分婚姻）|Our art teacher is Ms. Lin.|我們的美術老師是林女士。|
+Miss|n|小姐（未婚女士稱謂）|Good morning, Miss Chen.|早安，陳小姐。|
+sir|n|先生（禮貌稱呼）|Can I help you, sir?|先生，需要幫忙嗎？|
+name|n|名字|Please write your name here.|請在這裡寫下你的名字。|📛
+hello|interj|哈囉；你好|Say hello to your aunt.|跟你阿姨說聲哈囉。|👋
+hi|interj|嗨|She smiled and said hi to me.|她微笑跟我說嗨。|👋😄
+hey|interj|嘿（引起注意）|We heard him shout, "Hey, wait!"|我們聽見他大喊：「嘿，等等！」|
+good-bye=goodbye, bye|interj|再見|He left without saying good-bye.|他沒說再見就離開了。|👋🚶
+welcome|interj|歡迎|Hello, and welcome to Taiwan!|哈囉，歡迎來到台灣！|
+born|adj|出生的|I was born in May.|我五月出生。|🍼
+married|adj|已婚的|They got married last year.|他們去年結婚了。|💒
+live|v|居住；活著|My grandparents live in Taichung.|我祖父母住在台中。|
+grow|v|成長；種植|Kids grow up very fast.|小孩長得很快。|🌱
+love|v|愛|I love my family.|我愛我的家人。|❤️
+kiss|v|親吻|They always kiss their baby good night.|他們總是親寶寶道晚安。|💋
+meet|v|遇見；會面|Let's meet at the station.|我們在車站碰面吧。|🤝
+invite|v|邀請|Did you invite your neighbors?|你有邀請鄰居嗎？|💌
+visit|v|拜訪；參觀|We visit our grandma every week.|我們每週探望奶奶。|
+lonely|adj|孤單的|The old man feels lonely.|那位老人覺得孤單。|
+young|adj|年輕的|She is too young to drive.|她太年輕不能開車。|
+friendly|adj|友善的|Our new neighbor is friendly.|我們的新鄰居很友善。|
+famous|adj|有名的|That singer is famous in Asia.|那位歌手在亞洲很有名。|🌟
+polite|adj|有禮貌的|Be polite to your teachers.|對老師要有禮貌。|
+honest|adj|誠實的|An honest person never lies.|誠實的人從不說謊。|
+foreigner|n|外國人|The foreigner speaks good Chinese.|那個外國人中文說得好。|
+group|n|團體；小組|Our group has five people.|我們這組有五個人。|
+age|n|年齡|We are the same age.|我們年齡一樣。|
+job|n|工作（職業）|My sister got a new job.|我姊姊找到新工作。|💼

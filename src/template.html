@@ -59,32 +59,31 @@ nav button.on{color:var(--blk);background:var(--gold)}
 .x{width:46px;height:46px;background:var(--panel2);border:3px solid var(--blk);font-weight:900;font-size:20px;flex:none}
 .arena{position:relative;overflow:hidden;border:4px solid var(--blk);box-shadow:0 0 0 2px #4a3870;margin-bottom:12px;background:#15101f}
 .pic{display:block;width:100%;height:auto;max-width:none}
-/* 單字敵人的變體：--v 變體色、f0–f4 邊框 */
-.v{position:absolute;inset:0;overflow:hidden;isolation:isolate;background:#0a0713}
-.v .pic{position:absolute}
-.v::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none}
-.v.f0::after{border:5px solid var(--v)}
-.v.f1::after{border:8px double var(--v)}
-.v.f2::after{border:8px solid;border-image:repeating-linear-gradient(45deg,var(--v) 0 7px,#05030a 7px 13px) 8}
-.v.f3::after{border:5px dashed var(--v)}
-.v.f4::after{background:linear-gradient(135deg,var(--v) 18px,transparent 18.5px) 0 0/50% 50% no-repeat,linear-gradient(225deg,var(--v) 18px,transparent 18.5px) 100% 0/50% 50% no-repeat,linear-gradient(45deg,var(--v) 18px,transparent 18.5px) 0 100%/50% 50% no-repeat,linear-gradient(315deg,var(--v) 18px,transparent 18.5px) 100% 100%/50% 50% no-repeat;border:2px solid var(--v)}
-.v.h::before{content:"";position:absolute;inset:0;z-index:1;background:var(--v);mix-blend-mode:multiply}
-.sil{filter:grayscale(1) brightness(.75)!important}
-.arena .sil{filter:grayscale(1) brightness(1.5) contrast(1.4) blur(3px)!important}
-.rep .sil{filter:grayscale(1) brightness(.8) blur(3px)!important}
-.seal,.thr{position:absolute;z-index:2;display:grid;place-items:center;font:400 20px/1 var(--en);border:2px solid var(--blk);text-shadow:none}
-.seal{width:30px;height:30px;background:var(--v);color:var(--blk);text-transform:uppercase}
-.seal.s0{border-radius:50%}.seal.s1{transform:rotate(45deg)}.seal.s1>*{transform:rotate(-45deg)}.seal.s2{transform:skewX(-12deg)}
-.seal.zh{font:900 17px/1 var(--tc)}
-.thr{min-width:26px;height:26px;padding:0 5px;background:var(--blk);color:#fff;border-color:var(--v)}
-.thr.tS{background:var(--pink)}.thr.tA{background:#c2410c}.thr.tB{background:#7a4fd0}
-.arena .seal{right:14px;bottom:14px;width:42px;height:42px;font-size:27px}.arena .thr{left:12px;top:12px;height:32px;min-width:32px;font-size:22px}
-.arena .info{position:absolute;z-index:2;left:12px;bottom:12px;max-width:62%;background:var(--ink);color:var(--blk);border:3px solid var(--blk);padding:4px 9px;font-weight:900;font-size:15px;line-height:1.3}
-.arena .info small{display:block;font-size:13px;font-weight:700}
-.arena .sfx{position:absolute;z-index:3;right:12px;top:8px;font-size:36px;animation:sfx .9s forwards}
+/* 示意圖、主角陪打 */
+.ico{display:block;width:100%;height:100%}
+.arena{background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,255,255,.035) 22px 26px),linear-gradient(100deg,#0a0d1c 34%,var(--s))}
+.hb{position:absolute;left:0;top:0;bottom:0;width:46%;overflow:hidden;-webkit-mask:linear-gradient(90deg,#000 70%,transparent);mask:linear-gradient(90deg,#000 70%,transparent);transform-origin:40% 100%}
+.hb img{position:absolute;height:206%;width:auto;max-width:none;top:-10%;left:50%;transform:translateX(-50%)}
+.hb.idle img{animation:idle 2.4s ease-in-out infinite alternate}@keyframes idle{to{transform:translateX(-50%) translateY(-1.2%) scale(1.02)}}
+.hb.hit{z-index:1;animation:jab .5s cubic-bezier(.2,1.6,.4,1)}@keyframes jab{25%{transform:translateX(-12%) rotate(-5deg)}55%{transform:translateX(34%) scale(1.14) rotate(6deg)}}
+.hb.rush{z-index:1;animation:rush .18s 5 alternate}@keyframes rush{from{transform:translateX(-4%) rotate(-3deg)}to{transform:translateX(26%) scale(1.12) rotate(5deg)}}
+.hb.rush img+img{opacity:0;animation:ghost .9s}.hb.rush img+img+img{margin-left:26%}@keyframes ghost{0%,70%{opacity:.4}to{opacity:0}}
+.hb.miss{animation:dodge .5s}@keyframes dodge{40%{transform:translateX(-18%) rotate(-9deg);filter:brightness(.6)}}
+.fist{position:absolute;z-index:2;left:30%;top:38%;width:56px;height:56px;border-radius:50%;border:3px solid var(--gold);background:url("assets/00_%E4%B8%BB%E8%A7%92_%E5%96%AE%E5%AD%97%E5%AE%88%E6%9C%9B%E8%80%85.webp") -401px -337px/680px auto;opacity:0;animation:fist .3s var(--n,1) both}
+.fist+.fist{top:16%;animation-delay:.1s}.fist+.fist+.fist{top:58%;animation-delay:.2s}
+@keyframes fist{0%{transform:translateX(-60px) scale(.5);opacity:0}45%{opacity:1}75%{transform:translateX(90px) scale(1.35);opacity:1}100%{transform:translateX(70px) scale(1.2);opacity:0}}
+.arena.go::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(3deg,transparent 0 9px,rgba(255,248,231,.5) 9px 11px);animation:ghost .6s;opacity:0}
+.show{position:absolute;right:10px;top:10px;bottom:36px;width:54%;display:flex;align-items:center;justify-content:center}
+.show.pop{animation:popin .35s cubic-bezier(.2,1.8,.4,1)}@keyframes popin{from{transform:scale(.3) rotate(-12deg)}}
+.qm{font-weight:900;font-size:84px;line-height:1;color:var(--gold);text-shadow:5px 5px 0 var(--blk)}
+.bub{position:relative;background:var(--ink);color:var(--blk);border:4px solid var(--blk);border-radius:16px;padding:8px 11px;font-weight:700;font-size:17px;line-height:1.35;max-width:100%}
+.bub::before{content:"";position:absolute;left:-19px;top:42%;border:8px solid transparent;border-right-color:var(--ink)}
+.bub b{background:var(--gold);box-shadow:0 0 0 2px var(--gold);color:#a3124d}
+.foe{position:absolute;z-index:2;left:0;right:0;bottom:0;height:28px;background:var(--blk);color:var(--ink);font-weight:700;font-size:14px;line-height:28px;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.foe b{color:var(--gold)}
+.ava{flex:none;width:58px;height:58px;border:3px solid var(--gold);box-shadow:0 0 0 3px var(--blk);background:url("assets/00_%E4%B8%BB%E8%A7%92_%E5%96%AE%E5%AD%97%E5%AE%88%E6%9C%9B%E8%80%85.webp") -174px -47px/400px auto}
+.hd{display:flex;align-items:center;gap:14px}.hd>div:last-child{min-width:0;flex:1}
+.arena .sfx{position:absolute;z-index:3;right:10px;top:6px;font-size:32px;animation:sfx .9s forwards}
 @keyframes sfx{0%{transform:scale(2.4) rotate(14deg);opacity:0}18%,70%{transform:rotate(7deg);opacity:1}100%{transform:rotate(7deg);opacity:0}}
-.reveal{animation:reveal .35s}
-@keyframes reveal{from{filter:brightness(4);transform:scale(1.08)}}
 .tag{display:inline-block;background:var(--blk);color:var(--gold);font-weight:900;font-size:14px;padding:2px 10px;margin-bottom:8px}
 .word{font-weight:900;font-size:36px;line-height:1.15;overflow-wrap:anywhere}
 .word.long{font-size:27px}
@@ -116,6 +115,12 @@ nav button.on{color:var(--blk);background:var(--gold)}
 .verdict{font-weight:900;font-size:20px;margin-bottom:8px}
 .combo{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden;animation:fade 1s forwards}
 .combo::before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(rgba(255,248,231,.85) 0 1.2deg,transparent 1.2deg 7deg);-webkit-mask:radial-gradient(circle,transparent 22%,#000 46%);mask:radial-gradient(circle,transparent 22%,#000 46%)}
+.cut{position:absolute;left:0;right:0;top:26%;height:170px;max-width:620px;margin:auto;overflow:hidden;clip-path:polygon(0 16%,100% 0,100% 84%,0 100%);background:var(--gold);animation:cutin .25s backwards}@keyframes cutin{from{transform:translateX(-100%)}}
+.cut div{position:absolute;inset:0;clip-path:polygon(0 19%,100% 3%,100% 81%,0 97%);overflow:hidden}.cut img{position:absolute;width:235%;height:auto;max-width:none;left:-67.5%;top:88px;margin-top:-44%;animation:rush2 .12s 8 alternate}@keyframes rush2{to{transform:translate(7px,-4px) scale(1.04)}}
+.popfx{position:fixed;z-index:50;left:0;right:0;top:34%;pointer-events:none;display:flex;justify-content:center;align-items:center;gap:12px;animation:popfx .48s both}.popfx .ava{width:72px;height:72px;background-size:520px auto;background-position:-227px -62px}
+.popfx b{font-size:38px;font-style:italic;color:var(--gold);-webkit-text-stroke:5px var(--blk);paint-order:stroke fill}.popfx.no{animation-name:popno}.popfx.no b{color:#fff}
+@keyframes popfx{0%{transform:translateX(-40px) scale(1.5);opacity:0}25%,80%{transform:none;opacity:1}100%{opacity:0}}@keyframes popno{0%{opacity:0}30%{transform:none;opacity:1}100%{transform:translateX(60px) rotate(5deg);opacity:0}}
+.medals{display:flex;flex-wrap:wrap;gap:7px}.medals span{min-width:50px;text-align:center;padding:5px 7px;border:3px solid var(--blk);background:var(--panel2);color:var(--dim);font-weight:900;font-size:15px}.medals .on{background:var(--gold);color:var(--blk)}
 .combo p{position:absolute;font-weight:900;font-style:italic;color:var(--gold);-webkit-text-stroke:4px var(--blk);paint-order:stroke fill;animation:punch .28s backwards cubic-bezier(.2,2,.5,1);white-space:nowrap}
 .combo em{position:absolute;bottom:16%;font:400 42px/1 var(--en);color:#fff;-webkit-text-stroke:5px var(--pink);paint-order:stroke fill;letter-spacing:2px}
 @keyframes punch{from{transform:scale(3) rotate(12deg);opacity:0}}
@@ -124,21 +129,17 @@ nav button.on{color:var(--blk);background:var(--gold)}
 @keyframes shake{25%{transform:translate(-6px,3px)}50%{transform:translate(6px,-3px)}75%{transform:translate(-3px,-2px)}}
 .facs{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
 .fac{position:relative;min-width:0;background:var(--panel);border:3px solid var(--blk);box-shadow:0 0 0 2px var(--v);padding:0 0 6px;font-weight:900;font-size:14px;line-height:1.3;overflow:hidden}
-.fac .th{position:relative;display:block;aspect-ratio:1/.82;margin-bottom:5px}
+.fac .th{position:relative;display:block;height:74px;margin-bottom:5px}
 .fac small{display:block;font-weight:700;font-size:13px;color:var(--dim)}
-.fac .seal{left:6px;top:6px;width:32px;height:32px}
+.fac .th{padding:7px 0;background:var(--v)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.cell{position:relative;aspect-ratio:1/1.3;background:#15101f;border:3px solid var(--blk);padding:0;font-weight:900;font-size:15px;line-height:1.2;color:#fff;min-width:0;overflow:hidden;box-shadow:inset 0 0 0 2px var(--c);content-visibility:auto}
-.cell span{position:absolute;left:0;right:0;bottom:0;background:var(--c);padding:3px 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 2px #000,0 0 2px #000;z-index:2}
-.cell .seal{left:6px;top:6px;width:25px;height:25px;font-size:16px}.cell .thr{right:5px;top:6px;min-width:22px;height:22px;font-size:15px}
-.cell .seal.seal span{position:static;background:none;color:inherit;padding:0;overflow:visible;text-shadow:none}
+.cell{display:flex;flex-direction:column;background:#33254d;border:3px solid var(--blk);padding:6px 0 0;font-weight:900;font-size:15px;line-height:1.2;color:#fff;min-width:0;overflow:hidden;content-visibility:auto;contain-intrinsic-size:auto 118px;box-shadow:0 0 0 2px var(--v)}
+.cell .ico{height:78px;margin-bottom:6px}
+.cell span{display:block;width:100%;background:var(--c);padding:4px 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 2px #000}
+.cell.off{background:#1b1528;box-shadow:none}.cell.off .ico{filter:grayscale(1) brightness(.62)}
 .cell.off span{background:#2a2140;color:var(--dim)}
 .modal{position:fixed;inset:0;z-index:40;background:rgba(5,3,10,.86);overflow:auto;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 20px)}
 .modal>div{max-width:440px;margin:auto}
-.ecard{background:var(--c);border:6px solid var(--blk);box-shadow:0 0 0 4px var(--gold);margin-bottom:16px;position:relative;overflow:hidden}
-.ecard{aspect-ratio:1/1.7}.ecard.rep{aspect-ratio:1/1.25}.ecard.full{aspect-ratio:auto}.ecard .seal{right:14px;top:14px;width:50px;height:50px;font-size:32px}.ecard .thr{left:14px;top:14px;height:40px;min-width:40px;font-size:27px}
-.ecard .bd{position:absolute;z-index:2;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(10,7,20,.88) 44px);padding:48px 14px 14px;text-shadow:0 1px 3px #000}
-.ecard .en{font-weight:900;font-size:22px;line-height:1.25;color:var(--gold)}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:16px;margin-top:10px}
 .kv b{color:var(--teal);white-space:nowrap}
 .gbar{display:grid;grid-template-columns:5.2em 1fr 4.4em;gap:8px;align-items:center;font-size:15px;font-weight:700;margin-bottom:7px}
@@ -156,7 +157,8 @@ textarea{width:100%;height:96px;background:var(--blk);border:3px solid #4a3870;p
 .msg{font-weight:700;margin-bottom:12px;color:var(--teal)}.msg.bad{color:#ff9b92}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips span{background:var(--panel2);border:2px solid var(--blk);padding:2px 9px;font-size:15px;font-weight:700}
-@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}.combo{animation:fade 1s forwards!important}}
+@media(max-height:639px){.show{top:4px;bottom:32px;right:6px;width:57%}.bub{font-size:14px;line-height:1.22;padding:4px 8px;border-width:3px}.qm{font-size:64px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}.combo{animation:fade 1s forwards!important}}
 </style>
 </head>
 <body>
@@ -167,8 +169,8 @@ textarea{width:100%;height:96px;background:var(--blk);border:3px solid #4a3870;p
 <div id="modal"></div><div id="fx"></div>
 <script>
 'use strict';
-/* ========== 字表：[英文, 其他形式, 詞性, 中文, 例句（[ ] 為挖空字）, 例句翻譯, 組別 1-12] ========== */
-const WORDS = /*WORDS*/[].map(([w,alt,pos,zh,ex,tr,g])=>({w,alt,pos,zh,ex,tr,g}));
+/* ========== 字表：[英文, 其他形式, 詞性, 中文, 例句（[ ] 為挖空字）, 例句翻譯, 組別 1-12, 示意圖] ========== */
+const WORDS = /*WORDS*/[].map(([w,alt,pos,zh,ex,tr,g,ic])=>({w,alt,pos,zh,ex,tr,g,ic:ic||''}));
 /* 進階 800 字（加分池）第二階段再填，格式同上 */
 const ADV_WORDS = [];
 const W = new Map(WORDS.map(x=>[x.w,x]));
@@ -189,7 +191,7 @@ const FAC = [null,
  {t:'運動休閒',n:'狂歡競技團',c:'#c9228a',d:'#b8fff3',s:'咚咚咚',k:['隊長','裁判','鼓手','魔術師','拳師','啦啦隊','選手','小丑','指揮','賭徒']},
  {t:'時間數字',n:'齒輪曆局',c:'#9c7a12',d:'#fff3c2',s:'滴答滴答',k:['局長','報時者','計算師','發條匠','沙漏','曆官','秒針','倒數者','算盤','日晷']},
  {t:'動作描述',n:'無形動作社',c:'#16808a',d:'#fbe4ff',s:'咻咻咻',k:['社長','影子','操偶師','默劇師','回音','殘像','密探','變形者','傳話人','幻手']}];
-'家學食體衣居天獸行樂時動'.split('').forEach((c,i)=>{FAC[i+1].y=c});
+['👨‍👩‍👧','🏫','🍎','💪','👚','🏠','🌤️','🐾','🚆','⚽','⏰','🤝'].forEach((c,i)=>{FAC[i+1].ic=c});
 const GROUPS = [1,2,3,4,5,6,7,8,9,10,11,12];
 const byG = GROUPS.reduce((o,g)=>(o[g]=WORDS.filter(x=>x.g===g),o),{});
 GROUPS.forEach(g=>byG[g].forEach((x,i)=>{const j=(i*37)%140;x.i=i;x.foe=ADJ[j%14]+FAC[g].k[Math.floor(j/14)]}));
@@ -238,7 +240,7 @@ function clean(j){ /* 匯入的資料一律驗過型別與範圍 */
   const g=j.diag;
   if(g&&okQ(g.list)&&g.list.length&&Array.isArray(g.res))o.diag={list:g.list.map(x=>({w:x.w,t:['R','L','C'].includes(x.t)?x.t:'R'})),res:g.res.slice(0,g.list.length).map(x=>int(x,0,2)),done:g.done===true&&g.res.length>=g.list.length};
   const r=j.run;
-  if(r&&D.test(r.date)&&okQ(r.q))o.run={date:r.date,q:r.q.map(x=>({w:x.w,m:['a','q','k'].includes(x.m)?x.m:'q',n:!!x.n,re:!!x.re,f:!!x.f})),i:int(r.i,0,r.q.length),ok:int(r.ok,0,1e5),no:int(r.no,0,1e5),cap:(Array.isArray(r.cap)?r.cap:[]).filter(w=>W.has(w)),bad:(Array.isArray(r.bad)?r.bad:[]).filter(w=>W.has(w)),learn:(Array.isArray(r.learn)?r.learn:[]).filter(w=>W.has(w)),kill:(Array.isArray(r.kill)?r.kill:[]).filter(w=>W.has(w)),end:r.end===true};
+  if(r&&D.test(r.date)&&okQ(r.q))o.run={date:r.date,q:r.q.map(x=>({w:x.w,m:['a','q','k'].includes(x.m)?x.m:'q',n:!!x.n,re:!!x.re,f:!!x.f})),i:int(r.i,0,r.q.length),ok:int(r.ok,0,1e5),no:int(r.no,0,1e5),cap:(Array.isArray(r.cap)?r.cap:[]).filter(w=>W.has(w)),bad:(Array.isArray(r.bad)?r.bad:[]).filter(w=>W.has(w)),learn:(Array.isArray(r.learn)?r.learn:[]).filter(w=>W.has(w)),kill:(Array.isArray(r.kill)?r.kill:[]).filter(w=>W.has(w)),end:r.end===true,m0:r.m0===undefined?9999:int(r.m0,0,9999)};
   return o}
 const CRC = s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(36)};
 const b64 = u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
@@ -316,7 +318,7 @@ function dueList(){const t=today(),done=(S.days[t]||{}).r||0;
 function newPart(){const g=curGroup(),n=batch();if(!g||!n)return [];const l=nextNew(g).slice(0,n).map(x=>x.w),q=[];
   for(let i=0;i<l.length;i+=5){const c=l.slice(i,i+5);c.forEach(w=>q.push({w,m:'a',n:true}));shuf(c).forEach(w=>q.push({w,m:'q',n:true}))}return q}
 function startRun(extra){const q=extra?[]:shuf(dueList()).map(w=>({w,m:'q'}));
-  S.run={date:today(),q:q.concat(newPart()),i:0,ok:0,no:0,cap:[],bad:[],learn:[],kill:[],end:false};save()}
+  S.run={date:today(),q:q.concat(newPart()),i:0,ok:0,no:0,cap:[],bad:[],learn:[],kill:[],end:false,m0:mastN()};save()}
 const day=()=>S.days[today()]||(S.days[today()]={n:0,r:0,a:0,f:0});
 const runLive=()=>S.run&&S.run.date===today()&&!S.run.end&&S.run.i<S.run.q.length;
 function streak(){const ok=d=>S.days[d]&&(S.days[d].f||S.days[d].a>0);let d=today(),n=0;if(!ok(d))d=addDay(d,-1);while(ok(d)){n++;d=addDay(d,-1)}return n}
@@ -346,32 +348,63 @@ function endDiag(){S.diag.done=true;const r=[0,0,0];
     const s=S.stat[{R:'read',L:'listen',C:'cloze'}[x.t]];s[1]++;if(ok)s[0]++});
   const k=rates();S.order=GROUPS.slice().sort((a,b)=>k[a]-k[b]);S.set.per=gap()>600?20:15;save()}
 
-/* ========== 圖卡（assets/，檔名編號＝組別） ========== */
+/* ========== 示意圖（全部用程式碼畫：emoji 或 SVG，統一放在同一種圓牌上） ==========
+ 字表第 6 欄：直接寫 emoji（1–3 個），或 s:名稱 SVG 圖、p: 位置、m: 大小比較、d: 方位、c: 顏色、n: 數字、k: 日曆、t: 文字。
+ 留空＝抽象字，戰鬥用例句情境，收藏牆用首字母徽記。 */
 const HERO='assets/'+encodeURIComponent('00_主角_單字守望者.webp');
-/* f=臉的高度、x=臉的水平位置、a=圖片高寬比 */
-const PIC=[null,['family',.3,2,.5],['school',.28,2,.52],['food',.2,2,.45],['body',.26,2,.42],['clothes',.14,2,.42],['home',.21,2,.45],['nature',.26,2,.45],['animal',.18,2,.5],['travel',.22,1.5,.4],['sport',.27,1.5,.35],['time',.32,2,.52],['action',.22,2,.52]].map(x=>x&&{n:x[0],f:x[1],a:x[2],x:x[3]});
 const hero=()=>`<img class="hero" src="${HERO}" width="800" height="867" alt="替身單字守望者，身旁環繞著發光的英文字母" decoding="async">`;
-const lim=(v,a,b)=>Math.max(a,Math.min(b,v));
-/* ratio=外框高／寬，crop=[放大, 焦點x, 焦點y, 鏡像]；ratio 0 表示整張不裁切 */
-function pic(g,ratio,hid,crop,filter){const q=PIC[g];let css='';
-  if(ratio){let [s,x,y,m]=crop||[1,.5,q.f+.04];s=Math.max(s,1,ratio/q.a);if(m)x=1-x;
-    const l=lim(.5-s*x,1-s,0),tp=lim(ratio*.44-s*q.a*y,ratio-s*q.a,0);
-    css=`width:${(s*100).toFixed(1)}%;left:${(l*100).toFixed(1)}%;top:${(tp/ratio*100).toFixed(1)}%;${m?'transform:scaleX(-1);':''}`}
-  if(filter&&!hid)css+='filter:'+filter;
-  return `<img class="pic${hid?' sil':''}" src="assets/enemy-${pad(g)}-${q.n}.webp" width="800" height="${800*q.a}" loading="lazy" decoding="async" alt="" style="${css}">`}
-/* 單字變體：12 色相 × 7 裁切 × 5 邊框。三個數兩兩互質，同組 420 字以內不會有兩張完全相同，相鄰卡三項都不同 */
-const variant=x=>({h:x.i*5%12*30,c:x.i%7,f:x.i*3%5});
-function crops(g){const {f,x}=PIC[g];return [[1,.5,f+.04],[1.9,x,f],[1.15,.5,f+.04,1],[1.6,.72,Math.max(.12,f-.08)],[1.5,x,f+.02,1],[1.35,x+.12,f+.07],[2.4,x,f+.01,1]]}
-const vcol=x=>`hsl(${(variant(x).h+x.g*25)%360} 85% 66%)`;
-function look(x,ratio,hid,max=9){const v=variant(x),c=crops(x.g)[v.c].slice();c[0]=Math.min(max,c[0]);
-  const fl=(x.g===11?'sepia(.95) saturate(2.6) ':'saturate(1.2) ')+`hue-rotate(${v.h}deg)`;
-  return `<div class="v f${v.f}${hid?' h':''}" style="--v:${vcol(x)}">${pic(x.g,ratio,hid,c,fl)}</div>`}
+const heroImg=`<img src="${HERO}" width="800" height="867" alt="" decoding="async">`, ava='<div class="ava" aria-hidden="true"></div>';
+/* 主角陪打：idle 待命、hit 出拳、rush 連打、miss 後仰 */
+const guard=p=>`<div class="hb ${p}">${heroImg.repeat(p==='rush'?3:1)}</div>${p==='hit'?'<i class="fist"></i>':p==='rush'?'<i class="fist" style="--n:3"></i>'.repeat(3):''}`;
+const PK='#ff3d86',YE='#ffd02e',TE='#1fd6c1',WH='#fff8e7',GY='#a79bbd',BR='#b5713a',GN='#3fae5a',BL='#3d8fe0',BK='#05030a';
+const R_=(x,y,w,h,f,q=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}"/>`;
+const C_=(x,y,r,f,e)=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${e||r}" fill="${f}"/>`;
+const P_=(d,f='none',s='')=>`<path d="${d}" fill="${f}" ${s}/>`;
+const T_=(s,x,y,z,f=BK,o='')=>`<text x="${x}" y="${y}" font-size="${z}" text-anchor="middle" fill="${f}" stroke="none" font-weight="900" ${o}>${s}</text>`;
+function A_(x,y,u,v,f=PK){const l=Math.hypot(u-x,v-y),a=(u-x)/l,b=(v-y)/l,q=(d,e)=>(u-a*d-b*e).toFixed(1)+' '+(v-b*d+a*e).toFixed(1);
+  return P_(`M${x-b*4} ${y+a*4}L${q(17,4)}L${q(17,12)}L${u} ${v}L${q(17,-12)}L${q(17,-4)}L${x+b*4} ${y-a*4}Z`,f,'stroke-width="3"')}
+const B_=(x=32,y=36,w=36,h=34)=>R_(x,y,w,h,YE,3), O_=(x,y)=>C_(x,y,11,PK), U_=(x=28,y=34)=>P_(`M${x} ${y}V${y+42}H${x+44}V${y}`,'none','stroke-width="7"');
+const body=(x,y,q)=>C_(50,24,11,WH)+P_('M50 35V60M50 42L30 55M50 42L70 55M50 60L38 86M50 60L62 86','none','stroke-width="8"')+C_(x,y,q||9,PK);
+const bars=k=>[22,42,62].map((y,i)=>R_(25,y,50,16,i===k?PK:GY,3)).join('');
+const POSI={in:()=>U_()+O_(50,60),outside:()=>U_(16)+O_(78,62),corner:()=>R_(22,22,56,56,WH,3)+P_('M22 48V22H48',PK)+O_(35,35),top:()=>bars(0),middle:()=>bars(1),bottom:()=>bars(2),
+ near:()=>B_(18,38,34,34)+O_(74,61)+P_('M55 80H62'),beside:()=>B_(18,36,36,36)+O_(66,61),above:()=>B_(30,58,40,24)+O_(50,24)+P_('M50 40V52','none','stroke-dasharray="3 7"'),below:()=>B_(30,20,40,24)+O_(50,76)+P_('M50 50V60','none','stroke-dasharray="3 7"'),
+ over:()=>B_(34,52,32,28)+P_('M16 72Q22 22 62 26','none',`stroke="${PK}" stroke-width="8"`)+A_(60,26,84,58),under:()=>P_('M20 36H80M28 36V80M72 36V80','none','stroke-width="8"')+O_(50,66),on:()=>B_(26,50,48,30)+O_(50,38),
+ to:()=>B_(64,32,22,36)+A_(12,50,60,50),from:()=>B_(14,32,22,36)+A_(40,50,90,50),into:()=>U_(28,40)+A_(50,14,50,74),out:()=>U_(18,42)+A_(40,70,82,18),
+ across:()=>R_(10,36,80,28,GY)+P_('M16 50H84','none',`stroke="${WH}" stroke-dasharray="8 8"`)+A_(50,86,50,12),through:()=>C_(52,50,15,GY,32)+A_(10,50,90,50)+P_('M52 18A15 32 0 0 1 52 82'),along:()=>P_('M12 66H88','none','stroke-width="9"')+A_(14,44,86,44),
+ around:()=>B_(38,38,24,24)+P_('M50 18A32 32 0 1 1 20 40','none',`stroke="${PK}" stroke-width="7"`)+A_(16,56,26,24),between:()=>R_(12,32,20,38,YE,3)+R_(68,32,20,38,YE,3)+O_(50,56),behind:()=>O_(62,32)+B_(28,36,42,38),front:()=>B_(28,24,42,38)+O_(50,64)};
+const MEAS={tall:()=>R_(52,14,18,70,PK)+R_(28,56,18,28,GY),short:()=>R_(52,14,18,70,GY)+R_(28,56,18,28,PK),long:()=>R_(12,54,76,15,PK)+R_(12,32,28,13,GY),big:()=>R_(38,22,46,54,PK,4)+R_(16,58,16,18,GY,2),large:()=>C_(59,48,28,PK)+C_(20,66,9,GY),small:()=>R_(38,22,46,54,GY,4)+R_(16,58,16,18,PK,2),
+ medium:()=>C_(18,62,8,GY)+C_(42,56,14,PK)+C_(75,48,20,GY),thick:()=>R_(16,48,68,27,PK,3)+P_('M16 32H84'),thin:()=>R_(16,48,68,27,GY,3)+P_('M16 32H84','none',`stroke="${PK}" stroke-width="5"`),wide:()=>P_('M14 22V78M86 22V78','none','stroke-width="8"')+A_(50,50,80,50)+A_(50,50,20,50)};
+const DRAW={eraser:()=>`<g transform="rotate(-24 50 50)">${R_(18,36,64,30,WH,5)+R_(18,36,36,30,BL,5)}</g>`,chalk:()=>`<g transform="rotate(-35 50 50)">${R_(18,30,64,13,WH,6)+R_(26,52,56,13,PK,6)}</g>`,board:()=>R_(12,22,76,52,'#1d7a55',3)+T_('ABC',50,57,25,WH)+R_(36,74,28,6,BR),
+ circle:()=>C_(50,50,30,'none'),square:()=>R_(23,23,54,54,TE),line:()=>P_('M16 50H84','none','stroke-width="8"'),dot:()=>C_(50,50,11,BK),blank:()=>P_('M18 66H82','none','stroke-width="7"')+T_('A',26,56,24)+T_('C',74,56,24),cup:()=>P_('M66 38Q88 36 84 54Q80 66 64 64')+P_('M22 32H68L64 76H26Z',TE),
+ stairs:()=>P_('M14 82V66H32V50H50V34H68V18H86V82Z',YE),table:()=>P_('M24 44V82M76 44V82','none','stroke-width="8"')+R_(12,32,76,13,BR,3),fan:()=>P_('M50 66V84M32 86H68','none','stroke-width="7"')+C_(50,42,31,WH)+[0,120,240].map(a=>`<g transform="rotate(${a} 50 42)">${C_(50,27,8,BL,13)}</g>`).join('')+C_(50,42,5,YE),
+ fridge:()=>R_(28,12,44,74,TE,5)+P_('M28 38H72M36 22V30M36 46V62'),comb:()=>R_(14,30,72,18,PK,6)+P_([20,30,40,50,60,70,80].map(x=>`M${x} 48V72`).join(''),'none','stroke-width="5"'),seesaw:()=>P_('M50 56L62 80H38Z',GY)+P_('M14 70L86 40','none','stroke-width="8"')+C_(22,54,9,PK)+C_(78,30,9,BL),
+ color:()=>[PK,YE,TE,BL].map((c,i)=>C_(36+i%2*28,36+(i>>1)*28,17,c)).join(''),
+ guava:()=>C_(50,54,30,'#9ed05a',29)+C_(50,54,20,'#ff9eae',19)+[[42,50],[57,48],[50,62],[58,60],[42,61]].map(a=>C_(a[0],a[1],1.5,YE)).join('')+P_('M50 25V14','none','stroke-width="6"'),papaya:()=>P_('M50 12C72 30 78 84 50 88C22 84 28 30 50 12Z','#ff9a3d')+C_(50,60,9,BK,17),
+ bean:()=>[[34,38,-30],[64,48,25],[40,68,60]].map(a=>`<g transform="rotate(${a[2]} ${a[0]} ${a[1]})">${C_(a[0],a[1],18,'#a8442f',11)}</g>`).join(''),sugar:()=>R_(18,50,30,30,WH,3)+R_(52,50,30,30,WH,3)+R_(35,18,30,30,WH,3),oil:()=>R_(42,10,16,16,GY,2)+P_('M42 26H58L68 42V86H32V42Z',YE)+T_('OIL',50,68,17),plate:()=>C_(50,50,36,WH)+C_(50,50,23,'#ded3ee'),
+ pot:()=>P_('M14 44H86','none','stroke-width="8"')+P_('M24 44H76V72Q76 80 68 80H32Q24 80 24 72Z',GY)+P_('M28 34H72M50 34V24','none','stroke-width="7"'),neck:()=>body(50,38,8),shoulder:()=>body(38,46),knee:()=>body(43,74),stomach:()=>body(50,54),toe:()=>P_('M30 12H52V48Q84 58 84 74V82H30Z','#f5c9a0')+C_(80,74,9,PK),
+ skirt:()=>P_('M36 22H64L84 78H16Z',PK)+R_(36,16,28,12,YE,2)+P_('M44 34L36 74M56 34L64 74'),belt:()=>R_(8,40,84,20,BR,3)+R_(38,34,24,32,YE,3)+R_(44,42,12,16,BR),pocket:()=>P_('M22 24H78V64L50 84L22 64Z',BL)+P_('M22 38H78','none','stroke-dasharray="5 6"'),tape:()=>P_('M50 78H90V62H70',YE)+C_(46,48,30,YE)+C_(46,48,13,WH),
+ gate:()=>P_('M14 84V26M86 84V26','none','stroke-width="10"')+P_([26,38,50,62,74].map(x=>`M${x} 34V82`).join('')+'M18 46H82M18 72H82','none','stroke-width="5"'),bench:()=>P_('M22 60V82M78 60V82','none','stroke-width="7"')+R_(10,54,80,11,BR,3)+R_(14,26,72,11,BR,3)+P_('M24 37V54M76 37V54'),towel:()=>P_('M10 22H90','none','stroke-width="7"')+R_(26,22,48,58,TE)+P_('M26 64H74M26 71H74','none',`stroke="${WH}"`),
+ blanket:()=>R_(16,24,68,54,PK,5)+P_('M16 42H84M16 60H84M39 24V78M61 24V78','none',`stroke="${YE}"`)+P_('M60 78L84 54V78Z',WH),glue:()=>P_('M46 8H54L58 28H42Z',PK)+R_(32,28,36,58,WH,6)+T_('GLUE',50,62,13),stamp:()=>R_(20,16,60,68,WH)+P_('M20 16H80V84H20Z','none',`stroke="${WH}" stroke-width="8" stroke-dasharray="1 10"`)+R_(30,26,40,40,TE)+T_('$5',50,54,21),pipe:()=>P_('M20 14V62Q20 72 30 72H86','none','stroke-width="24"')+P_('M20 14V62Q20 72 30 72H86','none',`stroke="${GY}" stroke-width="16"`),
+ floor:()=>P_('M14 14V56H86V14',WH)+P_('M14 56H86L96 84H4Z',PK)+P_('M38 56L32 84M62 56L68 84'),room:()=>P_('M12 18H88V82H12Z',WH)+P_('M12 82L30 62H70L88 82M30 62V30H70V62M12 18L30 30M88 18L70 30')+R_(42,38,16,24,BR),balcony:()=>R_(32,12,36,46,BL)+P_('M50 12V58')+P_('M12 54H88M12 82H88','none','stroke-width="7"')+P_([20,32,44,56,68,80].map(x=>`M${x} 54V82`).join('')),
+ swing:()=>P_('M14 84L28 14H72L86 84','none','stroke-width="7"')+P_('M40 14V62M60 14V62')+R_(33,60,34,9,PK,2),hill:()=>P_('M6 76Q34 18 62 76Z',GN)+P_('M40 76Q66 40 94 76Z','#6cc76f'),lake:()=>C_(50,60,40,BL,21)+P_('M28 56Q35 50 42 56T56 56M44 68Q51 62 58 68T72 68','none',`stroke="${WH}"`)+P_('M20 40L28 16L36 40Z',GN),
+ root:()=>P_('M50 46V10M50 24L66 12','none',`stroke="${GN}" stroke-width="8"`)+P_('M10 46H90')+P_('M50 46V88M50 54L26 80M50 54L74 80M50 66L38 88M50 66L62 88','none',`stroke="${PK}" stroke-width="6"`),tail:()=>C_(40,60,26,YE,18)+C_(20,40,13,YE)+P_('M64 56Q92 54 82 18','none',`stroke="${PK}" stroke-width="10"`)+P_('M28 74V88M52 74V88','none','stroke-width="7"'),
+ playground:()=>P_('M22 84V28M38 84V28M22 44H38M22 58H38M22 72H38')+P_('M38 28Q56 34 62 60T92 80','none',`stroke="${PK}" stroke-width="10"`),block:()=>R_(16,50,32,32,PK,3)+R_(52,50,32,32,TE,3)+R_(34,16,32,32,YE,3)+T_('A',50,40,22)+T_('B',32,74,22)+T_('C',68,74,22)};
+const EMO=/\p{RI}\p{RI}|\p{Emoji}(?:\p{EMod}|️)?(?:‍\p{Emoji}(?:\p{EMod}|️)?)*/gu;
+function art(c){if(c[1]===':'){const k=c[0],v=c.slice(2),n=[...v].length;
+   if(k==='s')return DRAW[v]();if(k==='p')return POSI[v]();if(k==='m')return MEAS[v]();
+   if(k==='c')return P_('M50 14C64 8 72 22 82 30C96 42 82 54 84 66C84 84 66 78 54 86C40 92 34 78 22 76C6 70 18 54 14 44C10 26 34 30 50 14Z',v);
+   if(k==='d'){const q={N:[50,82,50,20],S:[50,18,50,80],E:[18,50,80,50],W:[82,50,20,50]}[v],vt=v==='N'||v==='S';return C_(50,50,36,WH)+A_(...q)+T_(v,vt?70:50,vt?57:36,20)}
+   if(k==='k')return R_(16,20,68,64,WH,5)+P_('M16 38V25Q16 20 21 20H79Q84 20 84 25V38Z',PK)+P_('M32 12V26M68 12V26','none','stroke-width="6"')+T_(v,50,n>2?69:72,n>2?22:27);
+   if(k==='n')return P_('M50 8L60 22L77 16L78 34L94 42L83 55L90 72L72 74L66 91L50 81L34 91L28 74L10 72L17 55L6 42L22 34L23 16L40 22Z',YE)+T_(v,50,n>3?60:n>2?62:n>1?64:66,n>3?22:n>2?28:n>1?34:44);
+   return R_(14,28,72,44,WH,5)+T_(v,50,n>2?60:62,n>2?27:32)}
+  const e=c.match(EMO)||[],n=e.length,x=[[50],[30,70],[22,50,78]][n-1]||[50],z=[56,33,24][n-1]||30;return e.slice(0,3).map((s,i)=>T_(s,x[i],50+z*.36,z)).join('')}
+const hue=x=>(x.i*50+x.g*25)%360;
+const vcol=x=>`hsl(${hue(x)} 85% 66%)`, facCol=g=>`hsl(${g*30-30} 80% 66%)`;
+const badge=(inner,col)=>`<svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><g stroke="${BK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" font-family="Noto Sans TC,PingFang TC,sans-serif"><circle cx="50" cy="50" r="47.5" fill="${col}"/>${inner}</g></svg>`;
+/* 沒有示意圖的字用首字母徽記 */
+const ico=x=>x.ic?badge(art(x.ic),`hsl(${hue(x)} 75% 84%)`):badge(`<circle cx="50" cy="50" r="38" fill="#241a36"/>`+T_(esc(x.w[0].toUpperCase()),50,70,56,vcol(x),'style="font-family:Bangers,Arial Black,sans-serif;font-weight:400"'),vcol(x));
 /* 威脅級：字越長、失手越多越高 */
 const threat=x=>{const c=C(x.w);return 'DCBAS'[Math.min(4,(x.w.length<=4?0:x.w.length<=7?1:2)+(c?c.l:0))]};
-const seal=(x,q)=>`<div class="seal s${x.i%3}" style="--v:${vcol(x)}"><span>${q?'?':esc(x.w[0])}</span></div>`;
-const thr=x=>`<div class="thr t${threat(x)}" style="--v:${vcol(x)}">${threat(x)}</div>`;
-const facCol=g=>`hsl(${g*30-30} 80% 66%)`;
-const facPic=(g,ratio,hid)=>`<div class="v${hid?' h':''}" style="--v:${facCol(g)}">${pic(g,ratio,hid)}</div>`;
 
 /* ========== 畫面 ========== */
 let view='home', sub=null, T0=0, cur=null, combo=0, note='';
@@ -421,36 +454,36 @@ function home(){const m=WORDS.filter(x=>mastered(x.w)).length,g=curGroup(),live=
   const p=m/WORDS.length*100,num=n=>`<span class="big">${n}</span>`;
   const mis=live?`<h3>戰鬥進行中</h3><h2>${FAC[W.get(R.q[R.i].w).g].t}</h2><p>打到第${num(R.i+1)}張，共${num(R.q.length)}張</p>`
    :fin?`<h3>今日戰線已守住</h3><h2>連續 ${streak()} 天</h2><p>${nn?`想趁勢超前，下一批是${FAC[g].t}，新字${num(nn)}個`:'明天見。'}</p>`
-   :nn||due?`<h3>今天的戰場</h3><h2>${nn?FAC[g].t:'只有複習'}</h2><p>${nn?`新字${num(nn)}個`:''}${nn&&due?'，':''}${due?`複習${num(due)}張`:''}</p><p class="dim">${nn?`敵方：${FAC[g].n}。這組還有 ${unseen(g).length} 個沒見過。`:''}${S.set.half?'減量模式中。':''}</p>`
+   :nn||due?`<h3>今天的戰場</h3><h2>${nn?FAC[g].t:'只有複習'}</h2><p>${nn?`新字${num(nn)}個`:''}${nn&&due?'，':''}${due?`複習${num(due)}張`:''}</p><p class="dim">${nn?`敵方：${FAC[g].n}，還有 ${unseen(g).length} 個沒見過。`:''}${S.set.half?'減量模式中。':''}</p>`
    :`<h3>今天沒有要打的字</h3><h2>休息也是戰術</h2>`;
   const dock=live?`<button class="btn big" data-a="resume">繼續戰鬥</button>`:fin?(nn?`<button class="btn teal" data-a="extra">再來 ${nn} 個</button>`:'')+(due?`<button class="btn" data-a="start">複習到期的字</button>`:''):nn||due?`<button class="btn big" data-a="start">開戰！</button>`:'';
   paint(`<div class="panel mission">${mis}</div>
 <div class="panel stand">${hero()}<div class="cap"><div class="nm"><small>替身</small>單字守望者</div><div style="text-align:right"><div class="pct">${p<10?p.toFixed(1):Math.floor(p)}<small>%</small></div><div style="font-weight:700;font-size:14px">完整度　精熟 ${m}/${WORDS.length}</div></div></div></div>
-<div class="panel"><h3>替身能力值</h3>${radar()}</div><p class="dim" style="text-align:center">第 ${phase().id} 階段・${phase().name}</p>`,false,dock)}
+<button class="btn ghost" data-a="mile">連續 ${streak()} 天・看里程碑</button>
+<div class="panel"><div class="hd">${ava}<div><h3 style="margin:0">守望者面板</h3><p class="dim">答得越多，能力越準。</p></div></div>${radar()}</div><p class="dim" style="text-align:center">第 ${phase().id} 階段・${phase().name}</p>`,false,dock)}
 
 /* 戰鬥 */
-/* mode: q 出題前（遮名遮字）、s 覺醒懸念（剪影＋敵人名）、o 揭曉；flash=剛揭曉，擬聲字播一次就移除 */
-function foeBox(x,mode,flash){const f=FAC[x.g],ar=innerHeight<640?.44:.58;
-  return `<div class="arena${mode==='o'?'':' hid'}" style="aspect-ratio:1/${ar}">${flash?`<div class="reveal" style="position:absolute;inset:0">${look(x,ar,false)}</div>`:look(x,ar,mode!=='o')}${mode==='q'?'':thr(x)}<div class="info">${mode==='q'?'？？？<small>敵方使者接近中</small>':esc(x.foe)+`<small>${f.n}・威脅級 ${threat(x)}</small>`}</div>${seal(x,mode==='q')}${flash?`<div class="sfx">${f.s}</div>`:''}</div>`}
-const dropSfx=()=>{foeT=setTimeout(()=>{const s=$('.arena .sfx');if(s)s.remove()},900)};
-const wordBox=(x,alt)=>`<div class="row" style="align-items:center"><div><div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div>${alt&&x.alt?`<div class="dim">也寫作 ${esc(x.alt)}</div>`:''}<div class="zh">${esc(x.zh)} <span class="dim">${POS[x.pos]}</span></div></div><button class="say${playing?' on':''}" data-a="say" data-v="${esc(x.w)}" aria-label="聽發音">${SPK}</button></div>${sent(x)}`;
+/* mode: q 出題前（不給示意圖，防洩答案）、s 覺醒、o 答完揭曉；flash=剛作答，特效播一次就移除 */
+function stage(x,mode,flash,pose='idle'){const f=FAC[x.g];
+  return `<div class="arena${flash&&pose!=='miss'?' go':''}" style="--s:${f.c};aspect-ratio:1/${innerHeight<640?.42:.54}">${guard(pose)}<div class="show${flash?' pop':''}">${mode==='q'?'<div class="qm">？</div>':x.ic?ico(x):`<div class="bub">${esc(x.ex).replace(/\[(.+?)\]/,'<b>$1</b>')}</div>`}</div><div class="foe">${mode==='q'?'敵方使者接近中':`敵人：<b>${esc(x.foe)}</b>・威脅級 ${threat(x)}`}</div>${flash&&pose!=='miss'?`<div class="sfx">${f.s}</div>`:''}</div>`}
+const dropSfx=()=>{foeT=setTimeout(()=>document.querySelectorAll('.arena .sfx,.arena .fist').forEach(s=>s.remove()),950)};
+const wordBox=(x,alt)=>`<div class="row" style="align-items:center"><div><div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div>${alt&&x.alt?`<div class="dim">也寫作 ${esc(x.alt)}</div>`:''}<div class="zh">${esc(x.zh)} <span class="dim">${POS[x.pos]}</span></div></div><button class="say${playing?' on':''}" data-a="say" data-v="${esc(x.w)}" aria-label="聽發音">${SPK}</button></div>${x.ic?sent(x):`<p class="dim" style="margin-top:8px;font-size:17px">${esc(x.tr)}</p>`}`;
 function battle(flash){const R=S.run;if(!R||R.date!==today()){view='home';return home()}
   while(R.i<R.q.length&&R.q[R.i].m==='k'&&captured(R.q[R.i].w)&&!(cur&&cur.i===R.i))R.i++; /* 秒殺後離開再回來，跳過已完成的 */
-  if(R.i>=R.q.length){if(!R.end){R.end=true;day().f=1;save()}view='settle';return settle()}
+  if(R.i>=R.q.length){const first=!R.end&&!day().f,fin=!R.end;if(fin){R.end=true;day().f=1;save()}view='settle';settle();if(fin)milestone(first);return}
   const q=R.q[R.i],x=W.get(q.w),kill=q.m==='k';
   const bar=`<div class="prog"><button class="x" data-a="go" data-v="home" aria-label="離開戰鬥">✕</button><div class="bar"><i style="width:${R.i/R.q.length*100}%"></i></div><b>第 ${R.i+1} / 共 ${R.q.length} 張</b>${mini()}</div>`;
   arm();
-  if(q.m==='a'){if(!cur||!cur.aw||cur.i!==R.i||cur.w!==q.w)cur={aw:true,i:R.i,w:q.w,rev:false};
-    paint(bar+foeBox(x,cur.rev?'o':'s',flash)+`<div class="panel"><div class="tag">${cur.rev?'真面目揭曉':q.f?'沒秒殺成，沒關係，照常認識它':'覺醒・新字'}</div>${wordBox(x,true)}</div>`,true,
-     cur.rev?'<button class="btn" data-a="next">下一張</button>':(q.f?'':'<button class="btn ghost sub" data-a="know">秒殺挑戰<small>早就會了？5 秒一題</small></button>')+'<button class="btn" data-a="met">記下了</button>',true);
-    if(flash)dropSfx();return}
+  if(q.m==='a'){if(!cur||!cur.aw||cur.i!==R.i||cur.w!==q.w)cur={aw:true,i:R.i,w:q.w};
+    return paint(bar+stage(x,'s')+`<div class="panel"><div class="tag">${q.f?'沒秒殺成，沒關係，照常認識它':'覺醒・新字'}</div>${wordBox(x,true)}</div>`,true,
+     (q.f?'':'<button class="btn ghost sub" data-a="know">秒殺挑戰<small>早就會了？5 秒一題</small></button>')+'<button class="btn" data-a="met">記下了</button>',true)}
   if(!cur||cur.aw||cur.i!==R.i||cur.w!==q.w){const c=C(q.w),L=canListen(x)&&(c?c.t!=='L':rnd(2)===0);
     const kind=L?'L':kill||(c&&c.b>=2&&!q.re)?'D':'C';cur={i:R.i,w:q.w,kind,op:choices(x,kind),pick:null};T0=Date.now()}
   const zh=cur.kind==='L',done=cur.pick!==null,ok=done&&cur.op[cur.pick]===x,lab=cur.op.map(y=>zh?y.zh:y.w);
-  paint(bar+foeBox(x,done?'o':'q',flash)+(kill&&!done?'<div class="fuse" role="timer" aria-label="限時 5 秒"><i></i></div>':'')+`<div class="panel">${done?`<div class="verdict" style="color:var(${ok?'--teal':'--red'})">${kill?'秒殺！直接精熟':ok?'命中！':'被閃開了，看清楚它的真面目'}</div>${wordBox(x)}`
+  paint(bar+stage(x,done?'o':'q',flash,!flash?'idle':!ok?'miss':kill||combo>=2?'rush':'hit')+(kill&&!done?'<div class="fuse" role="timer" aria-label="限時 5 秒"><i></i></div>':'')+`<div class="panel">${done?`<div class="verdict" style="color:var(${ok?'--teal':'--red'})">${kill?'秒殺！直接精熟':ok?'命中！':'被閃開了，再看清楚一次'}</div>${wordBox(x)}`
    :`<div class="tag">${kill?'秒殺挑戰・5 秒・':q.re?'隊尾再戰・':''}${zh?'聽發音，選中文意思':cur.kind==='D'?'小心混淆，選出空格的字':'選出空格的字'}</div>${zh?hearBtn(x.w):sent(x,true)}`}</div>
 ${done&&ok?'':`<div class="opts${done?'':' in'}">${cur.op.map((y,j)=>`<button class="opt ${done?(y===x?'ok':j===cur.pick?'no':''):''}" ${done?'disabled':''} data-a="pick" data-v="${j}">${esc(lab[j])}${done&&j===cur.pick&&y!==x?` <small>＝${esc(zh?y.w:y.zh)}</small>`:''}</button>`).join('')}</div>`}`,true,
-   !done?'':kill?'<button class="btn" data-a="next">下一張</button>':!ok?`<button class="btn red sub" data-a="grade" data-v="0">排回隊尾再戰<small>今天最後再考一次，明天也會再來</small></button>`
+   !done?'':kill?'<button class="btn teal sub" data-a="next">下一張<small>已精熟，14 天後抽查一次</small></button>':!ok?`<button class="btn red sub" data-a="grade" data-v="0">排回隊尾再戰<small>今天最後再考一次，明天也會再來</small></button>`
     :[['red','忘記了'],['','有點難'],['teal','記住了']].map(([c,n],g)=>`<button class="btn ${c} sub" data-a="grade" data-v="${g}">${n}<small>${whenText(q,g)}</small></button>`).join(''),true);
   if(flash)dropSfx();
   if(!done&&!cur.said){const me=cur;cur.said=true;if(zh){sayEn(x.w,()=>startFuse(me));if(kill)setTimeout(()=>{if(ttsOK&&!playing)startFuse(me)},2500)}else if(kill)setTimeout(()=>startFuse(me),300)}}
@@ -469,38 +502,45 @@ function pick(j){if(!cur||cur.pick!==null)return;const R=S.run,q=R.q[R.i],x=W.ge
   if(cur&&cur.kind!=='L')sayEn(x.w);else hush();
   if(combo>=2)fx(combo)}
 function fx(n){const k=Math.min(5,n),sp=[[0,0],[-24,-22],[24,-13],[-22,18],[23,25]];
-  $('#fx').innerHTML=`<div class="combo">${sp.slice(0,k).map(([x,y],i)=>`<p style="font-size:${[62,42,46,40,50][i]}px;left:calc(50% + ${x}vw - 2em);top:calc(42% + ${y}vh);animation-delay:${i*.09}s">歐啦！</p>`).join('')}<em>${n} HIT!</em></div>`;
+  $('#fx').innerHTML=`<div class="combo"><div class="cut"><div>${heroImg}</div></div>${sp.slice(0,k).map(([x,y],i)=>`<p style="font-size:${[62,42,46,40,50][i]}px;left:calc(50% + ${x}vw - 2em);top:calc(42% + ${y}vh);animation-delay:${i*.09}s">歐啦！</p>`).join('')}<em>${n} HIT!</em></div>`;
   app.classList.remove('shake');void app.offsetWidth;app.classList.add('shake');clearTimeout(fx.t);fx.t=setTimeout(clearFx,1000)}
+/* 里程碑：連續天數、精熟字數 */
+const MILE=[1,3,7,14,21,30,50,75,100,150], WMILE=[50,100,200,300,400,600,800,1000,WORDS.length];
+const mastN=()=>WORDS.filter(x=>mastered(x.w)).length;
+function milestone(first){const n=streak(),m=mastN(),w=WMILE.filter(v=>S.run.m0<v&&m>=v).pop();if(w)mileCard(`精熟 ${w} 字`);else if(first&&MILE.includes(n))mileCard(`連續 ${n} 天`)}
+function mileCard(big){const n=streak(),m=mastN(),nx=MILE.find(v=>v>n),nw=WMILE.find(v=>v>m),md=(l,v,u)=>`<div class="medals">${l.map(k=>`<span class="${v>=k?'on':''}">${k}${u}</span>`).join('')}</div>`;
+  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="panel stand">${hero()}<div class="cap" style="display:block;text-align:center"><div class="sfx" style="font-size:38px;line-height:1.25">${big||`連續 ${n} 天`}</div><b>${big?'里程碑達成！':nx?`再 ${nx-n} 天就到下一座里程碑`:'所有天數里程碑都達成了！'}</b></div></div><button class="btn" data-a="close">繼續</button>
+<div class="panel"><h3>連續天數</h3>${md(MILE,n,' 天')}<h3 style="margin-top:14px">精熟字數</h3>${md(WMILE,m,'')}${nw?`<p class="dim" style="margin-top:8px">已精熟 ${m} 字，再 ${nw-m} 字到下一座。</p>`:''}</div></div></div>`}
 function next(){clearFx();stopFuse();hush();S.run.i++;cur=null;save();battle();const q=S.run.q[S.run.i];if(q&&q.m==='a'&&view==='battle')sayEn(q.w);scrollTo(0,0)}
 function settle(){const R=S.run;if(!R)return go('home');const g=curGroup(),n=g?Math.min(batch(),unseen(g).length):0,t=R.ok+R.no,K=R.kill,cap=R.cap.filter(w=>!K.includes(w)),chips=l=>l.map(w=>`<span>${esc(w)} ${esc(W.get(w).zh.split('；')[0])}</span>`).join('');
   paint(`<div class="panel stand" style="text-align:center"><div style="max-width:210px;margin:auto">${hero()}</div><div class="cap" style="display:block"><div class="sfx" style="font-size:38px;line-height:1.2">戰鬥結束！</div><b>連續 ${streak()} 天守住戰線</b></div></div>
+<button class="btn ghost" data-a="mile">看里程碑</button>
 <div class="panel"><div class="nums"><div><b>${R.learn.length}</b>新學的字</div><div><b>${K.length}</b>今日秒殺</div><div><b>${cap.length}</b>連對收服</div><div><b>${t?pc(R.ok,t)+'%':'—'}</b>命中率</div></div><p class="dim" style="margin-top:10px">估計剩餘缺口 ${gap()} 字</p></div>
 ${K.length?`<div class="panel"><h3>秒殺名單</h3><div class="chips">${chips(K)}</div></div>`:''}
 ${cap.length?`<div class="panel"><h3>收服名單</h3><div class="chips">${chips(cap)}</div></div>`:''}
 ${R.bad.length?`<div class="panel"><h3>明天再戰</h3><div class="chips">${chips(R.bad)}</div></div>`:''}`,true,`${n?`<button class="btn teal sub" data-a="extra">再來 ${n} 個<small>${FAC[g].t}</small></button>`:''}<button class="btn" data-a="go" data-v="home">收工</button>`)}
 
 /* 圖鑑 */
-const facSeal=g=>`<div class="seal zh s${g%2?0:2}" style="--v:${facCol(g)}"><span>${FAC[g].y}</span></div>`;
-function codex(){if(sub)return facPage(sub);paint(`<div class="panel" style="padding:10px 14px"><h2>敵方圖鑑・12 勢力</h2><p class="dim">連對 2 次或秒殺就能收服。</p></div><div class="facs">`+GROUPS.map(g=>{const n=byG[g].filter(x=>captured(x.w)).length,t=byG[g].length;
-  return `<button class="fac" data-a="fac" data-v="${g}" style="--v:${facCol(g)}"><div class="th">${facPic(g,.82,n<t)}${facSeal(g)}</div>${FAC[g].n}<small>${FAC[g].t}</small><small>${n}/${t}</small></button>`}).join('')+'</div>')}
-/* 單字格：沒遇過只給首字母，遇過未收服顯示單字＋剪影，收服點亮 */
-function facPage(g){const f=FAC[g],n=byG[g].filter(x=>captured(x.w)).length,all=n===byG[g].length;
-  paint(`<button class="btn ghost" data-a="go" data-v="codex">回 12 勢力</button><div class="panel"><h2>${f.n}</h2><p>${f.t}・收服 ${n}/${byG[g].length}</p></div>
-<div class="ecard rep" style="--c:${f.c}">${facPic(g,1.25,!all)}${facSeal(g)}</div>
-<button class="btn ${all?'':'ghost'}" data-a="boss" data-v="${g}">${all?'看首領大圖卡':`首領未現身，還差 ${byG[g].length-n} 個`}</button>
-<div class="grid">${byG[g].map(x=>{const c=captured(x.w);return `<button class="cell ${c?'':'off'}" style="--c:${f.c}" data-a="card" data-v="${esc(x.w)}" ${c?'':'disabled'}>${look(x,1.3,!c)}${seal(x)}${thr(x)}<span>${c||C(x.w)?esc(x.w):esc(x.w[0])+'＿＿'}</span></button>`}).join('')}</div>`)}
+const facIco=g=>badge(art(FAC[g].ic),'#fff8e7');
+function codex(){if(sub)return facPage(sub);paint(`<div class="panel" style="padding:10px 14px"><div class="hd">${ava}<div><h2>單字收藏牆・12 組</h2><p class="dim">連對 2 次或秒殺就能收服點亮。</p></div></div></div><div class="facs">`+GROUPS.map(g=>{const n=byG[g].filter(x=>captured(x.w)).length,t=byG[g].length;
+  return `<button class="fac" data-a="fac" data-v="${g}" style="--v:${facCol(g)}"><div class="th">${facIco(g)}</div>${FAC[g].t}<small>${FAC[g].n}</small><small>${n}/${t}</small></button>`}).join('')+'</div>')}
+/* 單字格：單字＋示意圖，未收服灰階、收服點亮 */
+function facPage(g){const f=FAC[g],t=byG[g].length,n=byG[g].filter(x=>captured(x.w)).length,all=n===t;
+  paint(`<button class="btn ghost" data-a="go" data-v="codex">回 12 組</button><div class="panel"><div class="hd">${ava}<div><h2>${f.t}</h2><p>敵方：${f.n}・收服 ${n}/${t}</p></div></div><div class="bar" style="margin-top:12px"><i style="width:${n/t*100}%"></i></div><p class="dim" style="margin-top:8px">${all?'整組收服！':`灰色的還沒收服，再 ${t-n} 個就集滿。`}</p></div>
+${all?`<button class="btn" data-a="boss" data-v="${g}">看整組紀念卡</button>`:''}
+<div class="grid">${byG[g].map(x=>{const c=captured(x.w);return `<button class="cell ${c?'':'off'}" style="--c:${f.c};--v:${vcol(x)}" data-a="card" data-v="${esc(x.w)}" ${c?'':'disabled'}>${ico(x)}<span>${esc(x.w)}</span></button>`}).join('')}</div>`)}
 function hint(x){const l=WORDS.filter(y=>y!==x&&y.w.length>2&&x.w.length>2&&!clash(x,y)).map(y=>[alike(x,y),y]).sort((a,b)=>a[0]-b[0])[0];
-  return l&&l[0]<=.2?`別跟 ${l[1].w}（${l[1].zh.split('；')[0]}）搞混。`:`想起這句就認得出它：${x.ex.replace(/[[\]]/g,'')}`}
+  return l&&l[0]<=.2?`別跟 ${l[1].w}（${l[1].zh.split('；')[0]}）搞混。`:'看到上面那句，就認得出它。'}
 function openCard(w){const x=W.get(w),f=FAC[x.g],c=C(w);if(!x||!captured(w))return;
-  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="ecard" style="--c:${f.c}">${look(x,1.7,false,1.6)}${thr(x)}${seal(x)}<div class="bd"><div class="en">${esc(x.foe)}</div><div class="row" style="align-items:center;margin-top:8px"><div><div class="word${w.length>12?' long':''}">${esc(w)}</div><div class="zh" style="color:var(--ink)">${esc(x.zh)}</div></div><button class="say" data-a="say" data-v="${esc(w)}" aria-label="播放發音">${SPK}</button></div>
-<div class="kv"><b>勢力</b><span>${f.n}（${f.t}）</span><b>威脅級</b><span>${threat(x)}${c.l?`・讓你失手 ${c.l} 次`:''}</span><b>弱點</b><span>${esc(hint(x))}</span><b>狀態</b><span>${c.k===1?'秒殺收服・精熟':c.k?'已收服（鑑定時就會）':mastered(w)?'已收服・精熟':'已收服'}</span></div></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
+  $('#modal').innerHTML=`<div class="modal" data-a="close"><div>${stage(x,'o')}<div class="panel">${wordBox(x,true)}
+<div class="kv"><b>敵人</b><span>${esc(x.foe)}（${f.n}）</span><b>威脅級</b><span>${threat(x)}${c.l?`・讓你失手 ${c.l} 次`:''}</span><b>弱點</b><span>${esc(hint(x))}</span><b>狀態</b><span>${c.k===1?'秒殺收服・精熟':c.k?'已收服（鑑定時就會）':mastered(w)?'已收服・精熟':'已收服'}</span></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
 function boss(g){const f=FAC[g];if(!byG[g].every(x=>captured(x.w)))return;
-  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="ecard full" style="--c:${f.c}">${pic(g,0)}${facSeal(g)}<div class="bd"><div class="en" style="font-size:29px">${f.n}・首領</div><p>${f.t}的 ${byG[g].length} 名使者全數收服。這個勢力已經歸順單字守望者。</p></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
+  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="panel stand">${hero()}<div class="cap" style="display:block"><div class="nm"><small>整組收服</small>${f.t}</div><p>${f.n}的 ${byG[g].length} 名使者全數歸順單字守望者。</p></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
 
 /* 戰報：家長／老師檢視 */
 function report(){const s=S.stat,a=x=>x[1]?`${pc(...x)}%<small>（${x[1]} 題對 ${x[0]} 題）</small>`:'還沒有作答',m=WORDS.filter(x=>mastered(x.w)).length;
   const sw=(k,v,on)=>`<button class="sw ${on?'on':''}" data-a="${k}" data-v="${v}" aria-pressed="${!!on}">${on?'開':'關'}</button>`;
-  paint(`<div class="panel"><h2>戰報</h2><p class="dim">給家長和老師看的進度。</p></div>
+  paint(`<div class="panel"><div class="hd">${ava}<div><h2>戰報</h2><p class="dim">給家長和老師看的進度。</p></div></div></div>
 <div class="panel"><div class="nums"><div><b>${gap()}<small> 字</small></b>估計缺口</div><div><b>${m}<small> 字</small></b>已精熟</div><div><b>${streak()}<small> 天</small></b>連續天數</div><div><b>${weekNew()}<small> 字</small></b>近 7 天新學</div></div></div>
 <div class="panel"><h3>正確率</h3><div class="kv" style="margin-top:0"><b>認讀</b><span>${a(s.read)}</span><b>聽力</b><span>${a(s.listen)}</span><b>克漏字</b><span>${a(s.cloze)}</span><b>平均作答</b><span>${s.time[1]?(s.time[0]/s.time[1]/1000).toFixed(1)+' 秒':'—'}</span></div><p class="dim" style="margin-top:8px">三種題型分開計算，含鑑定成績，不含秒殺挑戰。克漏字是熟字的易混淆題，所以通常比較低。</p></div>
 <div class="panel"><h3>各組完成度（已精熟）</h3>${groupBars(false)}<p class="dim">精熟：複習間隔已到 14 天以上、秒殺成功，或鑑定時就會。</p></div>
@@ -519,15 +559,16 @@ const ACT={go,
  dpick(v){const d=S.diag;if(view!=='diag'||d.done||!cur||cur.fb)return;const j=+v,me=cur,ok=j>=0&&cur.op[j].w===cur.w;cur.fb=true;d.res.push(j<0?2:ok?1:0);day().a++;hush();save();
   const t=$('#dt');t.textContent=j<0?'先放過它':ok?'命中！':'被閃開了';t.className='tag '+(j<0?'':ok?'hit':'miss');
   document.querySelectorAll('#app .opt,#dock .btn').forEach(b=>{b.disabled=true;if(j>=0&&b.dataset.v===v)b.classList.add(ok?'hit':'miss')});
-  if(j>=0&&!ok)app.classList.add('shake');
-  setTimeout(()=>{app.classList.remove('shake');if(cur===me&&view==='diag'){cur=null;diagQ();scrollTo(0,0)}},480)},
+  if(j>=0)$('#fx').innerHTML=`<div class="popfx${ok?'':' no'}">${ava}<b>${ok?'命中！':'被閃開了'}</b></div>`;if(j>=0&&!ok)app.classList.add('shake');
+  setTimeout(()=>{if(cur===me)clearFx();if(cur===me&&view==='diag'){cur=null;diagQ();scrollTo(0,0)}},480)},
  per(v){S.set.per=+v;save();render()},
  start(){startRun(false);combo=0;cur=null;view='battle';enter()},
  extra(){startRun(true);combo=0;cur=null;view='battle';enter()},
  resume(){combo=0;cur=null;view='battle';enter()},
  say(v){const me=cur;sayEn(v,()=>{if(me)startFuse(me)})}, /* 自動播放被擋時，點播放後才開始倒數 */
- met(){if(cur&&cur.aw&&!cur.rev){cur.rev=true;battle(true);scrollTo(0,0)}},
- next(){const R=S.run,q=R.q[R.i];if(cur&&((cur.aw&&cur.rev)||(q.m==='k'&&cur.pick!==null)))next()},
+ met(){if(cur&&cur.aw)next()},
+ mile(){mileCard()},
+ next(){const R=S.run,q=R.q[R.i];if(cur&&q.m==='k'&&cur.pick!==null)next()},
  know(){const R=S.run,q=R.q[R.i];if(q.m!=='a'||q.f)return;hush();q.m='k';cur=null;save();battle();scrollTo(0,0)},
  pick(v){pick(+v)},
  grade(v){if(!cur||cur.pick===null)return;const R=S.run,q=R.q[R.i],t=cur.kind==='L'?'L':'R';grade(q,+v);C(q.w).t=t;next()},
