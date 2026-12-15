@@ -1,0 +1,99 @@
+food|n|食物|Thai food is very hot.|泰國食物很辣。
+breakfast|n|早餐|I had eggs for breakfast.|我早餐吃蛋。
+lunch|n|午餐|We eat lunch at noon.|我們中午吃午餐。
+dinner|n|晚餐|Dad is cooking dinner tonight.|爸爸今晚煮晚餐。
+meal|n|一餐|This is my first meal today.|這是我今天的第一餐。
+snack|n|點心|I want a snack after school.|我放學後想吃點心。
+fruit|n|水果|Eat some fruit every day.|每天吃些水果。
+apple|n|蘋果|This apple is red and sweet.|這顆蘋果又紅又甜。
+banana|n|香蕉|The monkey ate a banana.|猴子吃了一根香蕉。
+grape|n|葡萄|He put a grape in his mouth.|他放了一顆葡萄到嘴裡。
+guava|n|芭樂|This guava is hard and green.|這顆芭樂又硬又綠。
+lemon|n|檸檬|Add some lemon to the tea.|在茶裡加些檸檬。
+orange|n|柳橙|I drink orange juice every morning.|我每天早上喝柳橙汁。
+papaya|n|木瓜|I love papaya milk.|我愛木瓜牛奶。
+peach|n|桃子|The peach is soft and sweet.|這顆桃子又軟又甜。
+pear|n|梨子|She cut a pear for me.|她切了一顆梨子給我。
+strawberry|n|草莓|I want strawberry ice cream.|我想要草莓冰淇淋。
+tomato|n|番茄|Put a tomato in the sandwich.|在三明治裡放番茄。
+watermelon|n|西瓜|We eat watermelon in summer.|我們夏天吃西瓜。
+vegetable|n|蔬菜|Which vegetable do you hate?|你討厭哪種蔬菜？
+bean|n|豆子|There is a bean in the soup.|湯裡有一顆豆子。
+pumpkin|n|南瓜|She made pumpkin soup.|她煮了南瓜湯。
+meat|n|肉|He doesn't eat meat.|他不吃肉。
+beef|n|牛肉|I love beef noodles.|我愛牛肉麵。
+pork|n|豬肉|The pork is cooked well.|豬肉煮得很熟。
+chicken|n|雞肉；雞|We had fried chicken last night.|我們昨晚吃炸雞。
+ham|n|火腿|I want a ham sandwich.|我想要火腿三明治。
+steak|n|牛排|The steak was expensive.|那份牛排很貴。
+egg|n|蛋|I boiled an egg this morning.|我今早煮了一顆蛋。
+bread|n|麵包|The bread is still warm.|麵包還是溫的。
+bun|n|小圓麵包；包子|Grandpa eats a bun for breakfast.|爺爺早餐吃一個包子。
+toast|n|吐司|I put butter on my toast.|我在吐司上塗奶油。
+sandwich|n|三明治|She made me a sandwich.|她做了三明治給我。
+hamburger=burger|n|漢堡|He ate a big hamburger.|他吃了一個大漢堡。
+hot dog|n|熱狗|I bought a hot dog for you.|我買了熱狗給你。
+fries=French fries|n|薯條|Can I have some fries?|我可以來點薯條嗎？
+pizza|n|披薩|We ordered a large pizza.|我們點了大披薩。
+noodle|n|麵條|He makes great noodle soup.|他煮的湯麵很棒。
+rice|n|米飯|I want a bowl of rice.|我想要一碗飯。
+soup|n|湯|The soup is too salty.|這湯太鹹了。
+salad|n|沙拉|I had a salad for lunch.|我午餐吃沙拉。
+cheese|n|起司|Mice love cheese in cartoons.|卡通裡老鼠愛起司。
+butter|n|奶油|The cake needs more butter.|這蛋糕需要更多奶油。
+cake|n|蛋糕|Mom baked a birthday cake.|媽媽烤了生日蛋糕。
+cookie|n|餅乾|The cookie tastes like coffee.|這餅乾吃起來像咖啡。
+candy|n|糖果|Too much candy hurts your teeth.|太多糖果會傷牙齒。
+chocolate|n|巧克力|She gave me a box of chocolate.|她給我一盒巧克力。
+ice cream|n|冰淇淋|The ice cream is melting.|冰淇淋正在融化。
+pie|n|派|Grandma made an apple pie.|奶奶做了蘋果派。
+popcorn|n|爆米花|We ate popcorn at the movies.|我們看電影時吃爆米花。
+honey|n|蜂蜜|Bears like honey.|熊喜歡蜂蜜。
+sugar|n|糖|I don't want sugar in my tea.|我的茶不要加糖。
+salt|n|鹽|Add a little salt.|加一點鹽。
+oil|n|油|Put some oil in the pan.|在鍋裡放些油。
+water|n|水|Drink more water in summer.|夏天多喝水。
+ice|n|冰|Do you want ice in your cola?|你的可樂要加冰嗎？
+milk|n|牛奶|The cat is drinking milk.|貓正在喝牛奶。
+juice|n|果汁|I'd like a glass of juice.|我想要一杯果汁。
+tea|n|茶|My parents drink tea after dinner.|我爸媽晚餐後喝茶。
+coffee|n|咖啡|Coffee keeps me awake.|咖啡讓我保持清醒。
+drink|v|喝|You should drink some water.|你應該喝點水。
+eat|v|吃|We eat out on Fridays.|我們週五外食。
+cook|v|煮；烹調|Can your brother cook?|你哥哥會煮飯嗎？
+bake|v|烘烤|Let's bake some cookies.|我們來烤些餅乾吧。
+boil|v|煮沸；水煮|First, boil the water.|首先把水煮沸。
+fry|v|油炸；煎|Please fry two eggs for me.|請幫我煎兩顆蛋。
+burn|v|燒焦；燃燒|Don't burn the toast!|別把吐司烤焦了！
+taste|v|嚐起來|These noodles taste good.|這些麵嚐起來不錯。
+smell|v|聞起來|The flowers smell sweet.|這些花聞起來香甜。
+order|v|點餐；訂購|Are you ready to order?|準備好點餐了嗎？
+delicious|adj|美味的|This beef soup is delicious.|這牛肉湯很美味。
+yummy|adj|好吃的（口語）|"Yummy!" said the little kid.|「好吃！」小小孩說。
+sweet|adj|甜的|This cake is too sweet.|這蛋糕太甜了。
+hungry|adj|飢餓的|I'm hungry. Let's eat.|我餓了，我們吃飯吧。
+thirsty|adj|口渴的|I was thirsty after the race.|賽跑後我很口渴。
+full|adj|飽的；滿的|I'm full. I can't eat more.|我飽了，吃不下了。
+fresh|adj|新鮮的|The fish is very fresh.|這魚很新鮮。
+restaurant|n|餐廳|This restaurant opens at eleven.|這家餐廳十一點開。
+bakery|n|麵包店|The bakery sells good bread.|那家麵包店賣好吃的麵包。
+menu|n|菜單|May I see the menu?|我可以看菜單嗎？
+waiter|n|男服務生|The waiter brought us some water.|服務生端水給我們。
+waitress|n|女服務生|The waitress forgot our order.|女服務生忘了我們點的餐。
+bowl|n|碗|Put the rice in a bowl.|把飯放進碗裡。
+plate|n|盤子|She broke a plate.|她打破一個盤子。
+dish|n|菜餚；碟子|This dish is too hot for me.|這道菜對我太辣。
+cup|n|杯子|I want a cup of coffee.|我要一杯咖啡。
+glass|n|玻璃杯；玻璃|The glass fell and broke.|玻璃杯掉下來破了。
+bottle|n|瓶子|Bring a bottle of water.|帶一瓶水來。
+fork|n|叉子|Eat the cake with a fork.|用叉子吃蛋糕。
+knife|n|刀子|Be careful with that knife.|小心那把刀。
+spoon|n|湯匙|I need a spoon for my soup.|我需要湯匙喝湯。
+chopsticks|n|筷子|Can you use chopsticks?|你會用筷子嗎？
+pot|n|鍋子；壺|The soup is in the big pot.|湯在大鍋子裡。
+supermarket|n|超市|Mom went to the supermarket.|媽媽去了超市。
+market|n|市場|The night market is crowded.|夜市很擁擠。
+dozen|n|一打（12個）|I bought a dozen eggs.|我買了一打蛋。
+piece|n|一片；一塊|Do you want a piece of cake?|你想要一塊蛋糕嗎？
+pack|n|一包|He bought a pack of gum.|他買了一包口香糖。
+enough|adj|足夠的|We have enough food for everyone.|我們有足夠的食物給大家。

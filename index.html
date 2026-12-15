@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#15101f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="單字守望者">
+<title>單字守望者戰線</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2315101f'/%3E%3Cpath d='M8 32Q32 8 56 32Q32 56 8 32Z' fill='%23ffd02e'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23e6226f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Noto+Sans+TC:wght@500;700;900&display=swap">
+<style>
+:root{--bg:#15101f;--panel:#241a36;--panel2:#33254d;--ink:#fff8e7;--dim:#b9adcf;--gold:#ffd02e;--pink:#ff3d86;--teal:#1fd6c1;--red:#ff5a4d;--blk:#05030a;
+--tc:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--en:"Bangers","Arial Black",sans-serif}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{font:500 17px/1.55 var(--tc);color:var(--ink);background:var(--bg) radial-gradient(#2b2040 1.6px,transparent 1.8px) 0 0/13px 13px;min-height:100vh;min-height:100dvh;overflow-x:hidden}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation;border:0}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+#app{max-width:520px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 10px) 14px calc(env(safe-area-inset-bottom) + 92px)}
+#app.full{padding-bottom:calc(env(safe-area-inset-bottom) + 20px)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.logo{font-weight:900;font-size:19px;letter-spacing:1px}
+.logo b{color:var(--gold)}
+.count{background:var(--pink);color:#fff;border:3px solid var(--blk);font-weight:900;font-size:14px;padding:3px 10px;transform:skewX(-8deg);white-space:nowrap}
+.count b{font:400 21px/1 var(--en);letter-spacing:1px;margin:0 2px}
+.panel{position:relative;background:var(--panel);border:4px solid var(--blk);box-shadow:0 0 0 2px #4a3870,5px 6px 0 var(--blk);padding:14px;margin-bottom:16px}
+.panel h2,.panel h3{font-weight:900;line-height:1.25}
+.panel h2{font-size:22px}.panel h3{font-size:17px;margin-bottom:8px;color:var(--gold)}
+.dim{color:var(--dim);font-size:15px}
+.stand{display:grid;grid-template-columns:43% 1fr;gap:6px;background:linear-gradient(115deg,#5b1f86 0 46%,#241a36 46.4%);overflow:hidden}
+.stand svg{width:100%;display:block}
+.stand .nm{font-weight:900;font-size:24px;line-height:1.15;text-shadow:3px 3px 0 var(--blk)}
+.stand .nm small{display:block;font-size:13px;color:var(--gold);letter-spacing:1px}
+.pct{font:400 50px/1 var(--en);color:var(--gold);text-shadow:3px 3px 0 var(--blk);margin-top:8px}
+.pct small{font-size:22px}
+.bar{height:14px;background:var(--blk);border:2px solid var(--blk);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold)}
+.btn{display:flex;width:100%;min-height:58px;align-items:center;justify-content:center;gap:8px;text-align:center;font-weight:900;font-size:19px;line-height:1.25;padding:10px 14px;color:var(--blk);background:var(--gold);border:4px solid var(--blk);box-shadow:4px 5px 0 var(--blk),0 0 0 2px #4a3870;margin-bottom:14px}
+.btn:active{transform:translate(3px,4px);box-shadow:1px 1px 0 var(--blk)}
+.btn.big{font-size:27px;min-height:76px;background:var(--pink);color:#fff;letter-spacing:3px}
+.btn.teal{background:var(--teal)}.btn.ghost{background:var(--panel2);color:var(--ink)}
+.btn.red{background:var(--red)}
+.btn small{font-size:14px;font-weight:700}
+.row{display:flex;gap:10px}.row>*{flex:1;min-width:0}
+.grade .btn{flex-direction:column;gap:0;padding:8px 4px;min-height:74px;font-size:18px}
+nav{position:fixed;z-index:20;left:0;right:0;bottom:0;background:#0b0713;border-top:4px solid var(--blk);box-shadow:0 -2px 0 #4a3870;padding-bottom:env(safe-area-inset-bottom)}
+nav div{max-width:520px;margin:auto;display:flex}
+nav button{flex:1;min-height:60px;background:none;color:var(--dim);font-weight:900;font-size:16px}
+nav button.on{color:var(--blk);background:var(--gold)}
+.sfx{font-weight:900;font-style:italic;color:var(--gold);-webkit-text-stroke:1.5px var(--blk);paint-order:stroke fill;letter-spacing:2px}
+.prog{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.prog .bar{flex:1}
+.x{width:46px;height:46px;background:var(--panel2);border:3px solid var(--blk);font-weight:900;font-size:20px;flex:none}
+.arena{position:relative;overflow:hidden;height:172px;border:4px solid var(--blk);box-shadow:0 0 0 2px #4a3870;margin-bottom:12px;background:var(--c,#444)}
+.arena::before{content:"";position:absolute;inset:-60%;background:repeating-conic-gradient(rgba(0,0,0,.34) 0 4deg,transparent 4deg 11deg)}
+.arena svg{position:absolute;height:162px;width:162px;right:8px;bottom:0}
+.arena.hid svg{filter:brightness(0) drop-shadow(0 0 2px #fff)}
+.arena .info{position:absolute;left:10px;top:10px;max-width:56%;background:var(--ink);color:var(--blk);border:3px solid var(--blk);padding:4px 9px;font-weight:900;font-size:15px;line-height:1.3}
+.arena .info small{display:block;font-size:13px;font-weight:700}
+.arena .sfx{position:absolute;left:10px;bottom:6px;font-size:29px;transform:rotate(-7deg)}
+.tag{display:inline-block;background:var(--blk);color:var(--gold);font-weight:900;font-size:14px;padding:2px 10px;margin-bottom:8px}
+.word{font-weight:900;font-size:36px;line-height:1.15;overflow-wrap:anywhere}
+.word.long{font-size:27px}
+.zh{font-size:22px;font-weight:700;color:var(--gold);line-height:1.35}
+.ex{font-size:20px;line-height:1.5;font-weight:700;margin-top:10px}
+.ex b{color:var(--gold);border-bottom:3px solid var(--pink)}
+.ex .gap{display:inline-block;min-width:84px;border-bottom:4px solid var(--gold)}
+.say{min-width:58px;width:58px;height:58px;flex:none;background:var(--teal);color:var(--blk);border:4px solid var(--blk);display:grid;place-items:center}
+.say svg{width:28px}
+.hear{width:100%;height:112px;display:flex;align-items:center;justify-content:center;gap:12px;font-weight:900;font-size:19px}
+.hear svg{width:52px}
+.opts{display:grid;gap:10px;margin-bottom:12px}
+.opt{min-height:58px;background:var(--ink);color:var(--blk);border:4px solid var(--blk);box-shadow:3px 4px 0 var(--blk);font-weight:700;font-size:19px;line-height:1.25;padding:8px 12px;text-align:left;overflow-wrap:anywhere}
+.opt.ok{background:var(--teal)}.opt.no{background:#ffb3ac}.opt[disabled]:not(.ok):not(.no){opacity:.45}
+.opt:active{transform:translate(2px,3px)}
+.verdict{font-weight:900;font-size:20px;margin-bottom:8px}
+.combo{position:fixed;inset:0;z-index:50;pointer-events:none;display:grid;place-items:center;overflow:hidden;animation:fade 1s forwards}
+.combo::before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(rgba(255,248,231,.85) 0 1.2deg,transparent 1.2deg 7deg);-webkit-mask:radial-gradient(circle,transparent 22%,#000 46%);mask:radial-gradient(circle,transparent 22%,#000 46%)}
+.combo p{position:absolute;font-weight:900;font-style:italic;color:var(--gold);-webkit-text-stroke:4px var(--blk);paint-order:stroke fill;animation:punch .28s backwards cubic-bezier(.2,2,.5,1);white-space:nowrap}
+.combo em{position:absolute;bottom:16%;font:400 42px/1 var(--en);color:#fff;-webkit-text-stroke:5px var(--pink);paint-order:stroke fill;letter-spacing:2px}
+@keyframes punch{from{transform:scale(3) rotate(12deg);opacity:0}}
+@keyframes fade{0%,72%{opacity:1}100%{opacity:0}}
+.shake{animation:shake .3s}
+@keyframes shake{25%{transform:translate(-6px,3px)}50%{transform:translate(6px,-3px)}75%{transform:translate(-3px,-2px)}}
+.fac{display:flex;width:100%;gap:12px;align-items:center;text-align:left;background:var(--panel);border:4px solid var(--blk);box-shadow:0 0 0 2px #4a3870;margin-bottom:12px;padding:8px}
+.fac svg{width:66px;height:66px;flex:none;background:var(--c);border:3px solid var(--blk)}
+.fac span{flex:1;min-width:0;font-weight:900;font-size:18px;line-height:1.3}
+.fac small{display:block;font-weight:500;font-size:14px;color:var(--dim)}
+.fac svg.sil{background:none;border-color:transparent}
+.sil{filter:brightness(0) drop-shadow(0 0 1px #fff)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cell{background:var(--c);border:3px solid var(--blk);padding:4px 2px 5px;font-weight:900;font-size:14px;line-height:1.2;color:#fff;min-width:0;overflow:hidden;text-shadow:0 1px 3px #000,0 0 2px #000}
+.cell svg{display:block;width:78%;margin:0 auto}
+.cell span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cell.off{background:#2a2140;color:var(--dim)}
+.modal{position:fixed;inset:0;z-index:40;background:rgba(5,3,10,.86);overflow:auto;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 20px)}
+.modal>div{max-width:440px;margin:auto}
+.ecard{background:var(--c);border:6px solid var(--blk);box-shadow:0 0 0 4px var(--gold);margin-bottom:16px;position:relative;overflow:hidden}
+.ecard .art{position:relative;overflow:hidden}
+.ecard .art::before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(rgba(0,0,0,.3) 0 4deg,transparent 4deg 11deg)}
+.ecard .art svg{position:relative;display:block;width:78%;margin:0 auto}
+.ecard .art .sfx{position:absolute;font-size:40px;left:8px;top:8px;transform:rotate(-9deg)}
+.ecard .art .sfx+.sfx{left:auto;top:auto;right:8px;bottom:10px;font-size:30px}
+.ecard .bd{background:#15101f;border-top:5px solid var(--blk);padding:14px}
+.ecard .en{font-weight:900;font-size:22px;line-height:1.25;color:var(--gold)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:16px;margin-top:10px}
+.kv b{color:var(--teal);white-space:nowrap}
+.gbar{display:grid;grid-template-columns:5.2em 1fr 4.4em;gap:8px;align-items:center;font-size:15px;font-weight:700;margin-bottom:7px}
+.gbar span:last-child{text-align:right;font-size:14px;color:var(--dim)}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.nums div{background:var(--panel2);border:3px solid var(--blk);padding:8px 10px;font-size:14px;color:var(--dim);line-height:1.35}
+.nums b{display:block;font:400 31px/1.1 var(--en);color:var(--gold);letter-spacing:1px}
+.nums b small{font:700 14px var(--tc);letter-spacing:0}
+.set{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;border-top:2px solid var(--panel2)}
+.set:first-of-type{border-top:0}
+.set span{font-weight:700}.set small{display:block;font-weight:500;font-size:14px;color:var(--dim);line-height:1.4}
+.sw{width:84px;min-height:46px;flex:none;border:3px solid var(--blk);background:var(--panel2);font-weight:900;font-size:16px}
+.sw.on{background:var(--teal);color:var(--blk)}
+textarea{width:100%;height:96px;background:var(--blk);border:3px solid #4a3870;padding:8px;font:14px/1.4 ui-monospace,Consolas,monospace;margin-bottom:12px;word-break:break-all;user-select:text;-webkit-user-select:text}
+.msg{font-weight:700;margin-bottom:12px;color:var(--teal)}.msg.bad{color:#ff9b92}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--panel2);border:2px solid var(--blk);padding:2px 9px;font-size:15px;font-weight:700}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}.combo{animation:fade 1s forwards!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav id="nav" hidden><div>
+<button data-a="go" data-v="home">戰線</button><button data-a="go" data-v="codex">圖鑑</button><button data-a="go" data-v="report">戰報</button>
+</div></nav>
+<div id="modal"></div><div id="fx"></div>
+<script>
+'use strict';
+/* ========== 字表：[英文, 其他形式, 詞性, 中文, 例句（[ ] 為挖空字）, 例句翻譯, 組別 1-12] ========== */
+const WORDS = [
+["baby","","n","嬰兒；寶寶","The [baby] is sleeping now.","寶寶現在在睡覺。",1],
+["boy","","n","男孩","That [boy] runs very fast.","那個男孩跑得很快。",1],
+["child","","n","小孩","Every [child] needs love.","每個小孩都需要愛。",1],
+["girl","","n","女孩","The [girl] is reading a comic.","那個女孩在看漫畫。",1],
+["giant","","n","巨人","The [giant] lives on a mountain.","那個巨人住在山上。",1],
+["guy","","n","傢伙；男生","He is a nice [guy].","他是個不錯的傢伙。",1],
+["kid","","n","小孩（口語）","The [kid] wants a new toy.","那小孩想要新玩具。",1],
+["king","","n","國王","The [king] lives in a castle.","國王住在城堡裡。",1],
+["queen","","n","女王；皇后","The [queen] wears a red dress.","女王穿著紅色洋裝。",1],
+["man","","n","男人","The [man] is my teacher.","那個男人是我的老師。",1],
+["woman","","n","女人","The [woman] sells flowers.","那個女人在賣花。",1],
+["person","","n","人（單數）","She is a happy [person].","她是個快樂的人。",1],
+["people","","n","人們","Many [people] like music.","很多人喜歡音樂。",1],
+["teenager","","n","青少年","The [teenager] plays online games.","那個青少年玩線上遊戲。",1],
+["neighbor","","n","鄰居","Our [neighbor] has three dogs.","我們的鄰居有三隻狗。",1],
+["visitor","","n","訪客；遊客","A [visitor] is at the door.","有位訪客在門口。",1],
+["stranger","","n","陌生人","Don't talk to that [stranger].","別跟那個陌生人說話。",1],
+["friend","","n","朋友","My best [friend] moved away.","我最好的朋友搬走了。",1],
+["husband","","n","丈夫","Her [husband] cooks every night.","她丈夫每晚煮飯。",1],
+["wife","","n","妻子","His [wife] is a singer.","他的妻子是歌手。",1],
+["father","dad, daddy","n","父親","My [father] drives a truck.","我父親開卡車。",1],
+["mother","mom, mommy","n","母親","My [mother] gets up early.","我母親很早起。",1],
+["parent","","n","父親或母親；家長","A [parent] came to our class.","一位家長來到我們班。",1],
+["brother","","n","兄弟","My [brother] is taller than me.","我哥哥比我高。",1],
+["sister","","n","姊妹","My [sister] loves pandas.","我妹妹很愛貓熊。",1],
+["son","","n","兒子","Their [son] is in college.","他們的兒子在念大學。",1],
+["daughter","","n","女兒","Her [daughter] is five years old.","她女兒五歲。",1],
+["grandfather","grandpa","n","祖父；外公","My [grandfather] tells good stories.","我爺爺很會講故事。",1],
+["grandmother","grandma","n","祖母；外婆","My [grandmother] grows vegetables.","我奶奶種菜。",1],
+["aunt","","n","阿姨；姑姑","My [aunt] lives in Tainan.","我阿姨住在台南。",1],
+["uncle","","n","叔叔；舅舅","My [uncle] fixes old cars.","我叔叔修理舊車。",1],
+["cousin","","n","堂（表）兄弟姊妹","My [cousin] is my age.","我表哥跟我同年。",1],
+["family","","n","家庭；家人","My [family] eats dinner together.","我們一家人一起吃晚餐。",1],
+["relative","","n","親戚","We visited a [relative] on Sunday.","我們週日拜訪了一位親戚。",1],
+["ghost","","n","鬼","He saw a [ghost] last night.","他昨晚看到鬼。",1],
+["god","","n","神","They pray to the sea [god].","他們向海神祈禱。",1],
+["actor","","n","男演員","The [actor] is in a new movie.","那位男演員演了新電影。",1],
+["actress","","n","女演員","The [actress] won a big prize.","那位女演員贏得大獎。",1],
+["boss","","n","老闆","My [boss] gave me a day off.","老闆讓我放一天假。",1],
+["businessman","","n","商人（男）","The [businessman] flies to Japan often.","那位商人常飛日本。",1],
+["clerk","","n","店員；職員","The [clerk] helped me find it.","店員幫我找到它。",1],
+["driver","","n","司機","The bus [driver] is friendly.","公車司機很友善。",1],
+["engineer","","n","工程師","The [engineer] made a robot.","那位工程師做了機器人。",1],
+["farmer","","n","農夫","The [farmer] has ten cows.","那位農夫有十頭牛。",1],
+["fisherman","","n","漁夫","The [fisherman] went out to sea.","漁夫出海了。",1],
+["housewife","","n","家庭主婦","The [housewife] is busy all day.","那位家庭主婦整天忙碌。",1],
+["lawyer","","n","律師","The [lawyer] works in Taipei.","那位律師在台北工作。",1],
+["leader","","n","領導者；隊長","Our [leader] has a good plan.","我們的隊長有個好計畫。",1],
+["mailman","mail carrier","n","郵差","The [mailman] comes at ten.","郵差十點來。",1],
+["member","","n","成員","She is a [member] of the club.","她是社團的成員。",1],
+["officer","","n","警官；官員","The [officer] stopped the car.","警官攔下那輛車。",1],
+["police","","n","警方","Call the [police] right now!","馬上叫警察！",1],
+["reporter","","n","記者","The [reporter] asked many questions.","記者問了很多問題。",1],
+["salesman","","n","男業務員","The [salesman] sold me this phone.","業務員賣我這支手機。",1],
+["secretary","","n","祕書","The [secretary] answers the phone.","祕書接電話。",1],
+["shopkeeper","","n","商店老闆","The [shopkeeper] closed early today.","商店老闆今天提早打烊。",1],
+["soldier","","n","軍人","The [soldier] stood in the rain.","那位軍人站在雨中。",1],
+["worker","","n","工人；員工","The [worker] is fixing the road.","工人正在修路。",1],
+["writer","","n","作家","The [writer] finished her third book.","那位作家完成第三本書。",1],
+["I","me, my, mine, myself","pron","我","You and [I] are friends.","你和我是朋友。",1],
+["he","him, his, himself","pron","他","Today [he] is late again.","今天他又遲到了。",1],
+["she","her, hers, herself","pron","她","I know [she] is right.","我知道她是對的。",1],
+["it","its, itself","pron","它；牠","Where did you buy [it]?","你在哪裡買到它的？",1],
+["we","us, our, ours, ourselves","pron","我們","Can [we] go home now?","我們現在可以回家嗎？",1],
+["you","your, yours, yourself, yourselves","pron","你；你們","Did [you] call me?","你有打給我嗎？",1],
+["they","them, their, theirs, themselves","pron","他們；她們；它們","Are [they] your classmates?","他們是你的同學嗎？",1],
+["who","","pron","誰","Do you know [who] called?","你知道誰打來的嗎？",1],
+["whose","","pron","誰的","Do you know [whose] bag this is?","你知道這是誰的包包嗎？",1],
+["anyone","anybody","pron","任何人","Is [anyone] home?","有人在家嗎？",1],
+["everyone","everybody","pron","每個人","In class, [everyone] likes him.","班上每個人都喜歡他。",1],
+["someone","somebody","pron","某人","Listen! There is [someone] outside.","聽！外面有人。",1],
+["nobody","","pron","沒有人","At first, [nobody] believed him.","起初沒有人相信他。",1],
+["Mr.","","n","先生（男士稱謂）","This is [Mr.] Wang, our teacher.","這是我們的老師王先生。",1],
+["Mrs.","","n","太太（已婚女士稱謂）","Please ask [Mrs.] Lee and her husband.","請問李太太和她先生。",1],
+["Ms.","","n","女士（不分婚姻）","Our art teacher is [Ms.] Lin.","我們的美術老師是林女士。",1],
+["Miss","","n","小姐（未婚女士稱謂）","Good morning, [Miss] Chen.","早安，陳小姐。",1],
+["sir","","n","先生（禮貌稱呼）","Can I help you, [sir]?","先生，需要幫忙嗎？",1],
+["name","","n","名字","Please write your [name] here.","請在這裡寫下你的名字。",1],
+["hello","","interj","哈囉；你好","Say [hello] to your aunt.","跟你阿姨說聲哈囉。",1],
+["hi","","interj","嗨","She smiled and said [hi] to me.","她微笑跟我說嗨。",1],
+["hey","","interj","嘿（引起注意）","We heard him shout, \"[Hey], wait!\"","我們聽見他大喊：「嘿，等等！」",1],
+["good-bye","goodbye, bye","interj","再見","He left without saying [good-bye].","他沒說再見就離開了。",1],
+["welcome","","interj","歡迎","Hello, and [welcome] to Taiwan!","哈囉，歡迎來到台灣！",1],
+["born","","adj","出生的","I was [born] in May.","我五月出生。",1],
+["married","","adj","已婚的","They got [married] last year.","他們去年結婚了。",1],
+["live","","v","居住；活著","My grandparents [live] in Taichung.","我祖父母住在台中。",1],
+["grow","","v","成長；種植","Kids [grow] up very fast.","小孩長得很快。",1],
+["love","","v","愛","I [love] my family.","我愛我的家人。",1],
+["kiss","","v","親吻","They always [kiss] their baby good night.","他們總是親寶寶道晚安。",1],
+["meet","","v","遇見；會面","Let's [meet] at the station.","我們在車站碰面吧。",1],
+["invite","","v","邀請","Did you [invite] your neighbors?","你有邀請鄰居嗎？",1],
+["visit","","v","拜訪；參觀","We [visit] our grandma every week.","我們每週探望奶奶。",1],
+["lonely","","adj","孤單的","The old man feels [lonely].","那位老人覺得孤單。",1],
+["young","","adj","年輕的","She is too [young] to drive.","她太年輕不能開車。",1],
+["friendly","","adj","友善的","Our new neighbor is [friendly].","我們的新鄰居很友善。",1],
+["famous","","adj","有名的","That singer is [famous] in Asia.","那位歌手在亞洲很有名。",1],
+["polite","","adj","有禮貌的","Be [polite] to your teachers.","對老師要有禮貌。",1],
+["honest","","adj","誠實的","An [honest] person never lies.","誠實的人從不說謊。",1],
+["foreigner","","n","外國人","The [foreigner] speaks good Chinese.","那個外國人中文說得好。",1],
+["group","","n","團體；小組","Our [group] has five people.","我們這組有五個人。",1],
+["age","","n","年齡","We are the same [age].","我們年齡一樣。",1],
+["job","","n","工作（職業）","My sister got a new [job].","我姊姊找到新工作。",1],
+["school","","n","學校","I walk to [school] every day.","我每天走路上學。",2],
+["elementary school","","n","小學","My sister goes to [elementary school].","我妹妹在念小學。",2],
+["junior high school","","n","國中","I study at a [junior high school].","我就讀國中。",2],
+["senior high school","","n","高中","My brother is in [senior high school].","我哥哥在念高中。",2],
+["class","","n","班級；課","Our [class] has thirty students.","我們班有三十個學生。",2],
+["classmate","","n","同班同學","My [classmate] sits behind me.","我同學坐在我後面。",2],
+["classroom","","n","教室","Please clean the [classroom].","請打掃教室。",2],
+["student","","n","學生","Every [student] has a locker.","每個學生都有置物櫃。",2],
+["teacher","","n","老師","Our [teacher] is never angry.","我們老師從不生氣。",2],
+["teach","","v","教","Can you [teach] me math?","你可以教我數學嗎？",2],
+["learn","","v","學習","I want to [learn] Japanese.","我想學日文。",2],
+["study","","v","讀書；研讀","I [study] in the library.","我在圖書館讀書。",2],
+["read","","v","閱讀","I [read] a book every month.","我每個月讀一本書。",2],
+["write","","v","寫","Please [write] your answer here.","請把答案寫在這裡。",2],
+["spell","","v","拼字","How do you [spell] your name?","你的名字怎麼拼？",2],
+["practice","","v","練習","We [practice] English every morning.","我們每天早上練習英文。",2],
+["repeat","","v","重複","Please [repeat] after me.","請跟著我複誦。",2],
+["answer","","n","答案","The [answer] is on page ten.","答案在第十頁。",2],
+["question","","n","問題","May I ask a [question]?","我可以問一個問題嗎？",2],
+["ask","","v","問；要求","You can [ask] your teacher.","你可以問老師。",2],
+["book","","n","書","This [book] is about space.","這本書是關於太空的。",2],
+["notebook","","n","筆記本","I left my [notebook] at home.","我把筆記本忘在家了。",2],
+["workbook","","n","習作；練習簿","Open your [workbook] to page six.","打開習作第六頁。",2],
+["dictionary","","n","字典","Look it up in the [dictionary].","在字典裡查它。",2],
+["pen","","n","原子筆","Can I borrow your [pen]?","可以借我你的原子筆嗎？",2],
+["pencil","","n","鉛筆","Please write with a [pencil].","請用鉛筆寫。",2],
+["eraser","","n","橡皮擦","My [eraser] is too small.","我的橡皮擦太小了。",2],
+["ruler","","n","尺","Draw the line with a [ruler].","用尺畫線。",2],
+["marker","","n","麥克筆","She drew it with a red [marker].","她用紅色麥克筆畫的。",2],
+["chalk","","n","粉筆","The teacher needs some white [chalk].","老師需要一些白色粉筆。",2],
+["blackboard","","n","黑板","Look at the [blackboard], please.","請看黑板。",2],
+["paper","","n","紙","I need a piece of [paper].","我需要一張紙。",2],
+["page","","n","頁","Turn to the next [page].","翻到下一頁。",2],
+["lesson","","n","課；課程","Today's [lesson] is very easy.","今天的課很簡單。",2],
+["course","","n","課程","I took a cooking [course].","我上了一門烹飪課。",2],
+["subject","","n","科目；主題","English is my favorite [subject].","英文是我最愛的科目。",2],
+["Chinese","","n","中文；中國人","She speaks [Chinese] at home.","她在家說中文。",2],
+["English","","n","英文","We have [English] on Monday.","我們週一有英文課。",2],
+["math","mathematics","n","數學","I am good at [math].","我擅長數學。",2],
+["science","","n","科學；自然科","We did a test in [science] class.","我們在自然課做了試驗。",2],
+["history","","n","歷史","I like reading Taiwan's [history].","我喜歡讀台灣歷史。",2],
+["art","","n","藝術；美術","We draw in [art] class.","我們在美術課畫畫。",2],
+["PE","physical education","n","體育課","We played basketball in [PE] class.","我們在體育課打籃球。",2],
+["language","","n","語言","English is a useful [language].","英文是有用的語言。",2],
+["homework","","n","回家作業","I finished my [homework] at nine.","我九點寫完作業。",2],
+["test","","n","測驗","We have a math [test] tomorrow.","我們明天有數學測驗。",2],
+["quiz","","n","小考","The [quiz] had ten questions.","那次小考有十題。",2],
+["grade","","n","成績；年級","He got a good [grade] in art.","他美術拿到好成績。",2],
+["mistake","","n","錯誤","Everyone makes a [mistake] sometimes.","每個人有時都會犯錯。",2],
+["error","","n","錯誤（較正式）","There is an [error] on this page.","這頁有一個錯誤。",2],
+["correct","","adj","正確的","Is this answer [correct]?","這個答案正確嗎？",2],
+["wrong","","adj","錯的","You took the [wrong] bus.","你搭錯公車了。",2],
+["word","","n","單字","I learned a new [word] today.","我今天學了一個新單字。",2],
+["sentence","","n","句子","Make a [sentence] with this word.","用這個字造句。",2],
+["letter","","n","信；字母","I got a [letter] from Japan.","我收到一封日本來的信。",2],
+["story","","n","故事","Tell me a [story], please.","請講個故事給我聽。",2],
+["example","","n","例子","Can you give me an [example]?","可以給我一個例子嗎？",2],
+["topic","","n","主題","The [topic] today is food.","今天的主題是食物。",2],
+["list","","n","清單","Make a [list] of new words.","把新單字列成清單。",2],
+["item","","n","項目；物品","Choose one [item] from the list.","從清單中選一個項目。",2],
+["note","","n","筆記；便條","She left a [note] on my desk.","她在我桌上留了便條。",2],
+["report","","n","報告","Our [report] is about dolphins.","我們的報告是關於海豚。",2],
+["program","","n","節目；程式","This TV [program] is interesting.","這個電視節目很有趣。",2],
+["library","","n","圖書館","The [library] is very quiet.","圖書館很安靜。",2],
+["office","","n","辦公室","Go to the teachers' [office].","去老師辦公室。",2],
+["playground","","n","操場；遊樂場","Children are playing in the [playground].","孩子們在遊樂場玩。",2],
+["gym","","n","體育館；健身房","We play badminton in the [gym].","我們在體育館打羽毛球。",2],
+["uniform","","n","制服","We wear a [uniform] at school.","我們在學校穿制服。",2],
+["knowledge","","n","知識","Books give us [knowledge].","書給我們知識。",2],
+["level","","n","程度；等級","This [level] is too hard.","這個等級太難了。",2],
+["rule","","n","規則","This is a new school [rule].","這是新的校規。",2],
+["computer","","n","電腦","My [computer] is very slow.","我的電腦很慢。",2],
+["Internet","Net","n","網際網路","I found it on the [Internet].","我在網路上找到的。",2],
+["e-mail","","n","電子郵件","I will send you an [e-mail].","我會寄電子郵件給你。",2],
+["download","","v","下載","You can [download] the song here.","你可以在這裡下載那首歌。",2],
+["upload","","v","上傳","Please [upload] your photos tonight.","請今晚上傳你的照片。",2],
+["know","","v","知道；認識","I [know] the answer.","我知道答案。",2],
+["think","","v","想；認為","I [think] you are right.","我認為你是對的。",2],
+["understand","","v","了解","I don't [understand] this question.","我不了解這個問題。",2],
+["remember","","v","記得","Do you [remember] me?","你記得我嗎？",2],
+["forget","","v","忘記","Don't [forget] your lunch box.","別忘了你的便當盒。",2],
+["guess","","v","猜","Can you [guess] my age?","你猜得到我的年紀嗎？",2],
+["explain","","v","解釋","Can you [explain] it again?","你可以再解釋一次嗎？",2],
+["mean","","v","意思是","What does this word [mean]?","這個字是什麼意思？",2],
+["say","","v","說","What did he [say] to you?","他對你說了什麼？",2],
+["speak","","v","說（語言）；講話","Can you [speak] English?","你會說英文嗎？",2],
+["talk","","v","談話","Don't [talk] in the library.","別在圖書館聊天。",2],
+["tell","","v","告訴","Please [tell] me the truth.","請告訴我實話。",2],
+["listen","","v","聽（專心聽）","Please [listen] to the teacher.","請聽老師說。",2],
+["pass","","v","通過；傳遞","I hope I [pass] the test.","希望我通過測驗。",2],
+["fail","","v","失敗；不及格","Don't be afraid to [fail].","別害怕失敗。",2],
+["cheat","","v","作弊；欺騙","Never [cheat] on a test.","考試絕不要作弊。",2],
+["check","","v","檢查","Please [check] your answers again.","請再檢查一次答案。",2],
+["circle","","n","圓圈","Draw a [circle] on the paper.","在紙上畫一個圓圈。",2],
+["blank","","n","空格","Fill in the [blank], please.","請填入空格。",2],
+["copy","","v","抄寫；複製","Please [copy] these words.","請抄寫這些字。",2],
+["paste","","v","貼上","Copy the words and [paste] them here.","複製這些字並貼在這裡。",2],
+["define","","v","下定義","Can you [define] this word?","你能定義這個字嗎？",2],
+["idea","","n","主意；想法","That's a great [idea]!","那是個好主意！",2],
+["problem","","n","問題；難題","We have a big [problem].","我們遇到大難題。",2],
+["reason","","n","理由","Tell me the [reason].","告訴我理由。",2],
+["smart","","adj","聰明的","The [smart] girl reads a lot.","那個聰明的女孩讀很多書。",2],
+["stupid","","adj","愚蠢的","It was a [stupid] mistake.","那是個愚蠢的錯誤。",2],
+["hard-working","","adj","努力的；勤勞的","He is a [hard-working] student.","他是個努力的學生。",2],
+["excellent","","adj","優秀的；極好的","Your English is [excellent].","你的英文非常優秀。",2],
+["difficult","","adj","困難的","The last question was [difficult].","最後一題很困難。",2],
+["easy","","adj","容易的","The quiz was [easy] for me.","小考對我來說很容易。",2],
+["angle","","n","角度","This [angle] is 90 degrees.","這個角度是90度。",2],
+["dot","","n","點","Put a [dot] over the \"i.\"","在 i 上面加一點。",2],
+["file","","n","檔案","I can't open this [file].","我打不開這個檔案。",2],
+["food","","n","食物","Thai [food] is very hot.","泰國食物很辣。",3],
+["breakfast","","n","早餐","I had eggs for [breakfast].","我早餐吃蛋。",3],
+["lunch","","n","午餐","We eat [lunch] at noon.","我們中午吃午餐。",3],
+["dinner","","n","晚餐","Dad is cooking [dinner] tonight.","爸爸今晚煮晚餐。",3],
+["meal","","n","一餐","This is my first [meal] today.","這是我今天的第一餐。",3],
+["snack","","n","點心","I want a [snack] after school.","我放學後想吃點心。",3],
+["fruit","","n","水果","Eat some [fruit] every day.","每天吃些水果。",3],
+["apple","","n","蘋果","This [apple] is red and sweet.","這顆蘋果又紅又甜。",3],
+["banana","","n","香蕉","The monkey ate a [banana].","猴子吃了一根香蕉。",3],
+["grape","","n","葡萄","He put a [grape] in his mouth.","他放了一顆葡萄到嘴裡。",3],
+["guava","","n","芭樂","This [guava] is hard and green.","這顆芭樂又硬又綠。",3],
+["lemon","","n","檸檬","Add some [lemon] to the tea.","在茶裡加些檸檬。",3],
+["orange","","n","柳橙","I drink [orange] juice every morning.","我每天早上喝柳橙汁。",3],
+["papaya","","n","木瓜","I love [papaya] milk.","我愛木瓜牛奶。",3],
+["peach","","n","桃子","The [peach] is soft and sweet.","這顆桃子又軟又甜。",3],
+["pear","","n","梨子","She cut a [pear] for me.","她切了一顆梨子給我。",3],
+["strawberry","","n","草莓","I want [strawberry] ice cream.","我想要草莓冰淇淋。",3],
+["tomato","","n","番茄","Put a [tomato] in the sandwich.","在三明治裡放番茄。",3],
+["watermelon","","n","西瓜","We eat [watermelon] in summer.","我們夏天吃西瓜。",3],
+["vegetable","","n","蔬菜","Which [vegetable] do you hate?","你討厭哪種蔬菜？",3],
+["bean","","n","豆子","There is a [bean] in the soup.","湯裡有一顆豆子。",3],
+["pumpkin","","n","南瓜","She made [pumpkin] soup.","她煮了南瓜湯。",3],
+["meat","","n","肉","He doesn't eat [meat].","他不吃肉。",3],
+["beef","","n","牛肉","I love [beef] noodles.","我愛牛肉麵。",3],
+["pork","","n","豬肉","The [pork] is cooked well.","豬肉煮得很熟。",3],
+["chicken","","n","雞肉；雞","We had fried [chicken] last night.","我們昨晚吃炸雞。",3],
+["ham","","n","火腿","I want a [ham] sandwich.","我想要火腿三明治。",3],
+["steak","","n","牛排","The [steak] was expensive.","那份牛排很貴。",3],
+["egg","","n","蛋","I boiled an [egg] this morning.","我今早煮了一顆蛋。",3],
+["bread","","n","麵包","The [bread] is still warm.","麵包還是溫的。",3],
+["bun","","n","小圓麵包；包子","Grandpa eats a [bun] for breakfast.","爺爺早餐吃一個包子。",3],
+["toast","","n","吐司","I put butter on my [toast].","我在吐司上塗奶油。",3],
+["sandwich","","n","三明治","She made me a [sandwich].","她做了三明治給我。",3],
+["hamburger","burger","n","漢堡","He ate a big [hamburger].","他吃了一個大漢堡。",3],
+["hot dog","","n","熱狗","I bought a [hot dog] for you.","我買了熱狗給你。",3],
+["fries","French fries","n","薯條","Can I have some [fries]?","我可以來點薯條嗎？",3],
+["pizza","","n","披薩","We ordered a large [pizza].","我們點了大披薩。",3],
+["noodle","","n","麵條","He makes great [noodle] soup.","他煮的湯麵很棒。",3],
+["rice","","n","米飯","I want a bowl of [rice].","我想要一碗飯。",3],
+["soup","","n","湯","The [soup] is too salty.","這湯太鹹了。",3],
+["salad","","n","沙拉","I had a [salad] for lunch.","我午餐吃沙拉。",3],
+["cheese","","n","起司","Mice love [cheese] in cartoons.","卡通裡老鼠愛起司。",3],
+["butter","","n","奶油","The cake needs more [butter].","這蛋糕需要更多奶油。",3],
+["cake","","n","蛋糕","Mom baked a birthday [cake].","媽媽烤了生日蛋糕。",3],
+["cookie","","n","餅乾","The [cookie] tastes like coffee.","這餅乾吃起來像咖啡。",3],
+["candy","","n","糖果","Too much [candy] hurts your teeth.","太多糖果會傷牙齒。",3],
+["chocolate","","n","巧克力","She gave me a box of [chocolate].","她給我一盒巧克力。",3],
+["ice cream","","n","冰淇淋","The [ice cream] is melting.","冰淇淋正在融化。",3],
+["pie","","n","派","Grandma made an apple [pie].","奶奶做了蘋果派。",3],
+["popcorn","","n","爆米花","We ate [popcorn] at the movies.","我們看電影時吃爆米花。",3],
+["honey","","n","蜂蜜","Bears like [honey].","熊喜歡蜂蜜。",3],
+["sugar","","n","糖","I don't want [sugar] in my tea.","我的茶不要加糖。",3],
+["salt","","n","鹽","Add a little [salt].","加一點鹽。",3],
+["oil","","n","油","Put some [oil] in the pan.","在鍋裡放些油。",3],
+["water","","n","水","Drink more [water] in summer.","夏天多喝水。",3],
+["ice","","n","冰","Do you want [ice] in your cola?","你的可樂要加冰嗎？",3],
+["milk","","n","牛奶","The cat is drinking [milk].","貓正在喝牛奶。",3],
+["juice","","n","果汁","I'd like a glass of [juice].","我想要一杯果汁。",3],
+["tea","","n","茶","My parents drink [tea] after dinner.","我爸媽晚餐後喝茶。",3],
+["coffee","","n","咖啡","[Coffee] keeps me awake.","咖啡讓我保持清醒。",3],
+["drink","","v","喝","You should [drink] some water.","你應該喝點水。",3],
+["eat","","v","吃","We [eat] out on Fridays.","我們週五外食。",3],
+["cook","","v","煮；烹調","Can your brother [cook]?","你哥哥會煮飯嗎？",3],
+["bake","","v","烘烤","Let's [bake] some cookies.","我們來烤些餅乾吧。",3],
+["boil","","v","煮沸；水煮","First, [boil] the water.","首先把水煮沸。",3],
+["fry","","v","油炸；煎","Please [fry] two eggs for me.","請幫我煎兩顆蛋。",3],
+["burn","","v","燒焦；燃燒","Don't [burn] the toast!","別把吐司烤焦了！",3],
+["taste","","v","嚐起來","These noodles [taste] good.","這些麵嚐起來不錯。",3],
+["smell","","v","聞起來","The flowers [smell] sweet.","這些花聞起來香甜。",3],
+["order","","v","點餐；訂購","Are you ready to [order]?","準備好點餐了嗎？",3],
+["delicious","","adj","美味的","This beef soup is [delicious].","這牛肉湯很美味。",3],
+["yummy","","adj","好吃的（口語）","\"[Yummy]!\" said the little kid.","「好吃！」小小孩說。",3],
+["sweet","","adj","甜的","This cake is too [sweet].","這蛋糕太甜了。",3],
+["hungry","","adj","飢餓的","I'm [hungry]. Let's eat.","我餓了，我們吃飯吧。",3],
+["thirsty","","adj","口渴的","I was [thirsty] after the race.","賽跑後我很口渴。",3],
+["full","","adj","飽的；滿的","I'm [full]. I can't eat more.","我飽了，吃不下了。",3],
+["fresh","","adj","新鮮的","The fish is very [fresh].","這魚很新鮮。",3],
+["restaurant","","n","餐廳","This [restaurant] opens at eleven.","這家餐廳十一點開。",3],
+["bakery","","n","麵包店","The [bakery] sells good bread.","那家麵包店賣好吃的麵包。",3],
+["menu","","n","菜單","May I see the [menu]?","我可以看菜單嗎？",3],
+["waiter","","n","男服務生","The [waiter] brought us some water.","服務生端水給我們。",3],
+["waitress","","n","女服務生","The [waitress] forgot our order.","女服務生忘了我們點的餐。",3],
+["bowl","","n","碗","Put the rice in a [bowl].","把飯放進碗裡。",3],
+["plate","","n","盤子","She broke a [plate].","她打破一個盤子。",3],
+["dish","","n","菜餚；碟子","This [dish] is too hot for me.","這道菜對我太辣。",3],
+["cup","","n","杯子","I want a [cup] of coffee.","我要一杯咖啡。",3],
+["glass","","n","玻璃杯；玻璃","The [glass] fell and broke.","玻璃杯掉下來破了。",3],
+["bottle","","n","瓶子","Bring a [bottle] of water.","帶一瓶水來。",3],
+["fork","","n","叉子","Eat the cake with a [fork].","用叉子吃蛋糕。",3],
+["knife","","n","刀子","Be careful with that [knife].","小心那把刀。",3],
+["spoon","","n","湯匙","I need a [spoon] for my soup.","我需要湯匙喝湯。",3],
+["chopsticks","","n","筷子","Can you use [chopsticks]?","你會用筷子嗎？",3],
+["pot","","n","鍋子；壺","The soup is in the big [pot].","湯在大鍋子裡。",3],
+["supermarket","","n","超市","Mom went to the [supermarket].","媽媽去了超市。",3],
+["market","","n","市場","The night [market] is crowded.","夜市很擁擠。",3],
+["dozen","","n","一打（12個）","I bought a [dozen] eggs.","我買了一打蛋。",3],
+["piece","","n","一片；一塊","Do you want a [piece] of cake?","你想要一塊蛋糕嗎？",3],
+["pack","","n","一包","He bought a [pack] of gum.","他買了一包口香糖。",3],
+["enough","","adj","足夠的","We have [enough] food for everyone.","我們有足夠的食物給大家。",3],
+["body","","n","身體","Exercise is good for your [body].","運動對身體好。",4],
+["head","","n","頭","He hit his [head] on the door.","他的頭撞到門。",4],
+["hair","","n","頭髮","Her [hair] is long and black.","她的頭髮又長又黑。",4],
+["face","","n","臉","Wash your [face] first.","先洗臉。",4],
+["eye","","n","眼睛","Something is in my [eye].","有東西跑進我眼睛。",4],
+["ear","","n","耳朵","He whispered in my [ear].","他在我耳邊小聲說。",4],
+["nose","","n","鼻子","The clown has a red [nose].","小丑有個紅鼻子。",4],
+["mouth","","n","嘴巴","Open your [mouth], please.","請張開嘴巴。",4],
+["lip","","n","嘴唇","I bit my [lip] by mistake.","我不小心咬到嘴唇。",4],
+["tooth","","n","牙齒","The little boy lost a [tooth].","小男孩掉了一顆牙。",4],
+["neck","","n","脖子","A giraffe has a long [neck].","長頸鹿有長脖子。",4],
+["throat","","n","喉嚨","I have a sore [throat].","我喉嚨痛。",4],
+["shoulder","","n","肩膀","He put his hand on my [shoulder].","他把手放在我肩上。",4],
+["arm","","n","手臂","She broke her [arm].","她手臂骨折了。",4],
+["hand","","n","手","Hold my [hand], please.","請牽我的手。",4],
+["finger","","n","手指","I cut my [finger] with a knife.","我被刀切到手指。",4],
+["nail","","n","指甲；釘子","She painted a star on her [nail].","她在指甲上畫星星。",4],
+["leg","","n","腿","My left [leg] hurts.","我的左腿痛。",4],
+["knee","","n","膝蓋","He fell and hurt his [knee].","他跌倒傷了膝蓋。",4],
+["foot","","n","腳","My [foot] is bigger than yours.","我的腳比你的大。",4],
+["toe","","n","腳趾","The chair hit my [toe].","椅子撞到我的腳趾。",4],
+["heart","","n","心；心臟","My [heart] is beating fast.","我的心跳得很快。",4],
+["stomach","","n","胃；肚子","My [stomach] is empty.","我的肚子空空的。",4],
+["back","","n","背部；後面","My [back] hurts after work.","工作後我背痛。",4],
+["health","","n","健康","Smoking is bad for your [health].","抽菸有害健康。",4],
+["healthy","","adj","健康的","My grandpa is old but [healthy].","我爺爺年紀大但健康。",4],
+["sick","","adj","生病的","I was [sick] for two days.","我病了兩天。",4],
+["sore","","adj","痠痛的","My legs are [sore] from running.","我跑步跑得腿很痠。",4],
+["weak","","adj","虛弱的","She felt [weak] after the fever.","發燒後她感到虛弱。",4],
+["strong","","adj","強壯的","He is [strong] enough to carry it.","他夠強壯能搬它。",4],
+["tired","","adj","疲倦的","I'm [tired]. I need some sleep.","我累了，需要睡覺。",4],
+["blind","","adj","失明的","The dog helps the [blind] man.","那隻狗幫助盲人。",4],
+["dead","","adj","死的","The plant is [dead].","那株植物死了。",4],
+["die","","v","死亡","Plants [die] without water.","植物沒水會死。",4],
+["death","","n","死亡","His [death] made everyone sad.","他的死讓大家難過。",4],
+["life","","n","生命；生活","The doctor saved my [life].","醫生救了我的命。",4],
+["hurt","","v","受傷；疼痛","Did you [hurt] yourself?","你受傷了嗎？",4],
+["cold","","n","感冒；冷","I caught a [cold] last week.","我上週感冒了。",4],
+["fever","","n","發燒","The baby has a high [fever].","寶寶發高燒。",4],
+["headache","","n","頭痛","Loud music gives me a [headache].","吵鬧的音樂讓我頭痛。",4],
+["medicine","","n","藥","Take this [medicine] after meals.","飯後吃這個藥。",4],
+["doctor","Dr.","n","醫生","You should see a [doctor].","你該去看醫生。",4],
+["dentist","","n","牙醫","I'm afraid of the [dentist].","我怕牙醫。",4],
+["nurse","","n","護理師","The [nurse] took my temperature.","護理師量了我的體溫。",4],
+["hospital","","n","醫院","He stayed in the [hospital] for days.","他住院好幾天。",4],
+["mask","","n","口罩；面具","Wear a [mask] on the bus.","在公車上戴口罩。",4],
+["rest","","n","休息","Take a [rest] for ten minutes.","休息十分鐘。",4],
+["sleep","","v","睡覺","I [sleep] eight hours a night.","我每晚睡八小時。",4],
+["dream","","n","夢；夢想","I had a strange [dream].","我做了奇怪的夢。",4],
+["wake","","v","醒來；叫醒","Please [wake] me up at six.","請六點叫我起床。",4],
+["exercise","","n","運動；練習","Walking is good [exercise].","走路是很好的運動。",4],
+["smoke","","v","抽菸","You can't [smoke] here.","這裡不能抽菸。",4],
+["cry","","v","哭","Please don't [cry].","請不要哭。",4],
+["laugh","","v","大笑","His jokes make me [laugh].","他的笑話讓我大笑。",4],
+["smile","","v","微笑","[Smile]! I'm taking a photo.","笑一個！我在拍照。",4],
+["feel","","v","感覺","I [feel] much better today.","我今天感覺好多了。",4],
+["see","","v","看見","I can't [see] without my glasses.","沒眼鏡我看不見。",4],
+["hear","","v","聽見","Did you [hear] that noise?","你聽見那聲音了嗎？",4],
+["look","","v","看；看起來","You [look] tired today.","你今天看起來很累。",4],
+["watch","","v","觀看","We [watch] TV after dinner.","我們晚餐後看電視。",4],
+["touch","","v","觸摸","Don't [touch] my phone.","別碰我的手機。",4],
+["sight","","n","視力；景象","He lost his [sight] at ten.","他十歲時失去視力。",4],
+["voice","","n","聲音（人聲）","She has a beautiful [voice].","她聲音很美。",4],
+["happy","","adj","快樂的","I'm [happy] to see you.","我很高興見到你。",4],
+["unhappy","","adj","不快樂的","He is [unhappy] with his grade.","他對成績不開心。",4],
+["sad","","adj","難過的","The [sad] movie made her cry.","那部悲傷的電影讓她哭。",4],
+["angry","","adj","生氣的","Why are you [angry] with me?","你為什麼生我的氣？",4],
+["mad","","adj","生氣的；瘋狂的","Dad got [mad] at me.","爸爸對我發火了。",4],
+["afraid","","adj","害怕的","I'm [afraid] of dogs.","我怕狗。",4],
+["scared","","adj","感到害怕的","The [scared] cat ran away.","受驚的貓跑走了。",4],
+["worry","","v","擔心","Don't [worry] about the test.","別擔心考試。",4],
+["excited","","adj","感到興奮的","We are [excited] about the trip.","我們對旅行很興奮。",4],
+["bored","","adj","感到無聊的","I was [bored] in class.","我上課覺得無聊。",4],
+["surprised","","adj","感到驚訝的","I was [surprised] by the news.","那消息讓我驚訝。",4],
+["interested","","adj","感興趣的","I'm [interested] in robots.","我對機器人有興趣。",4],
+["glad","","adj","高興的","I'm [glad] you came.","我很高興你來了。",4],
+["proud","","adj","驕傲的；自豪的","Mom is [proud] of me.","媽媽以我為榮。",4],
+["shy","","adj","害羞的","The [shy] boy didn't talk.","那個害羞的男孩沒說話。",4],
+["brave","","adj","勇敢的","The [brave] girl saved the cat.","勇敢的女孩救了貓。",4],
+["lazy","","adj","懶惰的","Get up! Don't be [lazy].","起床！別懶惰。",4],
+["careful","","adj","小心的","Be [careful] on the stairs.","在樓梯上要小心。",4],
+["crazy","","adj","瘋狂的","That's a [crazy] idea.","那是個瘋狂的點子。",4],
+["hate","","v","討厭","I [hate] getting up early.","我討厭早起。",4],
+["enjoy","","v","享受；喜歡","Did you [enjoy] the party?","你喜歡那場派對嗎？",4],
+["hope","","v","希望","I [hope] you feel better.","希望你感覺好些。",4],
+["joy","","n","喜悅","She cried with [joy].","她喜極而泣。",4],
+["pleasure","","n","愉快；樂趣","Reading gives me great [pleasure].","閱讀帶給我很大樂趣。",4],
+["comfortable","","adj","舒適的","This sofa is [comfortable].","這沙發很舒適。",4],
+["bath","","n","泡澡；洗澡","I take a hot [bath] at night.","我晚上泡熱水澡。",4],
+["shower","","n","淋浴；陣雨","He sings in the [shower].","他淋浴時唱歌。",4],
+["wash","","v","洗","[Wash] your hands before lunch.","午餐前洗手。",4],
+["brush","","v","刷","I [brush] my teeth twice a day.","我一天刷牙兩次。",4],
+["blow","","v","吹","[Blow] out the candles.","吹熄蠟燭。",4],
+["bite","","v","咬","The dog won't [bite] you.","那隻狗不會咬你。",4],
+["clothes","","n","衣服","These [clothes] are too small.","這些衣服太小了。",5],
+["shirt","","n","襯衫","He wore a white [shirt].","他穿了白襯衫。",5],
+["T-shirt","","n","T恤","This [T-shirt] is only $200.","這件T恤只要兩百元。",5],
+["jacket","","n","夾克","Take your [jacket]. It's cold.","帶著夾克，天氣冷。",5],
+["coat","","n","外套；大衣","Her winter [coat] is very warm.","她的冬天大衣很暖。",5],
+["sweater","","n","毛衣","Grandma made me a [sweater].","奶奶織了毛衣給我。",5],
+["dress","","n","洋裝","She bought a blue [dress].","她買了藍色洋裝。",5],
+["skirt","","n","裙子","This [skirt] is too short.","這裙子太短了。",5],
+["pants","","n","長褲","These [pants] are too long.","這條長褲太長。",5],
+["jeans","","n","牛仔褲","I wear [jeans] on weekends.","我週末穿牛仔褲。",5],
+["shorts","","n","短褲","He wears [shorts] in winter.","他冬天穿短褲。",5],
+["shoe","","n","鞋子（一隻）","I can't find my left [shoe].","我找不到左腳的鞋。",5],
+["socks","","n","襪子","His [socks] have holes.","他的襪子有破洞。",5],
+["hat","","n","（有邊的）帽子","The lady has a big [hat].","那位女士戴大帽子。",5],
+["cap","","n","鴨舌帽","He wears a baseball [cap].","他戴棒球帽。",5],
+["belt","","n","皮帶","I need a [belt] for these pants.","這條褲子需要皮帶。",5],
+["glove","","n","手套（一隻）","I lost a [glove] on the bus.","我在公車上掉了一隻手套。",5],
+["glasses","","n","眼鏡","My father wears [glasses].","我父親戴眼鏡。",5],
+["ring","","n","戒指","She has a gold [ring].","她有一枚金戒指。",5],
+["button","","n","鈕扣；按鈕","A [button] fell off my coat.","我大衣掉了一顆鈕扣。",5],
+["pocket","","n","口袋","The key is in my [pocket].","鑰匙在我口袋裡。",5],
+["bag","","n","袋子；包包","Her [bag] is full of books.","她的包包裝滿書。",5],
+["wallet","","n","皮夾","I left my [wallet] at home.","我把皮夾忘在家裡。",5],
+["umbrella","","n","雨傘","Take an [umbrella] with you.","帶把雨傘。",5],
+["wear","","v","穿；戴","What will you [wear] tomorrow?","你明天要穿什麼？",5],
+["pair","","n","一雙；一副","I need a new [pair] of shoes.","我需要一雙新鞋。",5],
+["size","","n","尺寸","What [size] do you wear?","你穿什麼尺寸？",5],
+["color","","n","顏色","What [color] is your bag?","你的包包是什麼顏色？",5],
+["black","","adj","黑色的","He has a [black] cat.","他有一隻黑貓。",5],
+["white","","adj","白色的","Snow is [white].","雪是白色的。",5],
+["red","","adj","紅色的","Stop at the [red] light.","看到紅燈要停。",5],
+["blue","","adj","藍色的","The sky is [blue] today.","今天天空是藍色的。",5],
+["green","","adj","綠色的","The grass is [green] in spring.","春天草是綠色的。",5],
+["yellow","","adj","黃色的","A banana is [yellow].","香蕉是黃色的。",5],
+["brown","","adj","棕色的","The bear has [brown] hair.","那隻熊有棕色的毛。",5],
+["gray","","adj","灰色的","The elephant is [gray].","大象是灰色的。",5],
+["pink","","adj","粉紅色的","The little pig is [pink].","小豬是粉紅色的。",5],
+["purple","","adj","紫色的","Those grapes are [purple].","那些葡萄是紫色的。",5],
+["beautiful","","adj","美麗的","What a [beautiful] garden!","多美的花園啊！",5],
+["pretty","","adj","漂亮的","She has a [pretty] smile.","她有漂亮的笑容。",5],
+["handsome","","adj","英俊的","The actor is tall and [handsome].","那位演員又高又英俊。",5],
+["cute","","adj","可愛的","Your puppy is so [cute].","你的小狗好可愛。",5],
+["lovely","","adj","可愛的；美好的","We had a [lovely] evening.","我們度過美好的夜晚。",5],
+["ugly","","adj","醜的","The [ugly] duck became a swan.","醜小鴨變成天鵝。",5],
+["tall","","adj","高的","He is [tall] for his age.","以年紀來說他很高。",5],
+["short","","adj","矮的；短的","My grandma is [short].","我奶奶很矮。",5],
+["fat","","adj","胖的","The [fat] cat can't jump.","那隻胖貓跳不起來。",5],
+["thin","","adj","瘦的；薄的","The dog is too [thin].","那隻狗太瘦了。",5],
+["slim","","adj","苗條的","The dancer is [slim].","那位舞者很苗條。",5],
+["heavy","","adj","重的","This box is too [heavy].","這箱子太重了。",5],
+["light","","adj","輕的；明亮的","My new phone is very [light].","我的新手機很輕。",5],
+["thick","","adj","厚的","That is a [thick] book.","那是本厚書。",5],
+["height","","n","高度；身高","We are the same [height].","我們身高一樣。",5],
+["long","","adj","長的","It's a [long] story.","說來話長。",5],
+["wide","","adj","寬的","The river is [wide].","這條河很寬。",5],
+["large","","adj","大的（尺寸）","Do you have a [large] size?","你們有大尺寸嗎？",5],
+["big","","adj","大的","They live in a [big] house.","他們住在大房子裡。",5],
+["small","","adj","小的","The room is [small] but clean.","房間小但乾淨。",5],
+["medium","","adj","中等的","I'd like a [medium] cola.","我想要中杯可樂。",5],
+["new","","adj","新的","I got a [new] bicycle.","我有了新腳踏車。",5],
+["old","","adj","舊的；老的","These [old] shoes are comfortable.","這雙舊鞋很舒服。",5],
+["clean","","adj","乾淨的","Put on a [clean] shirt.","穿上乾淨的襯衫。",5],
+["dirty","","adj","髒的","Your shoes are [dirty].","你的鞋子很髒。",5],
+["wet","","adj","濕的","My socks are [wet].","我的襪子濕了。",5],
+["dry","","adj","乾的","The clothes are [dry] now.","衣服現在乾了。",5],
+["modern","","adj","現代的","I like [modern] art.","我喜歡現代藝術。",5],
+["shape","","n","形狀","The cake has a heart [shape].","蛋糕是心的形狀。",5],
+["round","","adj","圓的","The moon is [round] tonight.","今晚月亮是圓的。",5],
+["square","","n","正方形；廣場","Cut the paper into a [square].","把紙剪成正方形。",5],
+["line","","n","線；隊伍","Please wait in [line].","請排隊等候。",5],
+["mark","","n","記號；痕跡","There is a [mark] on your shirt.","你襯衫上有個痕跡。",5],
+["tape","","n","膠帶","Fix the box with [tape].","用膠帶修好盒子。",5],
+["pin","","n","別針；大頭針","She used a [pin] on her dress.","她在洋裝上用了別針。",5],
+["string","","n","細繩","Tie the box with [string].","用細繩綁箱子。",5],
+["tie","","v","綁；繫","[Tie] your shoes first.","先綁好鞋帶。",5],
+["shop","","n","商店","This [shop] sells hats.","這家商店賣帽子。",5],
+["store","","n","商店（美式）","The [store] closes at ten.","這家店十點打烊。",5],
+["department store","","n","百貨公司","We met at the [department store].","我們在百貨公司碰面。",5],
+["buy","","v","買","I want to [buy] a watch.","我想買手錶。",5],
+["sell","","v","賣","They [sell] shoes here.","他們在這裡賣鞋。",5],
+["sale","","n","拍賣；出售","The coats are on [sale].","那些大衣在特價。",5],
+["pay","","v","付錢","Can I [pay] by card?","我可以刷卡付錢嗎？",5],
+["spend","","v","花（錢、時間）","Don't [spend] all your money.","別把錢花光。",5],
+["cost","","v","花費（價錢為）","How much does it [cost]?","這個多少錢？",5],
+["price","","n","價格","The [price] is too high.","價格太高了。",5],
+["money","","n","錢","I don't have any [money].","我沒有錢。",5],
+["dollar","","n","元；美元","It is only one [dollar].","只要一元。",5],
+["cent","","n","一分錢","I don't have a [cent].","我一分錢也沒有。",5],
+["cheap","","adj","便宜的","The shoes are [cheap] but good.","這雙鞋便宜又好。",5],
+["expensive","","adj","昂貴的","That bag is too [expensive].","那包包太貴了。",5],
+["choose","","v","選擇","[Choose] the color you like.","選你喜歡的顏色。",5],
+["choice","","n","選擇（名詞）","You made a good [choice].","你做了好選擇。",5],
+["pick","","v","挑選；摘","You can [pick] one for free.","你可以免費挑一個。",5],
+["try","","v","嘗試","Can I [try] it on?","我可以試穿嗎？",5],
+["change","","v","改變；更換","I need to [change] my clothes.","我需要換衣服。",5],
+["need","","v","需要","I [need] a new jacket.","我需要新夾克。",5],
+["want","","v","想要","What do you [want] for Christmas?","你聖誕節想要什麼？",5],
+["rich","","adj","有錢的","The [rich] man has six cars.","那位有錢人有六輛車。",5],
+["poor","","adj","貧窮的；可憐的","He was [poor] as a child.","他小時候很窮。",5],
+["home","","n","家","I left my keys at [home].","我把鑰匙忘在家。",6],
+["house","","n","房子","Their [house] has a red door.","他們的房子有紅門。",6],
+["apartment","","n","公寓","We live in a small [apartment].","我們住在小公寓。",6],
+["room","","n","房間","My [room] is on the second floor.","我的房間在二樓。",6],
+["bedroom","","n","臥室","My [bedroom] has two windows.","我的臥室有兩扇窗。",6],
+["bathroom","","n","浴室","Who is in the [bathroom]?","誰在浴室裡？",6],
+["restroom","","n","洗手間","Excuse me, where is the [restroom]?","請問洗手間在哪？",6],
+["kitchen","","n","廚房","Dad is cooking in the [kitchen].","爸爸在廚房煮飯。",6],
+["living room","","n","客廳","The TV is in the [living room].","電視在客廳。",6],
+["dining room","","n","飯廳","We eat in the [dining room].","我們在飯廳吃飯。",6],
+["balcony","","n","陽台","She grows flowers on the [balcony].","她在陽台種花。",6],
+["garden","","n","花園","There are roses in the [garden].","花園裡有玫瑰。",6],
+["yard","","n","院子","The dog is in the [yard].","狗在院子裡。",6],
+["door","","n","門","Please close the [door].","請關門。",6],
+["window","","n","窗戶","Open the [window], please.","請打開窗戶。",6],
+["wall","","n","牆壁","There is a map on the [wall].","牆上有一張地圖。",6],
+["floor","","n","地板；樓層","The [floor] is wet. Be careful.","地板濕，小心。",6],
+["stairs","","n","樓梯","He ran up the [stairs].","他跑上樓梯。",6],
+["gate","","n","大門","Wait for me at the school [gate].","在校門口等我。",6],
+["table","","n","桌子","Dinner is on the [table].","晚餐在桌上。",6],
+["desk","","n","書桌","My [desk] is always clean.","我的書桌總是乾淨。",6],
+["chair","","n","椅子","Sit on this [chair].","坐這張椅子。",6],
+["seat","","n","座位","Is this [seat] free?","這座位有人嗎？",6],
+["bench","","n","長椅","They sat on a [bench] in the park.","他們坐在公園長椅上。",6],
+["sofa","","n","沙發","The cat sleeps on the [sofa].","貓睡在沙發上。",6],
+["couch","","n","長沙發","Dad fell asleep on the [couch].","爸爸在長沙發上睡著。",6],
+["bed","","n","床","Go to [bed] before eleven.","十一點前上床睡覺。",6],
+["blanket","","n","毯子","I need another [blanket].","我需要另一條毯子。",6],
+["lamp","","n","檯燈","Turn on the [lamp], please.","請打開檯燈。",6],
+["candle","","n","蠟燭","We lit a [candle] in the dark.","我們在黑暗中點蠟燭。",6],
+["drawer","","n","抽屜","The pens are in the [drawer].","筆在抽屜裡。",6],
+["box","","n","盒子；箱子","What's in the [box]?","盒子裡有什麼？",6],
+["basket","","n","籃子","The [basket] is full of eggs.","籃子裝滿蛋。",6],
+["package","","n","包裹","A [package] came for you.","有你的包裹。",6],
+["key","","n","鑰匙","I can't find my [key].","我找不到鑰匙。",6],
+["clock","","n","時鐘","The [clock] on the wall stopped.","牆上的時鐘停了。",6],
+["fan","","n","電扇；粉絲","Turn on the [fan]. It's hot.","開電扇，好熱。",6],
+["television","TV","n","電視","We bought a new [television].","我們買了新電視。",6],
+["radio","","n","收音機","Grandpa listens to the [radio].","爺爺聽收音機。",6],
+["telephone","phone","n","電話","The [telephone] is ringing.","電話在響。",6],
+["cellphone","","n","手機","Turn off your [cellphone] in class.","上課關手機。",6],
+["refrigerator","fridge","n","冰箱","The milk is in the [refrigerator].","牛奶在冰箱。",6],
+["machine","","n","機器","The washing [machine] is broken.","洗衣機壞了。",6],
+["camera","","n","相機","He took photos with my [camera].","他用我的相機拍照。",6],
+["screen","","n","螢幕","Don't sit close to the [screen].","別坐離螢幕太近。",6],
+["towel","","n","毛巾","Dry your hair with a [towel].","用毛巾擦乾頭髮。",6],
+["comb","","n","梳子","There is a [comb] in her bag.","她包包裡有把梳子。",6],
+["mop","","n","拖把","Clean the floor with a [mop].","用拖把清潔地板。",6],
+["garbage","","n","垃圾","Please take out the [garbage].","請把垃圾拿出去。",6],
+["trash","","n","垃圾（美式）","Don't throw [trash] on the street.","別在街上丟垃圾。",6],
+["tool","","n","工具","A phone is a useful [tool].","手機是有用的工具。",6],
+["rope","","n","繩子","Pull the [rope] hard!","用力拉繩子！",6],
+["glue","","n","膠水","Fix the toy with [glue].","用膠水修玩具。",6],
+["bell","","n","鐘；鈴","The [bell] rang at noon.","鐘在中午響。",6],
+["gift","","n","禮物","This [gift] is for you.","這禮物給你。",6],
+["card","","n","卡片","I made a [card] for Mom.","我做了卡片給媽媽。",6],
+["envelope","","n","信封","Put the letter in the [envelope].","把信放進信封。",6],
+["stamp","","n","郵票","You need a [stamp] for this letter.","這封信需要郵票。",6],
+["mail","","n","郵件","Is there any [mail] today?","今天有郵件嗎？",6],
+["newspaper","","n","報紙","Grandpa reads the [newspaper] every morning.","爺爺每天早上看報紙。",6],
+["news","","n","新聞；消息","I have good [news] for you.","我有好消息告訴你。",6],
+["photo","","n","照片","This [photo] was taken in Hualien.","這張照片在花蓮拍的。",6],
+["picture","","n","圖畫；照片","She drew a [picture] of me.","她畫了一張我的圖。",6],
+["pipe","","n","管子","Water is coming from the [pipe].","水從管子流出來。",6],
+["paint","","v","油漆；繪畫","We will [paint] the wall white.","我們會把牆漆成白色。",6],
+["build","","v","建造","They plan to [build] a new house.","他們計劃蓋新房子。",6],
+["fix","","v","修理","Can you [fix] my bike?","你能修我的腳踏車嗎？",6],
+["hang","","v","懸掛","[Hang] your coat here.","把外套掛這裡。",6],
+["keep","","v","保持；保留","[Keep] your room clean.","保持房間乾淨。",6],
+["open","","v","打開","Can you [open] this bottle?","你能打開這瓶子嗎？",6],
+["close","","v","關上","[Close] your books, please.","請闔上書。",6],
+["knock","","v","敲","Please [knock] before you come in.","進來前請敲門。",6],
+["shake","","v","搖動","[Shake] the bottle before you open it.","打開前搖一搖瓶子。",6],
+["cut","","v","切；剪","[Cut] the apple in half.","把蘋果切半。",6],
+["break","","v","打破；弄壞","Don't [break] the window!","別打破窗戶！",6],
+["drop","","v","掉落；放下","Don't [drop] my phone.","別摔了我的手機。",6],
+["throw","","v","丟","[Throw] the ball to me.","把球丟給我。",6],
+["put","","v","放","[Put] the cup on the table.","把杯子放桌上。",6],
+["hold","","v","握住；舉行","Please [hold] this for me.","請幫我拿著這個。",6],
+["cover","","v","覆蓋","[Cover] the food with a plate.","用盤子蓋住食物。",6],
+["fill","","v","裝滿；填","[Fill] the glass with water.","把杯子裝滿水。",6],
+["tidy","","adj","整齊的","Her desk is always [tidy].","她的書桌總是整齊。",6],
+["quiet","","adj","安靜的","Be [quiet]! The baby is sleeping.","安靜！寶寶在睡。",6],
+["noisy","","adj","吵鬧的","My neighbors are [noisy] at night.","我鄰居晚上很吵。",6],
+["noise","","n","噪音","What was that [noise]?","那是什麼聲音？",6],
+["dark","","adj","黑暗的","It's [dark] in here.","這裡很暗。",6],
+["bright","","adj","明亮的","The sun is very [bright].","太陽很亮。",6],
+["safe","","adj","安全的","You are [safe] at home.","你在家很安全。",6],
+["inside","","prep","在…裡面","The cat is [inside] the box.","貓在盒子裡。",6],
+["outside","","prep","在…外面","He waited [outside] the door.","他在門外等。",6],
+["corner","","n","角落；轉角","There is a chair in the [corner].","角落有張椅子。",6],
+["side","","n","側；邊","Write on the other [side].","寫在另一面。",6],
+["top","","n","頂端","The cat is on [top] of the car.","貓在車頂。",6],
+["bottom","","n","底部","Sign at the [bottom] of the page.","在頁面底部簽名。",6],
+["block","","n","街區；積木","The school is one [block] away.","學校在一個街區外。",6],
+["weather","","n","天氣","The [weather] is nice today.","今天天氣很好。",7],
+["sun","","n","太陽","The [sun] is shining.","太陽正在照耀。",7],
+["sunny","","adj","晴朗的","It was [sunny] this morning.","今早天氣晴朗。",7],
+["rain","","n","雨","We ran home in the [rain].","我們在雨中跑回家。",7],
+["rainy","","adj","下雨的","I stay home on [rainy] days.","下雨天我待在家。",7],
+["rainbow","","n","彩虹","Look! There is a [rainbow].","看！有彩虹。",7],
+["snow","","n","雪","The kids are playing in the [snow].","孩子們在雪中玩。",7],
+["snowy","","adj","下雪的","The roads are dangerous on [snowy] days.","下雪天道路危險。",7],
+["wind","","n","風","A strong [wind] blew my hat away.","強風吹走我的帽子。",7],
+["windy","","adj","風大的","It's too [windy] to ride a bike.","風太大不能騎車。",7],
+["cloud","","n","雲","That [cloud] looks like a sheep.","那朵雲像綿羊。",7],
+["cloudy","","adj","多雲的","It is [cloudy] but not raining.","多雲但沒下雨。",7],
+["typhoon","","n","颱風","The [typhoon] is coming tonight.","颱風今晚來。",7],
+["earthquake","","n","地震","The [earthquake] woke me up.","地震把我震醒。",7],
+["hot","","adj","熱的；辣的","It's [hot] in July.","七月很熱。",7],
+["warm","","adj","溫暖的","Spring is [warm] in Taiwan.","台灣春天很溫暖。",7],
+["cool","","adj","涼爽的；酷的","It gets [cool] at night.","晚上變涼爽。",7],
+["heat","","n","熱；高溫","I can't stand the [heat].","我受不了高溫。",7],
+["clear","","adj","清澈的；清楚的","The water is [clear] and clean.","水清澈又乾淨。",7],
+["sky","","n","天空","Birds fly across the [sky].","鳥飛過天空。",7],
+["star","","n","星星；明星","I can see a [star] tonight.","今晚我看得到一顆星。",7],
+["moon","","n","月亮","The [moon] is full tonight.","今晚是滿月。",7],
+["earth","","n","地球","The [earth] goes around the sun.","地球繞著太陽轉。",7],
+["planet","","n","行星","Mars is a red [planet].","火星是紅色行星。",7],
+["space","","n","太空；空間","He wants to travel in [space].","他想去太空旅行。",7],
+["air","","n","空氣","The [air] here is fresh.","這裡空氣新鮮。",7],
+["world","","n","世界","She traveled around the [world].","她環遊世界。",7],
+["nature","","n","大自然","I enjoy walking in [nature].","我喜歡在大自然中散步。",7],
+["land","","n","土地；陸地","The farmer sold his [land].","農夫賣了他的土地。",7],
+["ground","","n","地面","The apple fell to the [ground].","蘋果掉到地面。",7],
+["mountain","","n","山","Yushan is a high [mountain].","玉山是座高山。",7],
+["hill","","n","小山丘","We walked up the [hill].","我們走上小山丘。",7],
+["river","","n","河流","Don't swim in this [river].","別在這條河游泳。",7],
+["lake","","n","湖","There is a boat on the [lake].","湖上有艘船。",7],
+["sea","","n","海","I can see the [sea] from here.","我從這裡看得到海。",7],
+["beach","","n","海灘","We played on the [beach].","我們在海灘玩。",7],
+["island","","n","島嶼","Taiwan is a beautiful [island].","台灣是美麗的島嶼。",7],
+["pond","","n","池塘","Two ducks are in the [pond].","兩隻鴨在池塘裡。",7],
+["pool","","n","水池；游泳池","The [pool] is closed today.","游泳池今天不開。",7],
+["wave","","n","海浪","A big [wave] hit the boat.","大浪打到船。",7],
+["rock","","n","岩石","He sat on a big [rock].","他坐在大岩石上。",7],
+["mud","","n","泥巴","The pig plays in the [mud].","豬在泥巴裡玩。",7],
+["fire","","n","火","[Fire] can be dangerous.","火可能很危險。",7],
+["gas","","n","瓦斯；汽油；氣體","The car needs more [gas].","車子需要加油。",7],
+["tree","","n","樹","A bird is in the [tree].","樹上有隻鳥。",7],
+["grass","","n","草","Don't walk on the [grass].","別踩草地。",7],
+["flower","","n","花","He gave her a [flower].","他送她一朵花。",7],
+["rose","","n","玫瑰","A red [rose] means love.","紅玫瑰代表愛。",7],
+["plant","","n","植物","Water the [plant] twice a week.","一週給植物澆水兩次。",7],
+["seed","","n","種子","A small [seed] becomes a tree.","小種子長成大樹。",7],
+["root","","n","根","The [root] takes in water.","根吸收水分。",7],
+["farm","","n","農場","They keep pigs on the [farm].","他們在農場養豬。",7],
+["country","","n","國家；鄉下","Which [country] do you come from?","你來自哪個國家？",7],
+["city","","n","城市","Taipei is a busy [city].","台北是繁忙的城市。",7],
+["town","","n","城鎮","I grew up in a small [town].","我在小鎮長大。",7],
+["area","","n","地區；區域","This is a no-parking [area].","這是禁停區域。",7],
+["place","","n","地方","This is a good [place] to eat.","這是吃飯的好地方。",7],
+["Taiwan","","n","台灣","Welcome to [Taiwan]!","歡迎來到台灣！",7],
+["China","","n","中國","The Great Wall is in [China].","長城在中國。",7],
+["America","","n","美國；美洲","My uncle lives in [America].","我叔叔住美國。",7],
+["American","","adj","美國的；美國人的","He is an [American] singer.","他是美國歌手。",7],
+["USA","U.S.A.","n","美國（縮寫）","New York is in the [USA].","紐約在美國。",7],
+["ROC","R.O.C.","n","中華民國（縮寫）","His passport says \"Taiwan, [ROC].\"","他的護照寫著「台灣，中華民國」。",7],
+["national","","adj","國家的；全國的","October 10 is our [National] Day.","十月十日是國慶日。",7],
+["foreign","","adj","外國的","Can you speak a [foreign] language?","你會說外語嗎？",7],
+["east","","n","東方","The sun rises in the [east].","太陽從東方升起。",7],
+["west","","n","西方","The sun sets in the [west].","太陽從西方落下。",7],
+["south","","n","南方","Kaohsiung is in the [south] of Taiwan.","高雄在台灣南部。",7],
+["north","","n","北方","Keelung is in the [north] of Taiwan.","基隆在台灣北部。",7],
+["high","","adj","高的（高度）","The plane is very [high].","飛機飛得很高。",7],
+["low","","adj","低的","The bird flew [low] over the lake.","鳥低飛過湖面。",7],
+["deep","","adj","深的","The lake is very [deep].","湖很深。",7],
+["rise","","v","上升；升起","Hot air will [rise].","熱空氣會上升。",7],
+["shine","","v","發光；照耀","Stars [shine] at night.","星星夜晚發光。",7],
+["fall","","v","落下；跌倒","Leaves [fall] from the trees.","葉子從樹上落下。",7],
+["dangerous","","adj","危險的","It's [dangerous] to swim here.","在這裡游泳很危險。",7],
+["strange","","adj","奇怪的","I heard a [strange] sound.","我聽到奇怪的聲音。",7],
+["wonderful","","adj","美妙的；極好的","We had a [wonderful] trip.","我們有趟美妙的旅行。",7],
+["terrible","","adj","糟糕的；可怕的","The storm was [terrible].","那場暴風雨很可怕。",7],
+["animal","","n","動物","What [animal] do you like best?","你最喜歡什麼動物？",8],
+["pet","","n","寵物","My [pet] is a turtle.","我的寵物是烏龜。",8],
+["dog","","n","狗","The [dog] barks at strangers.","那隻狗對陌生人吠。",8],
+["puppy","","n","小狗","The [puppy] is two months old.","這隻小狗兩個月大。",8],
+["cat","","n","貓","The [cat] is chasing a mouse.","貓在追老鼠。",8],
+["rabbit","","n","兔子","The [rabbit] has long ears.","兔子有長耳朵。",8],
+["mouse","","n","老鼠；滑鼠","A [mouse] ate the cheese.","老鼠吃了起司。",8],
+["rat","","n","大老鼠","A big [rat] ran into the kitchen.","一隻大老鼠跑進廚房。",8],
+["bird","","n","鳥","A [bird] is singing outside.","一隻鳥在外面唱歌。",8],
+["duck","","n","鴨子","The [duck] can swim and fly.","鴨子會游泳也會飛。",8],
+["goose","","n","鵝","The [goose] has a long neck.","鵝有長脖子。",8],
+["hen","","n","母雞","The [hen] laid three eggs.","母雞下了三顆蛋。",8],
+["pig","","n","豬","The [pig] is eating again.","那隻豬又在吃了。",8],
+["cow","","n","母牛","The [cow] gives us milk.","母牛給我們牛奶。",8],
+["horse","","n","馬","She can ride a [horse].","她會騎馬。",8],
+["sheep","","n","綿羊","The [sheep] has thick white hair.","綿羊有厚白毛。",8],
+["goat","","n","山羊","The [goat] climbed the rock.","山羊爬上岩石。",8],
+["lion","","n","獅子","The [lion] is the king of animals.","獅子是萬獸之王。",8],
+["tiger","","n","老虎","The [tiger] has black stripes.","老虎有黑色條紋。",8],
+["bear","","n","熊","The [bear] is looking for honey.","熊在找蜂蜜。",8],
+["elephant","","n","大象","An [elephant] has a long nose.","大象有長鼻子。",8],
+["monkey","","n","猴子","The [monkey] took my banana.","猴子拿走我的香蕉。",8],
+["zebra","","n","斑馬","A [zebra] is black and white.","斑馬黑白相間。",8],
+["fox","","n","狐狸","The [fox] is hiding in the trees.","狐狸躲在樹林裡。",8],
+["snake","","n","蛇","A [snake] has no legs.","蛇沒有腳。",8],
+["frog","","n","青蛙","The [frog] jumped into the pond.","青蛙跳進池塘。",8],
+["turtle","","n","烏龜","The [turtle] walks slowly.","烏龜走得很慢。",8],
+["fish","","n","魚","There is one [fish] in the bowl.","魚缸裡有一條魚。",8],
+["insect","","n","昆蟲","An [insect] has six legs.","昆蟲有六隻腳。",8],
+["bug","","n","蟲子","There is a [bug] in my soup!","我的湯裡有蟲！",8],
+["ant","","n","螞蟻","An [ant] is small but strong.","螞蟻小但強壯。",8],
+["bee","","n","蜜蜂","The [bee] is on the flower.","蜜蜂在花上。",8],
+["butterfly","","n","蝴蝶","A [butterfly] landed on my hand.","蝴蝶停在我手上。",8],
+["spider","","n","蜘蛛","A [spider] has eight legs.","蜘蛛有八隻腳。",8],
+["bat","","n","蝙蝠；球棒","A [bat] sleeps in the day.","蝙蝠白天睡覺。",8],
+["zoo","","n","動物園","We saw lions at the [zoo].","我們在動物園看到獅子。",8],
+["tail","","n","尾巴","The dog has a short [tail].","那隻狗尾巴很短。",8],
+["feed","","v","餵","Don't [feed] the monkeys.","別餵猴子。",8],
+["hunt","","v","打獵；獵食","Lions [hunt] at night.","獅子在夜間獵食。",8],
+["kill","","v","殺死","Some snakes can [kill] people.","有些蛇能殺死人。",8],
+["catch","","v","抓住；接住","Cats [catch] mice.","貓會抓老鼠。",8],
+["attack","","v","攻擊","Bees [attack] when they are scared.","蜜蜂害怕時會攻擊。",8],
+["hide","","v","躲藏；隱藏","Where did the cat [hide]?","貓躲去哪了？",8],
+["fly","","v","飛","Penguins can't [fly].","企鵝不會飛。",8],
+["run","","v","跑","Horses [run] very fast.","馬跑得很快。",8],
+["jump","","v","跳","Frogs can [jump] far.","青蛙能跳很遠。",8],
+["climb","","v","爬","Monkeys [climb] trees well.","猴子很會爬樹。",8],
+["swim","","v","游泳","Can dogs [swim]?","狗會游泳嗎？",8],
+["walk","","v","走路","I [walk] my dog every evening.","我每天傍晚遛狗。",8],
+["dig","","v","挖","Dogs like to [dig] in the yard.","狗喜歡在院子挖洞。",8],
+["follow","","v","跟隨","The little ducks [follow] their mother.","小鴨跟著媽媽。",8],
+["lead","","v","帶領；通往","Dogs can [lead] blind people.","狗能帶領盲人。",8],
+["pull","","v","拉","Two horses [pull] the cart.","兩匹馬拉車。",8],
+["push","","v","推","The elephant can [push] a car.","大象能推動汽車。",8],
+["carry","","v","攜帶；搬運","Ants [carry] food home.","螞蟻把食物搬回家。",8],
+["kick","","v","踢","A horse can [kick] very hard.","馬踢人很用力。",8],
+["hit","","v","打；撞","The car almost [hit] the dog.","車差點撞到狗。",8],
+["roll","","v","滾動","Pigs love to [roll] in mud.","豬愛在泥巴裡打滾。",8],
+["shout","","v","大喊","Don't [shout] at the animals.","別對動物大喊。",8],
+["lie","","v","躺；說謊","Dogs [lie] in the sun.","狗躺在太陽下。",8],
+["sit","","v","坐","I taught my dog to [sit].","我教我的狗坐下。",8],
+["stand","","v","站立","Bears can [stand] on two legs.","熊能用兩腳站立。",8],
+["wait","","v","等待","My dog will [wait] for me.","我的狗會等我。",8],
+["save","","v","拯救；節省","We must [save] these animals.","我們必須拯救這些動物。",8],
+["help","","v","幫助","We [help] street cats.","我們幫助街貓。",8],
+["care","","v","關心；在乎","I [care] about animals.","我關心動物。",8],
+["lose","","v","失去；輸","I don't want to [lose] my dog.","我不想失去我的狗。",8],
+["find","","v","找到","Did you [find] your cat?","你找到貓了嗎？",8],
+["belong","","v","屬於","Wild birds don't [belong] in cages.","野鳥不屬於籠子。",8],
+["wise","","adj","有智慧的","The old turtle is [wise].","那隻老烏龜很有智慧。",8],
+["quick","","adj","快速的","The [quick] fox ran away.","敏捷的狐狸跑走了。",8],
+["slow","","adj","慢的","A turtle is [slow] on land.","烏龜在陸地上很慢。",8],
+["fast","","adj","快的","The horse is strong and [fast].","那匹馬又強壯又快。",8],
+["kind","","adj","仁慈的；親切的","Be [kind] to animals.","對動物要仁慈。",8],
+["raise","","v","飼養；舉起","They [raise] pigs on their farm.","他們在農場養豬。",8],
+["share","","v","分享","The two cats [share] one bed.","兩隻貓分享一張床。",8],
+["appear","","v","出現","Bears sometimes [appear] near the river.","熊有時出現在河邊。",8],
+["happen","","v","發生","What will [happen] to the cat?","那隻貓會發生什麼事？",8],
+["notice","","v","注意到","Did you [notice] the bird?","你有注意到那隻鳥嗎？",8],
+["treat","","v","對待；請客","[Treat] your pet with love.","用愛對待你的寵物。",8],
+["sharp","","adj","銳利的","The tiger has [sharp] teeth.","老虎有銳利的牙齒。",8],
+["trouble","","n","麻煩","My dog is in [trouble] again.","我的狗又惹麻煩了。",8],
+["car","","n","汽車","Our [car] is very old.","我們的汽車很舊。",9],
+["bus","","n","公車","I missed the last [bus].","我錯過末班公車。",9],
+["taxi","","n","計程車","Let's take a [taxi] home.","我們搭計程車回家吧。",9],
+["train","","n","火車","The [train] leaves at nine.","火車九點開。",9],
+["metro","","n","地鐵；捷運","The [metro] is fast and clean.","捷運又快又乾淨。",9],
+["truck","","n","卡車","The [truck] is full of fruit.","卡車裝滿水果。",9],
+["motorcycle","","n","機車（重型）","He rides a black [motorcycle].","他騎黑色機車。",9],
+["scooter","","n","輕型機車；滑板車","Mom rides a [scooter] to work.","媽媽騎機車上班。",9],
+["bicycle","bike","n","腳踏車","I go to school by [bicycle].","我騎腳踏車上學。",9],
+["airplane","plane","n","飛機","The [airplane] is flying over us.","飛機正飛過我們上方。",9],
+["airport","","n","機場","We arrived at the [airport] early.","我們提早到機場。",9],
+["boat","","n","小船","We took a [boat] to the island.","我們搭小船去島上。",9],
+["ship","","n","大船","The [ship] carries hundreds of cars.","那艘大船載數百輛車。",9],
+["sail","","v","航行","They will [sail] to Japan.","他們將航行到日本。",9],
+["station","","n","車站","Where is the train [station]?","火車站在哪裡？",9],
+["stop","","v","停止","Please [stop] the car here.","請在這裡停車。",9],
+["street","","n","街道","I live on this [street].","我住在這條街。",9],
+["road","","n","道路","This [road] is too narrow.","這條路太窄。",9],
+["sidewalk","","n","人行道","Walk on the [sidewalk], not the road.","走人行道，別走馬路。",9],
+["bridge","","n","橋","The [bridge] is 100 years old.","這座橋有一百年了。",9],
+["traffic","","n","交通","The [traffic] is heavy this morning.","今早交通繁忙。",9],
+["way","","n","路；方法","Is this the [way] to the park?","這是去公園的路嗎？",9],
+["map","","n","地圖","Let me look at the [map].","讓我看看地圖。",9],
+["sign","","n","標誌；招牌","The [sign] says \"Stop.\"","標誌寫著「停」。",9],
+["ticket","","n","票","I bought a train [ticket] online.","我在網上買了火車票。",9],
+["trip","","n","旅行","How was your [trip] to Tokyo?","你的東京之旅如何？",9],
+["vacation","","n","假期","We went to Kenting on [vacation].","我們放假去了墾丁。",9],
+["hotel","","n","飯店；旅館","Our [hotel] is near the beach.","我們的飯店靠近海灘。",9],
+["postcard","","n","明信片","She sent me a [postcard] from Paris.","她從巴黎寄明信片給我。",9],
+["post office","","n","郵局","I mailed it at the [post office].","我在郵局寄了它。",9],
+["bank","","n","銀行","The [bank] closes at 3:30.","銀行三點半關門。",9],
+["bookstore","","n","書店","I met her at the [bookstore].","我在書店遇見她。",9],
+["museum","","n","博物館","We saw old coins in the [museum].","我們在博物館看到古錢。",9],
+["temple","","n","廟","My grandma prays at the [temple].","奶奶在廟裡拜拜。",9],
+["church","","n","教堂","They go to [church] on Sundays.","他們週日上教堂。",9],
+["park","","n","公園","Let's walk in the [park].","我們去公園散步吧。",9],
+["theater","","n","劇院；電影院","The [theater] is full tonight.","劇院今晚客滿。",9],
+["factory","","n","工廠","My father works in a car [factory].","我父親在汽車工廠工作。",9],
+["castle","","n","城堡","The old [castle] is on a hill.","老城堡在山丘上。",9],
+["center","","n","中心","The store is in the city [center].","那家店在市中心。",9],
+["mile","","n","英里","It's one [mile] from here.","離這裡一英里。",9],
+["drive","","v","開車","My sister can [drive] a truck.","我姊姊會開卡車。",9],
+["ride","","v","騎；搭乘","I can [ride] a bike.","我會騎腳踏車。",9],
+["take","","v","拿；搭乘；花費","We can [take] the bus.","我們可以搭公車。",9],
+["go","","v","去","Where did you [go] yesterday?","你昨天去哪裡？",9],
+["come","","v","來","Can you [come] to my house?","你可以來我家嗎？",9],
+["leave","","v","離開；遺留","We must [leave] at seven.","我們必須七點離開。",9],
+["arrive","","v","到達","When will we [arrive] in Tainan?","我們何時到台南？",9],
+["reach","","v","抵達；伸手碰到","We can [reach] the top by noon.","我們中午前能抵達山頂。",9],
+["enter","","v","進入","Knock before you [enter] the room.","進房間前先敲門。",9],
+["move","","v","移動；搬家","They will [move] to Taichung.","他們會搬到台中。",9],
+["turn","","v","轉彎；轉動","[Turn] left at the bank.","在銀行左轉。",9],
+["cross","","v","穿越","Don't [cross] the street here.","別在這裡過馬路。",9],
+["hurry","","v","趕快","[Hurry]! The bus is coming.","快點！公車來了。",9],
+["slide","","v","滑動","Cars can [slide] on wet roads.","車在濕路上會打滑。",9],
+["bring","","v","帶來","[Bring] your map with you.","帶著你的地圖來。",9],
+["send","","v","寄；送","I will [send] you a postcard.","我會寄明信片給你。",9],
+["get","","v","得到；變得","How can I [get] to the zoo?","我要怎麼到動物園？",9],
+["stay","","v","停留；待","We will [stay] for three nights.","我們會待三晚。",9],
+["wish","","v","希望；祝福","We [wish] you a good trip.","我們祝你旅途愉快。",9],
+["straight","","adv","直直地","Go [straight] for two blocks.","直走兩個街區。",9],
+["right","","n","右邊；權利","The bank is on your [right].","銀行在你右邊。",9],
+["left","","n","左邊","My house is on the [left].","我家在左邊。",9],
+["far","","adj","遠的","Is the station [far] from here?","車站離這裡遠嗎？",9],
+["near","","prep","在…附近","I live [near] the school.","我住在學校附近。",9],
+["away","","adv","離開；遠離","The thief ran [away].","小偷跑走了。",9],
+["abroad","","adv","在國外；到國外","My brother studies [abroad].","我哥哥在國外讀書。",9],
+["here","","adv","這裡","Please wait [here] for me.","請在這裡等我。",9],
+["there","","adv","那裡","Look over [there]!","看那裡！",9],
+["somewhere","","adv","某處","I left my ticket [somewhere].","我把票忘在某處。",9],
+["where","","adv","哪裡","I don't know [where] he lives.","我不知道他住哪裡。",9],
+["up","","adv","向上","The kite went [up] into the sky.","風箏向上飛到天空。",9],
+["down","","adv","向下","The boy fell [down].","男孩跌倒了。",9],
+["above","","prep","在…上方","The plane is [above] the clouds.","飛機在雲的上方。",9],
+["below","","prep","在…下方","The sun went [below] the mountains.","太陽落到山的下方。",9],
+["over","","prep","越過；在…正上方","The dog jumped [over] the box.","狗跳過箱子。",9],
+["under","","prep","在…下面","The ball is [under] the car.","球在車子下面。",9],
+["on","","prep","在…上面","Your ticket is [on] the table.","你的票在桌上。",9],
+["in","","prep","在…裡面","The keys are [in] my bag.","鑰匙在我包包裡。",9],
+["at","","prep","在（某地點、時刻）","Meet me [at] the bus stop.","在公車站牌跟我碰面。",9],
+["to","","prep","到；往","I walked [to] the station.","我走到車站。",9],
+["from","","prep","從","The train [from] Taipei is late.","從台北來的火車誤點。",9],
+["into","","prep","進入…裡","She walked [into] the bank.","她走進銀行。",9],
+["out","","adv","出去；向外","Let's go [out] for dinner.","我們出去吃晚餐吧。",9],
+["off","","adv","離開；關掉","Please turn [off] the light.","請關掉燈。",9],
+["across","","prep","穿越；在…對面","The bank is [across] the street.","銀行在對街。",9],
+["through","","prep","穿過","The train went [through] the mountain.","火車穿過山。",9],
+["along","","prep","沿著","We walked [along] the river.","我們沿著河走。",9],
+["around","","prep","環繞；在…周圍","We sat [around] the fire.","我們圍著火坐。",9],
+["between","","prep","在（兩者）之間","The shop is [between] two banks.","那家店在兩間銀行之間。",9],
+["beside","","prep","在…旁邊","He sat [beside] me on the bus.","他在公車上坐我旁邊。",9],
+["behind","","prep","在…後面","The park is [behind] the school.","公園在學校後面。",9],
+["front","","n","前面","The taxi stopped in [front] of us.","計程車停在我們前面。",9],
+["ahead","","adv","在前方","There is a bridge [ahead].","前方有一座橋。",9],
+["middle","","n","中間","He stopped in the [middle] of the road.","他停在路中間。",9],
+["service","","n","服務","The [service] at this hotel is great.","這家飯店服務很棒。",9],
+["public","","adj","公共的","Don't eat on [public] buses.","別在公共巴士上吃東西。",9],
+["tip","","n","小費；訣竅","He left a [tip] for the driver.","他留小費給司機。",9],
+["sports","","n","運動（總稱）","He is good at [sports].","他擅長運動。",10],
+["baseball","","n","棒球","[Baseball] is popular in Taiwan.","棒球在台灣很受歡迎。",10],
+["basketball","","n","籃球","We play [basketball] after school.","我們放學後打籃球。",10],
+["soccer","","n","足球","[Soccer] is played with your feet.","足球是用腳踢的。",10],
+["tennis","","n","網球","She won the [tennis] game.","她贏了網球賽。",10],
+["badminton","","n","羽毛球","Dad and I play [badminton] together.","爸爸和我一起打羽毛球。",10],
+["game","","n","遊戲；比賽","This [game] is for two players.","這遊戲適合兩個玩家。",10],
+["race","","n","賽跑；競賽","He ran fast and won the [race].","他跑得快，贏了賽跑。",10],
+["team","","n","隊伍","Our [team] won the game.","我們這隊贏了比賽。",10],
+["player","","n","選手；玩家","He is the best [player] here.","他是這裡最佳選手。",10],
+["play","","v","玩；打（球）；演奏","Let's [play] chess.","我們來下棋吧。",10],
+["win","","v","贏","I think we can [win].","我認為我們能贏。",10],
+["point","","n","分數；重點","We need one more [point].","我們還需要一分。",10],
+["prize","","n","獎品；獎項","The first [prize] is a bike.","頭獎是腳踏車。",10],
+["cheer","","v","歡呼；加油","Let's [cheer] for our team!","為我們這隊加油吧！",10],
+["clap","","v","拍手","Please [clap] for the singers.","請為歌手們拍手。",10],
+["jog","","v","慢跑","I [jog] around the park.","我繞著公園慢跑。",10],
+["hike","","v","健行","We [hike] in the mountains on Sundays.","我們週日在山裡健行。",10],
+["surf","","v","衝浪；瀏覽網路","He learned to [surf] last summer.","他去年夏天學會衝浪。",10],
+["camp","","v","露營","Let's [camp] by the lake.","我們在湖邊露營吧。",10],
+["picnic","","n","野餐","We had a [picnic] in the park.","我們在公園野餐。",10],
+["party","","n","派對","Are you coming to my [party]?","你會來我的派對嗎？",10],
+["birthday","","n","生日","Happy [birthday] to you!","祝你生日快樂！",10],
+["present","","n","禮物；現在","I opened my birthday [present].","我打開生日禮物。",10],
+["holiday","","n","假日；節日","Tomorrow is a [holiday].","明天是假日。",10],
+["festival","","n","節慶","The Moon [Festival] is in fall.","中秋節在秋天。",10],
+["Christmas","","n","聖誕節","We sing songs at [Christmas].","我們聖誕節唱歌。",10],
+["Halloween","","n","萬聖節","Kids get candy on [Halloween].","孩子萬聖節拿糖果。",10],
+["Easter","","n","復活節","Children look for eggs at [Easter].","孩子復活節找彩蛋。",10],
+["eve","","n","前夕","We stay up on New Year's [Eve].","我們除夕夜熬夜。",10],
+["celebrate","","v","慶祝","We [celebrate] her birthday every year.","我們每年慶祝她生日。",10],
+["dance","","v","跳舞","Can you [dance] to this song?","你會跟這首歌跳舞嗎？",10],
+["sing","","v","唱歌","They [sing] in the school band.","他們在學校樂團唱歌。",10],
+["singer","","n","歌手","The [singer] is on stage now.","歌手現在在台上。",10],
+["song","","n","歌曲","This [song] makes me happy.","這首歌讓我快樂。",10],
+["music","","n","音樂","I listen to [music] every night.","我每晚聽音樂。",10],
+["band","","n","樂團","My brother plays in a rock [band].","我哥哥在搖滾樂團演奏。",10],
+["piano","","n","鋼琴","She plays the [piano] well.","她鋼琴彈得好。",10],
+["guitar","","n","吉他","He got a [guitar] for his birthday.","他生日得到一把吉他。",10],
+["violin","","n","小提琴","The [violin] has four strings.","小提琴有四條弦。",10],
+["drum","","n","鼓","He hits the [drum] loudly.","他大聲打鼓。",10],
+["movie","","n","電影","Let's see a [movie] tonight.","我們今晚看電影吧。",10],
+["video","","n","影片","The cat [video] is so funny.","那支貓影片好好笑。",10],
+["show","","v","展示；給…看","[Show] me your new toy.","給我看你的新玩具。",10],
+["comic","","n","漫畫","I read a [comic] before bed.","我睡前看漫畫。",10],
+["pop","","adj","流行的","I love Korean [pop] music.","我愛韓國流行音樂。",10],
+["hobby","","n","嗜好","My [hobby] is taking pictures.","我的嗜好是拍照。",10],
+["toy","","n","玩具","The [toy] car is broken.","玩具車壞了。",10],
+["doll","","n","洋娃娃","The [doll] has blue eyes.","那洋娃娃有藍眼睛。",10],
+["kite","","n","風箏","We flew a [kite] on the beach.","我們在海灘放風箏。",10],
+["robot","","n","機器人","The [robot] can dance and talk.","機器人會跳舞說話。",10],
+["swing","","n","鞦韆","The girl is on the [swing].","女孩在盪鞦韆。",10],
+["seesaw","","n","蹺蹺板","Two kids are on the [seesaw].","兩個孩子在蹺蹺板上。",10],
+["magic","","n","魔術；魔法","He showed us some [magic].","他表演一些魔術給我們看。",10],
+["trick","","n","把戲；惡作劇","The dog learned a new [trick].","狗學會新把戲。",10],
+["joke","","n","笑話","That [joke] isn't funny.","那笑話不好笑。",10],
+["fun","","n","樂趣","We had [fun] at the party.","我們在派對玩得開心。",10],
+["funny","","adj","好笑的","The movie was really [funny].","那部電影真好笑。",10],
+["interesting","","adj","有趣的","I read an [interesting] story.","我讀了有趣的故事。",10],
+["exciting","","adj","令人興奮的","The last game was [exciting].","上一場比賽很刺激。",10],
+["boring","","adj","令人無聊的","The long movie was [boring].","那部長片很無聊。",10],
+["popular","","adj","受歡迎的","This game is [popular] with teenagers.","這遊戲受青少年歡迎。",10],
+["favorite","","adj","最喜愛的","What's your [favorite] movie?","你最愛的電影是什麼？",10],
+["interest","","n","興趣","She has an [interest] in music.","她對音樂有興趣。",10],
+["club","","n","社團；俱樂部","I joined the guitar [club].","我加入吉他社。",10],
+["join","","v","加入","Do you want to [join] us?","你想加入我們嗎？",10],
+["collect","","v","收集","I [collect] baseball cards.","我收集棒球卡。",10],
+["draw","","v","畫；抽（籤）","Can you [draw] a horse?","你會畫馬嗎？",10],
+["fight","","v","打架；戰鬥","Don't [fight] with your brother.","別跟你弟弟打架。",10],
+["weekend","","n","週末","What did you do last [weekend]?","你上週末做了什麼？",10],
+["free","","adj","有空的；免費的","Are you [free] this Saturday?","你這週六有空嗎？",10],
+["busy","","adj","忙碌的","I'm [busy] with my homework.","我忙著寫作業。",10],
+["lucky","","adj","幸運的","Seven is my [lucky] number.","七是我的幸運數字。",10],
+["successful","","adj","成功的","She is a [successful] singer.","她是成功的歌手。",10],
+["chance","","n","機會","Give me one more [chance].","再給我一次機會。",10],
+["surprise","","n","驚喜","Don't tell her. It's a [surprise].","別告訴她，這是驚喜。",10],
+["sound","","n","聲音（聲響）","I like the [sound] of rain.","我喜歡雨聲。",10],
+["loud","","adj","大聲的","The music is too [loud].","音樂太大聲。",10],
+["act","","v","表演；行動","She will [act] in the school play.","她會在學校話劇演出。",10],
+["finish","","v","完成","We must [finish] the game today.","我們今天必須完成比賽。",10],
+["bow","","v","鞠躬","The singers [bow] after the show.","歌手們表演後鞠躬。",10],
+["habit","","n","習慣","Jogging is a good [habit].","慢跑是好習慣。",10],
+["row","","n","一排","We sat in the first [row].","我們坐在第一排。",10],
+["ready","","adj","準備好的","Are you [ready] for the race?","你準備好賽跑了嗎？",10],
+["start","","v","開始","The game will [start] at two.","比賽兩點開始。",10],
+["plan","","n","計畫","What's your [plan] for the weekend?","你週末有什麼計畫？",10],
+["zero","","num","零","Ten minus ten is [zero].","十減十是零。",11],
+["one","","num","一","I only have [one] brother.","我只有一個兄弟。",11],
+["two","","num","二","She has [two] cats at home.","她家有兩隻貓。",11],
+["three","","num","三","I eat [three] meals a day.","我一天吃三餐。",11],
+["four","","num","四","A dog has [four] legs.","狗有四條腿。",11],
+["five","","num","五","One hand has [five] fingers.","一隻手有五根手指。",11],
+["six","","num","六","I get up at [six].","我六點起床。",11],
+["seven","","num","七","A week has [seven] days.","一週有七天。",11],
+["eight","","num","八","School starts at [eight].","學校八點開始。",11],
+["nine","","num","九","The shop opens at [nine].","商店九點開。",11],
+["ten","","num","十","Count from one to [ten].","從一數到十。",11],
+["eleven","","num","十一","I go to bed at [eleven].","我十一點睡覺。",11],
+["twelve","","num","十二","A year has [twelve] months.","一年有十二個月。",11],
+["thirteen","","num","十三","My sister is [thirteen] years old.","我妹妹十三歲。",11],
+["fourteen","","num","十四","I was [fourteen] last year.","我去年十四歲。",11],
+["fifteen","","num","十五","Wait for [fifteen] minutes.","等十五分鐘。",11],
+["sixteen","","num","十六","There are [sixteen] girls in my class.","我班上有十六個女生。",11],
+["seventeen","","num","十七","My brother is [seventeen].","我哥哥十七歲。",11],
+["eighteen","","num","十八","You can drive at [eighteen].","你十八歲可以開車。",11],
+["nineteen","","num","十九","She left home at [nineteen].","她十九歲離家。",11],
+["twenty","","num","二十","[Twenty] students passed the test.","二十個學生通過測驗。",11],
+["thirty","","num","三十","It takes [thirty] minutes by bus.","搭公車要三十分鐘。",11],
+["forty","","num","四十","My father is [forty] years old.","我父親四十歲。",11],
+["fifty","","num","五十","The ticket is [fifty] dollars.","票價五十元。",11],
+["sixty","","num","六十","An hour has [sixty] minutes.","一小時有六十分鐘。",11],
+["seventy","","num","七十","My grandma is [seventy] this year.","我奶奶今年七十歲。",11],
+["eighty","","num","八十","I got [eighty] on the quiz.","我小考得八十分。",11],
+["ninety","","num","九十","He got [ninety] points in math.","他數學得九十分。",11],
+["hundred","","num","百","This book is one [hundred] pages long.","這本書有一百頁。",11],
+["thousand","","num","千","The bag costs one [thousand] dollars.","這包包要一千元。",11],
+["million","","num","百萬","Two [million] people live here.","兩百萬人住在這裡。",11],
+["second","","adj","第二的","This is my [second] time here.","這是我第二次來。",11],
+["first","","adj","第一的","Today is my [first] day of school.","今天是我上學第一天。",11],
+["third","","adj","第三的","He was [third] in the race.","他賽跑第三名。",11],
+["last","","adj","最後的；上一個的","December is the [last] month.","十二月是最後一個月。",11],
+["next","","adj","下一個的","See you [next] week.","下週見。",11],
+["number","","n","數字；號碼","What's your phone [number]?","你的電話號碼是幾號？",11],
+["count","","v","數","Can you [count] to one hundred?","你會數到一百嗎？",11],
+["half","","n","一半","I ate [half] of the pizza.","我吃了半個披薩。",11],
+["quarter","","n","四分之一；一刻鐘","It's a [quarter] past ten.","現在十點十五分。",11],
+["total","","n","總數","The [total] is five hundred dollars.","總數是五百元。",11],
+["Monday","","n","星期一","[Monday] comes after Sunday.","星期一在星期日之後。",11],
+["Tuesday","","n","星期二","The day after Monday is [Tuesday].","星期一的隔天是星期二。",11],
+["Wednesday","","n","星期三","We have no class on [Wednesday] afternoon.","星期三下午我們沒課。",11],
+["Thursday","","n","星期四","The test is on [Thursday].","測驗在星期四。",11],
+["Friday","","n","星期五","I'm always happy on [Friday].","我星期五總是很開心。",11],
+["Saturday","","n","星期六","We sleep late on [Saturday].","我們星期六睡很晚。",11],
+["Sunday","","n","星期日","The family goes hiking on [Sunday].","那家人星期日去健行。",11],
+["January","","n","一月","[January] is the first month.","一月是第一個月。",11],
+["February","","n","二月","[February] has only 28 days.","二月只有28天。",11],
+["March","","n","三月","The trees turn green in [March].","三月樹木變綠。",11],
+["April","","n","四月","It rains a lot in [April].","四月常下雨。",11],
+["May","","n","五月","Mother's Day is in [May].","母親節在五月。",11],
+["June","","n","六月","We finish school in [June].","我們六月畢業。",11],
+["July","","n","七月","[July] is hot in Taiwan.","台灣七月很熱。",11],
+["August","","n","八月","Father's Day is in [August] here.","這裡父親節在八月。",11],
+["September","","n","九月","School starts in [September].","學校九月開學。",11],
+["October","","n","十月","Halloween is in [October].","萬聖節在十月。",11],
+["November","","n","十一月","[November] comes before December.","十一月在十二月之前。",11],
+["December","","n","十二月","Christmas is in [December].","聖誕節在十二月。",11],
+["spring","","n","春天","Flowers grow in [spring].","花在春天生長。",11],
+["summer","","n","夏天","I swim every day in [summer].","我夏天每天游泳。",11],
+["autumn","fall","n","秋天","Leaves turn red in [autumn].","葉子秋天變紅。",11],
+["winter","","n","冬天","It snows there in [winter].","那裡冬天下雪。",11],
+["season","","n","季節","Which [season] do you like?","你喜歡哪個季節？",11],
+["time","","n","時間","What [time] is it now?","現在幾點？",11],
+["day","","n","天；白天","It was a long [day].","那是漫長的一天。",11],
+["week","","n","週","I exercise three times a [week].","我一週運動三次。",11],
+["month","","n","月","I will be back next [month].","我下個月回來。",11],
+["year","","n","年","This [year] is almost over.","今年快結束了。",11],
+["hour","","n","小時","I waited for an [hour].","我等了一小時。",11],
+["minute","","n","分鐘","Give me one [minute].","給我一分鐘。",11],
+["moment","","n","片刻；時刻","Please wait a [moment].","請等一下。",11],
+["date","","n","日期；約會","What's the [date] today?","今天幾月幾號？",11],
+["morning","","n","早上","Good [morning], everyone.","大家早安。",11],
+["noon","","n","中午","The sun is high at [noon].","中午太陽很高。",11],
+["afternoon","","n","下午","I took a nap this [afternoon].","我今天下午睡了午覺。",11],
+["evening","","n","傍晚；晚上","We walk the dog in the [evening].","我們傍晚遛狗。",11],
+["night","","n","夜晚","I can't sleep at [night].","我晚上睡不著。",11],
+["a.m.","","adv","上午","The train leaves at 8 [a.m.]","火車上午八點開。",11],
+["p.m.","","adv","下午","The party starts at 7 [p.m.]","派對下午七點開始。",11],
+["o'clock","","adv","…點鐘","It's three [o'clock] now.","現在三點鐘。",11],
+["today","","adv","今天","What day is it [today]?","今天星期幾？",11],
+["tonight","","adv","今晚","Are you free [tonight]?","你今晚有空嗎？",11],
+["tomorrow","","adv","明天","See you [tomorrow]!","明天見！",11],
+["yesterday","","adv","昨天","It was raining [yesterday].","昨天在下雨。",11],
+["now","","adv","現在","I have to go [now].","我現在得走了。",11],
+["future","","n","未來","What will you do in the [future]?","你未來要做什麼？",11],
+["past","","n","過去","Don't think about the [past].","別想過去的事。",11],
+["early","","adv","早地","I got up [early] today.","我今天早起。",11],
+["late","","adj","遲到的；晚的","Sorry, I'm [late].","抱歉，我遲到了。",11],
+["later","","adv","稍後","I'll call you [later].","我稍後打給你。",11],
+["soon","","adv","很快；不久","Dinner will be ready [soon].","晚餐很快就好。",11],
+["ago","","adv","…以前","I met him two years [ago].","我兩年前認識他。",11],
+["already","","adv","已經","I have [already] finished my homework.","我已經寫完作業。",11],
+["yet","","adv","尚未；已經（疑問）","I'm not ready [yet].","我還沒準備好。",11],
+["still","","adv","仍然","Are you [still] angry?","你還在生氣嗎？",11],
+["always","","adv","總是","He is [always] on time.","他總是準時。",11],
+["usually","","adv","通常","I [usually] walk to school.","我通常走路上學。",11],
+["often","","adv","常常","How [often] do you exercise?","你多常運動？",11],
+["sometimes","","adv","有時候","My dog [sometimes] sleeps on my bed.","我的狗有時睡我床上。",11],
+["seldom","","adv","很少","He [seldom] eats breakfast.","他很少吃早餐。",11],
+["never","","adv","從不","She [never] eats fish.","她從不吃魚。",11],
+["ever","","adv","曾經","Have you [ever] seen snow?","你曾看過雪嗎？",11],
+["once","","adv","一次；曾經","I've been there [once].","我去過那裡一次。",11],
+["twice","","adv","兩次","I called you [twice].","我打給你兩次。",11],
+["again","","adv","再一次","Please say it [again].","請再說一次。",11],
+["before","","prep","在…之前","Wash your hands [before] dinner.","晚餐前洗手。",11],
+["after","","prep","在…之後","Let's talk [after] class.","我們下課後聊。",11],
+["during","","prep","在…期間","He slept [during] the movie.","他看電影時睡著了。",11],
+["since","","prep","自從","I've lived here [since] 2015.","我從2015年起住這裡。",11],
+["until","","prep","直到","The shop is open [until] ten.","店開到十點。",11],
+["when","","adv","什麼時候；當…時","I don't know [when] he left.","我不知道他何時離開。",11],
+["while","","conj","當…的時候","He sang [while] he was cooking.","他煮飯時唱歌。",11],
+["a few","","phr","幾個（可數）","I have [a few] questions.","我有幾個問題。",11],
+["a little","","phr","一點點（不可數）","I can speak [a little] English.","我會說一點英文。",11],
+["a lot","","phr","很多；非常","Thanks [a lot]!","非常感謝！",11],
+["all","","adj","全部的","[All] the students are here.","全部學生都在。",11],
+["both","","adj","兩者都","[Both] my parents are teachers.","我父母兩人都是老師。",11],
+["each","","adj","每一個（個別）","[Each] student has a book.","每個學生有一本書。",11],
+["every","","adj","每一個","I run [every] morning.","我每天早上跑步。",11],
+["few","","adj","很少的（可數）","[Few] people know this place.","很少人知道這地方。",11],
+["little","","adj","小的；很少的","The [little] girl is crying.","小女孩在哭。",11],
+["less","","adj","較少的","You should eat [less] sugar.","你該少吃糖。",11],
+["least","","adj","最少的","He has the [least] money.","他的錢最少。",11],
+["many","","adj","許多的（可數）","How [many] books do you have?","你有幾本書？",11],
+["much","","adj","許多的（不可數）","We don't have [much] time.","我們時間不多。",11],
+["more","","adj","更多的","I need [more] time.","我需要更多時間。",11],
+["most","","adj","大多數的；最多的","[Most] students like music.","大多數學生喜歡音樂。",11],
+["several","","adj","數個的","I've seen it [several] times.","我看過好幾次。",11],
+["some","","adj","一些","I need [some] help.","我需要一些幫忙。",11],
+["any","","adj","任何的","Do you have [any] questions?","你有任何問題嗎？",11],
+["inch","","n","英寸","The bug is one [inch] long.","那隻蟲一英寸長。",11],
+["centimeter","","n","公分","One [centimeter] is very short.","一公分很短。",11],
+["gram","","n","公克","One [gram] of gold is expensive.","一公克黃金很貴。",11],
+["kilogram","","n","公斤","I bought one [kilogram] of rice.","我買了一公斤米。",11],
+["pound","","n","磅；英鎊","I need one [pound] of beef.","我需要一磅牛肉。",11],
+["an","a","det","一個","I have [an] idea.","我有一個主意。",12],
+["the","","det","這個；那個（特指）","Please close [the] window.","請關上那扇窗。",12],
+["this","","det","這個","I like [this] song.","我喜歡這首歌。",12],
+["that","","det","那個","Who is [that] man?","那個男人是誰？",12],
+["these","","det","這些","Are [these] books yours?","這些書是你的嗎？",12],
+["those","","det","那些","Look at [those] birds!","看那些鳥！",12],
+["another","","det","另一個（不特定）","Can I have [another] cookie?","我可以再吃一塊餅乾嗎？",12],
+["other","","adj","其他的","Do you have [other] colors?","你們有其他顏色嗎？",12],
+["own","","adj","自己的","I want my [own] room.","我想要自己的房間。",12],
+["same","","adj","相同的","We go to the [same] school.","我們念同一所學校。",12],
+["different","","adj","不同的","My two sisters are very [different].","我兩個姊姊很不同。",12],
+["and","","conj","和；而且","I like dogs [and] cats.","我喜歡狗和貓。",12],
+["or","","conj","或者","Do you want tea [or] coffee?","你要茶或咖啡？",12],
+["but","","conj","但是","I'm tired [but] happy.","我很累但很快樂。",12],
+["because","","conj","因為","I stayed home [because] I was sick.","我因為生病待在家。",12],
+["if","","conj","如果","Call me [if] you need help.","如果需要幫忙就打給我。",12],
+["though","although","conj","雖然","I went out [though] it was raining.","雖然下雨，我還是出門。",12],
+["whether","","conj","是否","I don't know [whether] he will come.","我不知道他是否會來。",12],
+["than","","conj","比","She is taller [than] her mother.","她比她媽媽高。",12],
+["as","","prep","作為；像…一樣","He works [as] a driver.","他的工作是當司機。",12],
+["of","","prep","…的","The color [of] the car is blue.","車子的顏色是藍色。",12],
+["for","","prep","為了；給","This cake is [for] you.","這蛋糕是給你的。",12],
+["by","","prep","藉由；在…旁","She goes to work [by] bus.","她搭公車上班。",12],
+["with","","prep","和…一起；用","Come [with] me, please.","請跟我一起來。",12],
+["without","","prep","沒有","I can't see [without] my glasses.","沒有眼鏡我看不見。",12],
+["about","","prep","關於","This movie is [about] a robot.","這部電影是關於機器人。",12],
+["except","","prep","除了…之外","Everyone went [except] me.","除了我，大家都去了。",12],
+["what","","pron","什麼","[What] did you eat for lunch?","你午餐吃什麼？",12],
+["which","","pron","哪一個","[Which] is your bag?","哪一個是你的包包？",12],
+["why","","adv","為什麼","[Why] were you late today?","你今天為什麼遲到？",12],
+["how","","adv","如何","[How] do you make this cake?","你如何做這蛋糕？",12],
+["anything","","pron","任何事物","Did you buy [anything]?","你有買任何東西嗎？",12],
+["everything","","pron","每件事物","Thank you for [everything].","謝謝你做的每件事。",12],
+["something","","pron","某事物","I want [something] to drink.","我想要喝點東西。",12],
+["nothing","","pron","沒有東西","There is [nothing] in the box.","盒子裡沒有東西。",12],
+["thing","","n","東西；事情","What is that [thing]?","那是什麼東西？",12],
+["be","am, is, are, was, were, been","v","是；成為","I want to [be] a doctor.","我想成為醫生。",12],
+["do","does, did, done","v","做","What can I [do] for you?","我能為你做什麼？",12],
+["have","has, had","v","有；吃","I [have] two brothers.","我有兩個兄弟。",12],
+["can","","aux","能；會","She [can] swim very well.","她很會游泳。",12],
+["could","","aux","能夠（can 過去式）；可以","[Could] you help me, please?","可以請你幫我嗎？",12],
+["may","might","aux","可以；可能","You [may] go home now.","你現在可以回家了。",12],
+["must","","aux","必須","You [must] wear a seat belt.","你必須繫安全帶。",12],
+["should","","aux","應該","You [should] go to bed early.","你應該早點睡。",12],
+["will","would","aux","將會","It [will] rain tomorrow.","明天將會下雨。",12],
+["able","","adj","能夠的","I am [able] to run 10 kilometers.","我能夠跑十公里。",12],
+["begin","","v","開始（較正式）","Let's [begin] with page one.","我們從第一頁開始。",12],
+["become","","v","變成；成為","He wants to [become] a singer.","他想成為歌手。",12],
+["believe","","v","相信","I [believe] your story.","我相信你的故事。",12],
+["agree","","v","同意","I [agree] with you.","我同意你的看法。",12],
+["allow","","v","允許","They don't [allow] dogs here.","這裡不允許狗進入。",12],
+["decide","","v","決定","I can't [decide] what to eat.","我無法決定吃什麼。",12],
+["expect","","v","期待；預期","I didn't [expect] to see you.","我沒預期會見到你。",12],
+["let","","v","讓","[Let] me try it again.","讓我再試一次。",12],
+["make","","v","製作；使得","Can you [make] a paper bird?","你會做紙鳥嗎？",12],
+["give","","v","給","Please [give] me some water.","請給我一些水。",12],
+["borrow","","v","借入","Can I [borrow] your umbrella?","我可以向你借傘嗎？",12],
+["lend","","v","借出","Can you [lend] me your umbrella?","你可以把傘借給我嗎？",12],
+["use","","v","使用","May I [use] your phone?","我可以用你的手機嗎？",12],
+["work","","v","工作；運轉","My parents [work] on Saturdays.","我爸媽星期六工作。",12],
+["call","","v","打電話；呼叫","[Call] me when you get home.","到家時打給我。",12],
+["like","","v","喜歡","I [like] this color.","我喜歡這個顏色。",12],
+["miss","","v","想念；錯過","I [miss] my old school.","我想念我的舊學校。",12],
+["mind","","v","介意","Do you [mind] if I sit here?","你介意我坐這裡嗎？",12],
+["matter","","v","要緊；有關係","It doesn't [matter] at all.","一點也不要緊。",12],
+["deal","","v","處理；應付","I can [deal] with this problem.","我能處理這個問題。",12],
+["prepare","","v","準備","We must [prepare] for the party.","我們必須為派對做準備。",12],
+["pray","","v","祈禱","They [pray] before every meal.","他們每餐前祈禱。",12],
+["set","","v","設定；擺放","[Set] your alarm for six.","把鬧鐘設在六點。",12],
+["end","","v","結束","The class will [end] at five.","課五點結束。",12],
+["excuse","","v","原諒","Please [excuse] me for being late.","請原諒我遲到。",12],
+["thank","","v","感謝","I want to [thank] my teacher.","我想感謝我的老師。",12],
+["sorry","","adj","抱歉的；難過的","I'm [sorry] about that.","那件事我很抱歉。",12],
+["please","","adv","請","[Please] sit down.","請坐下。",12],
+["yes","yeah","adv","是的","[Yes], I did it.","是的，是我做的。",12],
+["no","","adv","不；不是","[No], I don't like it.","不，我不喜歡。",12],
+["not","","adv","不（否定）","This is [not] my bag.","這不是我的包包。",12],
+["OK","","adj","好的；沒問題的","Are you [OK]?","你還好嗎？",12],
+["good","","adj","好的","That was a [good] movie.","那是部好電影。",12],
+["bad","","adj","壞的","I had a [bad] day.","我今天過得很糟。",12],
+["great","","adj","很棒的；偉大的","You did a [great] job!","你做得很棒！",12],
+["nice","","adj","好的；親切的","It's [nice] to meet you.","很高興認識你。",12],
+["fine","","adj","很好的；健康的","I'm [fine], thank you.","我很好，謝謝。",12],
+["dear","","adj","親愛的","She is my [dear] friend.","她是我親愛的朋友。",12],
+["hard","","adj","困難的；硬的","This question is too [hard].","這題太難了。",12],
+["simple","","adj","簡單的","The answer is very [simple].","答案非常簡單。",12],
+["important","","adj","重要的","Sleep is [important] for teenagers.","睡眠對青少年很重要。",12],
+["special","","adj","特別的","Today is a [special] day.","今天是特別的日子。",12],
+["common","","adj","常見的","Wang is a [common] name here.","王在這裡是常見的姓。",12],
+["convenient","","adj","方便的","The metro is very [convenient].","捷運非常方便。",12],
+["useful","","adj","有用的","This app is really [useful].","這個程式真有用。",12],
+["helpful","","adj","有幫助的","Thanks. You're very [helpful].","謝謝，你幫了大忙。",12],
+["possible","","adj","可能的","Is it [possible] to change seats?","有可能換座位嗎？",12],
+["serious","","adj","嚴肅的；嚴重的","Our teacher looks [serious] today.","老師今天看起來很嚴肅。",12],
+["true","","adj","真的","Is the story [true]?","這故事是真的嗎？",12],
+["real","","adj","真實的","Is that a [real] snake?","那是真的蛇嗎？",12],
+["sure","","adj","確定的","Are you [sure] about that?","你確定嗎？",12],
+["main","","adj","主要的","What is the [main] idea?","主旨是什麼？",12],
+["very","","adv","非常","This soup is [very] hot.","這湯非常燙。",12],
+["too","","adv","太；也","It's [too] late to go out.","太晚了，不能出門。",12],
+["so","","adv","如此；這麼","Why are you [so] happy?","你為什麼這麼開心？",12],
+["quite","","adv","相當","The test was [quite] easy.","測驗相當簡單。",12],
+["really","","adv","真正地；很","Do you [really] like him?","你真的喜歡他嗎？",12],
+["just","","adv","只是；剛剛","I was [just] joking.","我只是開玩笑。",12],
+["only","","adv","只有","I [only] have ten dollars.","我只有十元。",12],
+["also","","adv","也","She [also] likes baseball.","她也喜歡棒球。",12],
+["either","","adv","也（不）","I don't like it, [either].","我也不喜歡它。",12],
+["even","","adv","甚至","[Even] my dad was crying.","連我爸爸都哭了。",12],
+["else","","adv","其他；另外","What [else] do you need?","你還需要其他什麼？",12],
+["almost","","adv","幾乎","I [almost] forgot your birthday.","我差點忘了你的生日。",12],
+["actually","","adv","事實上","He looks young, but [actually] he's fifty.","他看似年輕，事實上五十歲了。",12],
+["finally","","adv","終於","The bus [finally] came.","公車終於來了。",12],
+["maybe","","adv","也許","[Maybe] he is sick.","也許他生病了。",12],
+["perhaps","","adv","或許（較正式）","[Perhaps] we can meet tomorrow.","或許我們明天可以見面。",12],
+["probably","","adv","很可能","She is [probably] at home.","她很可能在家。",12],
+["however","","adv","然而","He was tired. [However], he kept walking.","他很累，然而他繼續走。",12],
+["then","","adv","然後；那時","Wash it, and [then] cut it.","先洗，然後切。",12],
+["together","","adv","一起","Let's study [together].","我們一起讀書吧。",12],
+["well","","adv","很好地","She sings very [well].","她唱得很好。",12],
+["action","","n","行動；動作","We need to take [action] now.","我們現在需要採取行動。",12],
+["fact","","n","事實","The [fact] is that he lied.","事實是他說了謊。",12],
+["experience","","n","經驗","The trip was a good [experience].","那趟旅行是很好的經驗。",12],
+["case","","n","情況；案件；盒","In that [case], let's go now.","那種情況的話，我們現在走。",12],
+["type","","n","類型","What [type] of music is this?","這是什麼類型的音樂？",12],
+["part","","n","部分","This is the best [part].","這是最棒的部分。",12],
+["power","","n","力量；電力","Knowledge is [power].","知識就是力量。",12],
+["fool","","n","傻瓜","Don't be a [fool].","別當傻瓜。",12],
+["business","","n","生意；事業","My aunt has her own [business].","我阿姨有自己的生意。",12],
+["meeting","","n","會議","The [meeting] starts at ten.","會議十點開始。",12],
+["interview","","n","面試；訪談","I have a job [interview] today.","我今天有工作面試。",12]
+].map(([w,alt,pos,zh,ex,tr,g])=>({w,alt,pos,zh,ex,tr,g}));
+/* 進階 800 字（加分池）第二階段再填，格式同上 */
+const ADV_WORDS = [];
+const W = new Map(WORDS.map(x=>[x.w,x]));
+const POS = {n:'名詞',v:'動詞',adj:'形容詞',adv:'副詞',prep:'介系詞',conj:'連接詞',pron:'代名詞',num:'數字',interj:'感嘆詞',aux:'助動詞',phr:'片語',det:'限定詞'};
+
+/* ========== 12 個原創敵方勢力 ========== */
+const ADJ = ['嘆息的','倒立的','無眠的','鏽蝕的','偷笑的','燃燒的','沉默的','失控的','鏡中的','飢渴的','雙面的','漂浮的','破碎的','午夜的'];
+const FAC = [null,
+ {t:'人物家庭',n:'血脈王朝',c:'#b3263f',d:'#ffcf5c',s:'轟轟轟',k:['族長','繼承者','保母','雙胞胎','門房','管家','公爵','遠親','家譜師','守墓人']},
+ {t:'學校學習',n:'黑板教團',c:'#1d7a55',d:'#f4f0d8',s:'沙沙沙',k:['監考官','抄寫員','點名者','粉筆師','風紀','教頭','留級生','講師','書記','鐘聲']},
+ {t:'食物飲料',n:'饕餮廚會',c:'#e0701a',d:'#ffe9b0',s:'咕嚕咕嚕',k:['主廚','試吃員','屠夫','調酒師','洗碗工','糖匠','火候師','侍者','釀造者','大胃王']},
+ {t:'身體健康',n:'骨肉診所',c:'#d1457f',d:'#eafff9',s:'噗通噗通',k:['院長','麻醉師','骨匠','掛號員','縫合者','脈搏','藥劑師','病人','看護','解剖師']},
+ {t:'衣物外貌',n:'絲線劇團',c:'#7b3fc4',d:'#ffd9f2',s:'唰唰唰',k:['裁縫','模特兒','試衣鏡','假面','鈕扣匠','染師','衣架','織女','收銀員','櫥窗']},
+ {t:'家居生活',n:'空屋住民',c:'#4d6a9c',d:'#ffe27a',s:'嘎吱嘎吱',k:['房東','閣樓客','燈匠','鎖匠','看門人','搬家工','清潔工','租客','地下室','敲門者']},
+ {t:'自然天氣',n:'天災議會',c:'#1976b8',d:'#e8fbff',s:'隆隆隆',k:['議長','雷使','潮汐師','牧雲人','震央','風眼','觀星者','雨師','守山人','極光']},
+ {t:'動物',n:'獸影兵團',c:'#5d7a1c',d:'#f6e3b4',s:'吼喔喔',k:['獵手','馴獸師','獠牙','斥候','尾巴','群首','孵化者','夜行者','利爪','哨兵']},
+ {t:'交通旅行',n:'鐵軌軍閥',c:'#8b4a2b',d:'#ffd02e',s:'嗚嗚嗚',k:['車長','剪票員','領航員','轉轍手','走私客','導遊','司爐','偷渡客','信號員','末班車']},
+ {t:'運動休閒',n:'狂歡競技團',c:'#c9228a',d:'#b8fff3',s:'咚咚咚',k:['隊長','裁判','鼓手','魔術師','拳師','啦啦隊','選手','小丑','指揮','賭徒']},
+ {t:'時間數字',n:'齒輪曆局',c:'#9c7a12',d:'#fff3c2',s:'滴答滴答',k:['局長','報時者','計算師','發條匠','沙漏','曆官','秒針','倒數者','算盤','日晷']},
+ {t:'動作描述',n:'無形動作社',c:'#16808a',d:'#fbe4ff',s:'咻咻咻',k:['社長','影子','操偶師','默劇師','回音','殘像','密探','變形者','傳話人','幻手']}];
+const GROUPS = [1,2,3,4,5,6,7,8,9,10,11,12];
+const byG = GROUPS.reduce((o,g)=>(o[g]=WORDS.filter(x=>x.g===g),o),{});
+GROUPS.forEach(g=>byG[g].forEach((x,i)=>{const j=(i*37)%140;x.i=i;x.foe=ADJ[j%14]+FAC[g].k[Math.floor(j/14)]}));
+
+/* ========== 階段設定（架構預留：ready 改 true 並補上內容即可啟用） ========== */
+const EXAM = '2027-05-15', EXAM2 = '2027-05-16';
+const PHASES = [
+ {id:1,name:'補缺口',from:'0000-00-00',ready:true},
+ {id:2,name:'題型訓練',from:'2027-02-01',ready:false,newWords:10,advWords:5},
+ {id:3,name:'歷屆衝刺',from:'2027-04-01',ready:false}];
+const phase = ()=>PHASES.filter(p=>p.ready&&p.from<=today()).pop();
+
+/* ========== 工具 ========== */
+const $ = s=>document.querySelector(s);
+const pad = n=>String(n).padStart(2,'0');
+const ymd = d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today = ()=>ymd(new Date());
+const dnum = s=>{const [y,m,d]=s.split('-').map(Number);return Math.round(Date.UTC(y,m-1,d)/864e5)};
+const dstr = n=>new Date(n*864e5).toISOString().slice(0,10);
+const addDay = (s,n)=>dstr(dnum(s)+n);
+const rnd = n=>Math.floor(Math.random()*n);
+const shuf = a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc = s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pc = (a,b)=>b?Math.round(a/b*100):null;
+const show = w=>w.alt?`${esc(w.w)} <span class="dim">（${esc(w.alt)}）</span>`:esc(w.w);
+
+/* ========== 存檔 ========== */
+/* card: b=間隔階 0-4, d=到期日, r=連對數, l=忘記次數, n=學會日, k=1 早就會（抽查）/2 診斷已會, t=上次題型 */
+const KEY='anki-stand-v1', STEP=[1,3,7,14,30], REVIEW_CAP=80;
+const fresh = ()=>({v:1,diag:null,order:GROUPS.slice(),cards:{},stat:{read:[0,0],listen:[0,0],cloze:[0,0],time:[0,0]},days:{},set:{voice:true,half:false,per:15},run:null});
+let S = load();
+function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j)return clean(j)}catch(e){}return fresh()}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){saveFail=true}}
+let saveFail=false;
+function clean(j){ /* 匯入的資料一律驗過型別與範圍 */
+  if(!j||typeof j!=='object'||j.v!==1||typeof j.cards!=='object')throw Error('格式不對');
+  const o=fresh(), int=(x,a,b)=>Math.max(a,Math.min(b,Math.floor(Number(x)||0))), D=/^\d{4}-\d\d-\d\d$/;
+  for(const [w,c] of Object.entries(j.cards||{})){if(!W.has(w)||!c||typeof c!=='object')continue;
+    o.cards[w]={b:int(c.b,0,4),d:D.test(c.d)?c.d:null,r:int(c.r,0,999),l:int(c.l,0,999),n:D.test(c.n)?c.n:null,k:int(c.k,0,2),t:c.t==='L'?'L':'R'};
+    if(!o.cards[w].d&&o.cards[w].k!==2)o.cards[w].d=today()}
+  for(const k in o.stat)if(Array.isArray(j.stat&&j.stat[k]))o.stat[k]=[int(j.stat[k][0],0,1e9),int(j.stat[k][1],0,1e9)];
+  for(const [d,v] of Object.entries(j.days||{}))if(D.test(d)&&v)o.days[d]={n:int(v.n,0,9999),r:int(v.r,0,9999),a:int(v.a,0,99999),f:int(v.f,0,1)};
+  if(Array.isArray(j.order)&&j.order.length===12&&GROUPS.every(g=>j.order.includes(g)))o.order=j.order.slice();
+  if(j.set)o.set={voice:j.set.voice!==false,half:j.set.half===true,per:j.set.per===20?20:15};
+  const okQ=q=>Array.isArray(q)&&q.every(x=>x&&W.has(x.w));
+  const g=j.diag;
+  if(g&&okQ(g.list)&&g.list.length&&Array.isArray(g.res))o.diag={list:g.list.map(x=>({w:x.w,t:['R','L','C'].includes(x.t)?x.t:'R'})),res:g.res.slice(0,g.list.length).map(x=>int(x,0,2)),done:g.done===true&&g.res.length>=g.list.length};
+  const r=j.run;
+  if(r&&D.test(r.date)&&okQ(r.q))o.run={date:r.date,q:r.q.map(x=>({w:x.w,m:['a','q','k'].includes(x.m)?x.m:'q',n:!!x.n,re:!!x.re,f:!!x.f})),i:int(r.i,0,r.q.length),ok:int(r.ok,0,1e5),no:int(r.no,0,1e5),cap:(Array.isArray(r.cap)?r.cap:[]).filter(w=>W.has(w)),bad:(Array.isArray(r.bad)?r.bad:[]).filter(w=>W.has(w)),learn:(Array.isArray(r.learn)?r.learn:[]).filter(w=>W.has(w)),end:r.end===true};
+  return o}
+const CRC = s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(36)};
+const b64 = u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
+const unb64 = s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+const pipe = async(u,T,f)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new T(f))).arrayBuffer());
+async function exportCode(){const u=new TextEncoder().encode(JSON.stringify(S));let h='ASJ',p=u;
+  try{if(window.CompressionStream){p=await pipe(u,CompressionStream,'deflate');h='ASZ'}}catch(e){p=u;h='ASJ'}
+  const s=b64(p);return h+'.'+CRC(s)+'.'+s}
+async function importCode(t){const m=t.replace(/\s+/g,'').match(/^(AS[JZ])\.([0-9a-z]+)\.([\w-]+)$/);
+  if(!m)throw Error('這不是存檔碼，或沒有複製完整。');
+  if(CRC(m[3])!==m[2])throw Error('存檔碼不完整或被改過，請重新複製一次。');
+  let u=unb64(m[3]);
+  if(m[1]==='ASZ'){if(!window.DecompressionStream)throw Error('這個瀏覽器太舊，讀不了這個存檔碼。請更新 iOS。');u=await pipe(u,DecompressionStream,'deflate')}
+  return clean(JSON.parse(new TextDecoder().decode(u)))}
+
+/* ========== 發音 ========== */
+const TTS='speechSynthesis' in window; let voices=[], keepU=[];
+const loadV=()=>{voices=TTS?speechSynthesis.getVoices():[]};
+if(TTS){loadV();if(speechSynthesis.addEventListener)speechSynthesis.addEventListener('voiceschanged',loadV)}
+const SAYAS={'Mr.':'mister','Mrs.':'missis','Ms.':'mizz','a.m.':'A M','p.m.':'P M',PE:'P E',ROC:'R O C',USA:'U S A',bow:'bough',close:'cloze',an:'an'};
+const enVoice=()=>{const v=voices.filter(x=>/^en[-_]/i.test(x.lang)),us=v.filter(x=>/US/i.test(x.lang));
+  for(const n of ['Samantha','Ava','Allison','Aria','Jenny','Google US','Zira','Alex']){const f=us.find(x=>x.name.includes(n));if(f)return f}return us[0]||v[0]};
+/* 低沉男聲：iOS 內建中文男聲（Rocko、Reed、Eddy、Grandpa）與其他平台男聲優先 */
+const MALE=['Rocko','Reed','Eddy','Grandpa','YunJhe','Yunjian','Yunyang','Yunxi','Zhiwei','Kangkang','Li-mu','Limu','男'];
+const zhVoice=()=>{const v=voices.filter(x=>/^(zh|cmn|yue)/i.test(x.lang)).sort((a,b)=>/TW/i.test(b.lang)-/TW/i.test(a.lang));
+  for(const n of MALE){const f=v.find(x=>x.name.includes(n));if(f)return {v:f,male:true}}return {v:v[0],male:false}};
+function utter(t,lang,v,rate,pitch){const u=new SpeechSynthesisUtterance(t);u.lang=lang;if(v)u.voice=v;u.rate=rate;u.pitch=pitch;keepU.push(u);if(keepU.length>6)keepU.shift();speechSynthesis.speak(u)}
+function hush(){if(TTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}
+function sayEn(w){if(!TTS)return;hush();utter(SAYAS[w]||w,'en-US',enVoice(),1,1)} /* 英文優先：先停掉其他聲音 */
+function sayOra(n){if(!TTS||!S.set.voice)return; /* 排進佇列，接在英文後面 */
+  const z=zhVoice(),hi=Math.min(5,n);utter('歐啦！'.repeat(hi),z.v?z.v.lang:'zh-TW',z.v,Math.min(1.9,1.4+hi*.1),z.male?.8:.7)}
+
+/* ========== 出題 ========== */
+const HOMO=['ant aunt','be bee','blue blow','buy by good-bye','dear deer','eye I','for four','hear here','hi high','hour we','know no','nose know','mail male','meat meet','one win','pair pear','right write','road ride','sail sale','sea see','son sun','there they','to too two','wear where','weak week','weather whether','may May','Miss miss Ms. Mrs.','than then','an and','close clothes','march March','pool pull','taste test','walk work','thirteen thirty','fourteen forty','fifteen fifty','sixteen sixty','seventeen seventy','eighteen eighty','nineteen ninety'].map(s=>s.split(' '));
+const NEAR=['though however but','hard difficult','very really quite so too','nice good great fine wonderful excellent','say tell speak talk shout','see look watch','the this that these those an another','maybe perhaps probably','few little a-few a-little','in into inside at on','beside near by behind','town city country','street road way sidewalk','jog walk run hike','ship boat','evening night','begin start','clever smart wise','mad angry','fast quick','gift present','garbage trash','shop store supermarket market','photo picture','sofa couch','home house apartment','kid child baby boy','guy man boy','can could may must should will','all both every each many most more some any several much','which what who whose','delicious yummy','mistake error','finish end stop','cook bake boil fry','rat mouse','bug insect','prize gift','couch sofa bench','wish hope want','like love enjoy','choose pick','arrive reach come get','pants jeans shorts','cap hat','slim thin','cute lovely beautiful pretty','above over on','below under','through across along over','lucky happy glad','unhappy sad','afraid scared','already yet just still','finally then','usually often always sometimes','dish plate bowl','bottle glass cup','restroom bathroom','bicycle motorcycle scooter','fix make','cellphone telephone','noise sound voice','job work business','rest sleep','smart excellent','also too either','easy simple','special wonderful','story comic book','lawyer officer','boss leader','allow let'].map(s=>s.split(' ').map(x=>x.replace('a-','a ')));
+const tok = z=>z.replace(/（.*?）/g,'').split(/[；、]/).map(s=>s.replace(/…|[的地]$/g,'')).filter(Boolean);
+const clash=(a,b)=>a.w.toLowerCase()===b.w.toLowerCase()||tok(a.zh).some(x=>tok(b.zh).some(y=>x===y||x.includes(y)||y.includes(x)))||NEAR.some(s=>s.includes(a.w)&&s.includes(b.w));
+const sounds=(a,b)=>HOMO.some(s=>s.includes(a.w)&&s.includes(b.w));
+function dist(a,b){const p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let q=p[0];p[0]=i;for(let j=1;j<=b.length;j++){const t=p[j];p[j]=Math.min(p[j]+1,p[j-1]+1,q+(a[i-1]!==b[j-1]));q=t}}return p[b.length]}
+const alike=(a,b)=>{const x=a.w.toLowerCase(),y=b.w.toLowerCase();return dist(x,y)/Math.max(x.length,y.length)-(x[0]===y[0]?.12:0)-(x.slice(-2)===y.slice(-2)?.06:0)};
+/* 例句中的字若已出現在句子裡，不拿來當選項 */
+const inSent=(x,y)=>(' '+x.ex.toLowerCase().replace(/[^a-z' -]/g,' ')+' ').includes(' '+y.w.toLowerCase()+' ');
+function choices(x,kind){ /* kind: R 看英選中 L 聽音選中 C 挖空 D 挖空易混淆 */
+  const ok=y=>y!==x&&!clash(x,y)&&!(kind==='L'&&sounds(x,y))&&!(/[CD]/.test(kind)&&inSent(x,y));
+  const out=[],add=l=>{for(const y of l){if(out.length>=3)return;if(!out.includes(y)&&ok(y)&&out.every(o=>!clash(o,y)))out.push(y)}};
+  if(kind==='D')add(WORDS.filter(ok).map(y=>[alike(x,y),y]).sort((a,b)=>a[0]-b[0]).slice(0,5).map(a=>a[1]));
+  add(shuf(byG[x.g].filter(y=>y.pos===x.pos)));add(shuf(WORDS.filter(y=>y.pos===x.pos)));add(shuf(byG[x.g]));add(shuf(WORDS));
+  return shuf([x,...out])}
+const NOLISTEN=new Set(['det','prep','conj','aux']);
+const canListen=x=>TTS&&!NOLISTEN.has(x.pos);
+
+/* ========== 學習邏輯 ========== */
+const C=w=>S.cards[w];
+const captured=w=>{const c=C(w);return !!c&&(c.k>0||c.r>=2)};
+const mastered=w=>{const c=C(w);return !!c&&(c.k>0||(c.b>=3&&c.r>0))};
+const unseen=g=>byG[g].filter(x=>!C(x.w));
+function rates(){ /* 各組「已會率」：診斷＋實際遇到的結果，樣本少時向整體平均靠 */
+  const r={},all=[0,0];GROUPS.forEach(g=>r[g]=[0,0]);
+  if(S.diag)S.diag.res.forEach((v,i)=>{const g=W.get(S.diag.list[i].w).g,p=v===1?1:v===0?-1/3:0;r[g][0]+=p;r[g][1]++;all[0]+=p;all[1]++});
+  const m=all[1]?Math.max(0,Math.min(1,all[0]/all[1])):.5,o={};
+  GROUPS.forEach(g=>{let [k,n]=r[g];byG[g].forEach(x=>{const c=C(x.w);if(c&&c.k===1){k++;n++}else if(c&&c.n&&!diagSet().has(x.w))n++});
+    o[g]=Math.max(0,Math.min(1,(k+m*2)/(n+2)))});return o}
+let _ds=null;const diagSet=()=>_ds||(_ds=new Set(S.diag?S.diag.list.map(x=>x.w):[]));
+function gapOf(g,r){return byG[g].reduce((s,x)=>{const c=C(x.w);return s+(c?(mastered(x.w)?0:1):1-r[g])},0)}
+const gap=()=>{const r=rates();return Math.round(GROUPS.reduce((s,g)=>s+gapOf(g,r),0))};
+const examLeft=()=>dnum(EXAM)-dnum(today());
+const batch=()=>{const l=examLeft();if(l>=0&&l<=7)return 0; /* 考前一週只複習 */
+  return S.set.half?Math.ceil(S.set.per/2):S.set.per};
+const curGroup=()=>S.order.find(g=>unseen(g).length);
+function nextNew(g,skip=[]){const l=unseen(g).filter(x=>!skip.includes(x.w));const miss=new Set(S.diag?S.diag.list.filter((x,i)=>S.diag.res[i]!==1).map(x=>x.w):[]);
+  return l.filter(x=>miss.has(x.w)).concat(l.filter(x=>!miss.has(x.w)))}
+function dueList(){const t=today(),done=(S.days[t]||{}).r||0;
+  return Object.keys(S.cards).filter(w=>C(w).d&&C(w).d<=t).sort((a,b)=>C(a).b-C(b).b||(C(a).d<C(b).d?-1:1)).slice(0,Math.max(0,REVIEW_CAP-done))}
+function newPart(){const g=curGroup(),n=batch();if(!g||!n)return [];const l=nextNew(g).slice(0,n).map(x=>x.w),q=[];
+  for(let i=0;i<l.length;i+=5){const c=l.slice(i,i+5);c.forEach(w=>q.push({w,m:'a',n:true}));shuf(c).forEach(w=>q.push({w,m:'q',n:true}))}return q}
+function startRun(extra){const q=extra?[]:shuf(dueList()).map(w=>({w,m:'q'}));
+  S.run={date:today(),q:q.concat(newPart()),i:0,ok:0,no:0,cap:[],bad:[],learn:[],end:false};save()}
+const day=()=>S.days[today()]||(S.days[today()]={n:0,r:0,a:0,f:0});
+const runLive=()=>S.run&&S.run.date===today()&&!S.run.end&&S.run.i<S.run.q.length;
+function streak(){const ok=d=>S.days[d]&&(S.days[d].f||S.days[d].a>=10);let d=today(),n=0;if(!ok(d))d=addDay(d,-1);while(ok(d)){n++;d=addDay(d,-1)}return n}
+function weekNew(){let n=0;for(let i=0;i<7;i++)n+=(S.days[addDay(today(),-i)]||{}).n||0;return n}
+function grade(q,g){ /* g: 0 忘記 1 有點難 2 記住 */
+  const w=q.w,t=today(),isNew=!C(w),c=C(w)||(S.cards[w]={b:0,d:null,r:0,l:0,n:t,k:0,t:'R'}),R=S.run,was=captured(w)&&!isNew;
+  if(g===0){c.r=0;c.l++;c.k=0;c.b=0;c.d=addDay(t,1);R.q.push({w,m:'q',re:true,n:false});if(!R.bad.includes(w))R.bad.push(w)}
+  else{c.r++;if(!q.re){if(g===2&&!isNew)c.b=Math.min(4,c.b+1);c.d=addDay(t,STEP[c.b])}}
+  if(isNew){day().n++;R.learn.push(w);if(!c.n)c.n=t}else if(!q.re)day().r++;
+  if(!was&&captured(w)&&!R.cap.includes(w))R.cap.push(w);
+  if(g===0)R.cap=R.cap.filter(x=>x!==w)}
+function markKnown(w){const t=today();S.cards[w]={b:3,d:addDay(t,14),r:1,l:0,n:null,k:1,t:'R'};S.run.cap.push(w);
+  const R=S.run,rest=R.q.slice(R.i+1),used=rest.filter(x=>x.n).map(x=>x.w).concat(w),y=nextNew(W.get(w).g,used)[0];
+  const j=R.q.findIndex((x,i)=>i>R.i&&x.w===w&&x.n);
+  if(y){if(j>0)R.q[j]={w:y.w,m:'q',n:true};R.q.splice(R.i+1,0,{w:y.w,m:'a',n:true})}else if(j>0)R.q.splice(j,1)}
+
+/* ========== 診斷抽樣：認讀30 聽辨12 克漏字8，涵蓋 12 組 ========== */
+function makeDiag(){const used=new Set(),pick=(g,t)=>{const x=shuf(byG[g]).find(y=>!used.has(y.w)&&(t!=='L'||!NOLISTEN.has(y.pos)));used.add(x.w);return {w:x.w,t}};
+  const big=GROUPS.slice().sort((a,b)=>byG[b].length-byG[a].length).slice(0,6);
+  const R=[...GROUPS,...GROUPS,...big].map(g=>pick(g,'R')),L=GROUPS.map(g=>pick(g,'L')),K=shuf(GROUPS).slice(0,8).map(g=>pick(g,'C'));
+  _ds=null;S.diag={list:[...shuf(R),...shuf(L),...K],res:[],done:false};save()}
+function endDiag(){S.diag.done=true;const r=[0,0,0];
+  S.diag.list.forEach((x,i)=>{const ok=S.diag.res[i]===1;if(ok&&!C(x.w))S.cards[x.w]={b:4,d:null,r:1,l:0,n:null,k:2,t:'R'};
+    const s=S.stat[{R:'read',L:'listen',C:'cloze'}[x.t]];s[1]++;if(ok)s[0]++});
+  const k=rates();S.order=GROUPS.slice().sort((a,b)=>k[a]-k[b]);save()}
+
+/* ========== 原創敵人 SVG ========== */
+const mix=(a,b,k)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.substr(i,2),16)*(1-k)+parseInt(b.substr(i,2),16)*k).toString(16).padStart(2,'0')).join('');
+const hash=s=>{let h=7;for(const c of s)h=Math.imul(h,31)+c.charCodeAt(0)|0;return h>>>0};
+const BODY=[null,
+ /*王冠鐘形*/'<path d="M45 178Q42 92 66 76L58 40 80 56 100 30 120 56 142 40 134 76Q158 92 155 178L132 164 116 180 100 164 84 180 68 164Z"/>',
+ /*書本*/'<path d="M26 62Q66 42 100 64Q134 42 174 62V166Q134 146 100 168Q66 146 26 166Z"/><path d="M100 64V168" fill="none"/>',
+ /*大鍋*/'<path d="M30 92H170Q172 178 100 180Q28 178 30 92Z"/><path d="M22 78H178V94H22Z"/><path d="M60 76Q46 50 70 30Q74 50 90 44Q98 20 116 18Q108 42 130 46Q150 56 140 76Z"/>',
+ /*心臟*/'<path d="M100 180Q18 118 34 68Q54 28 100 64Q146 28 166 68Q182 118 100 180Z"/><path d="M84 54L78 20H96L102 58M112 56L126 24 142 32 126 62"/>',
+ /*衣架人台*/'<path d="M100 44Q88 22 106 18Q122 20 112 34" fill="none"/><path d="M100 44L176 88 150 96 140 182H60L50 96 24 88Z"/>',
+ /*房子*/'<path d="M22 94L100 28 130 54V34H150V70L178 94H160V180H40V94Z"/>',
+ /*雷雲*/'<path d="M48 128Q14 122 24 90Q32 70 56 74Q62 36 100 38Q136 34 146 70Q180 68 180 100Q176 130 144 128L152 148H134L142 184 104 146H120L110 128H88L70 172 72 128Z"/>',
+ /*獸*/'<path d="M36 26L74 56H126L164 26 160 88Q178 120 156 152L138 184 120 168H80L62 184 44 152Q22 120 40 88Z"/>',
+ /*火車頭*/'<path d="M48 60H84V28H74V18H118V28H108V60H152V148L176 182H24L48 148Z"/><path d="M48 130H152" fill="none"/>',
+ /*面具鼓*/'<path d="M100 30Q170 30 168 92Q166 176 100 180Q34 176 32 92Q30 30 100 30Z"/><path d="M40 54L14 22 64 36ZM160 54L186 22 136 36Z"/>',
+ /*齒輪*/'<path d="M88 18H112L116 38 134 46 152 34 168 52 156 70 162 88 182 92V116L162 120 154 138 166 154 148 170 132 158 114 166 110 184H88L84 166 66 158 50 170 34 154 46 136 38 118 18 114V92L38 86 46 68 34 52 52 36 68 46 84 38Z"/>',
+ /*巨手幽影*/'<path d="M52 180Q60 150 40 122L22 86 38 78 58 102 52 36 70 32 82 88 88 22H106L110 88 128 30 146 36 136 100 160 76 174 88 150 130Q138 152 148 180Z"/>'];
+function foe(g,seed,boss){const f=FAC[g],h=hash(seed),n=(a,b)=>(h>>>a)%b,c2=mix(f.d,...[['#ffffff',.35],[f.c,.28],['#1fd6c1',.3],['#ff3d86',.22],[f.d,0]][n(3,5)]),ey=[104,108,118,104,118,116,92,102,96,96,100,124][g-1],e=n(6,5);
+  const eye=(x,y,r)=>`<path d="M${x-r} ${y}Q${x} ${y-r*1.15} ${x+r} ${y-r*.35}Q${x} ${y+r} ${x-r} ${y}Z" fill="#fff8e7"/><circle cx="${x}" cy="${y-1}" r="${r*.38}" fill="#05030a" stroke="none"/>`;
+  const eyes=e===0?eye(100,ey,22):e===1?eye(78,ey,14)+eye(122,ey,14):e===2?eye(74,ey+2,11)+eye(126,ey+2,11)+eye(100,ey-14,10):e===3?eye(80,ey,17)+`<path d="M110 ${ey-6}L134 ${ey+6}M134 ${ey-6}L110 ${ey+6}" fill="none"/>`:`<path d="M64 ${ey-12}H136L128 ${ey+8}H106L100 ${ey}L94 ${ey+8}H72Z" fill="#05030a"/><path d="M74 ${ey-4}L88 ${ey-4}M112 ${ey-4}L126 ${ey-4}" stroke="${c2}"/>`;
+  const my=ey+26,mouth=[`<path d="M72 ${my}Q100 ${my+26} 128 ${my}Z" fill="#05030a"/><path d="M82 ${my+2}L88 ${my+11} 94 ${my+2}M106 ${my+2}L112 ${my+11} 118 ${my+2}" fill="#fff8e7" stroke-width="2"/>`,
+   `<path d="M76 ${my+6}L86 ${my} 94 ${my+8} 102 ${my} 110 ${my+8} 118 ${my} 126 ${my+6}" fill="none"/>`,`<ellipse cx="100" cy="${my+8}" rx="13" ry="11" fill="#05030a"/>`,
+   `<path d="M74 ${my}H126V${my+14}H74Z" fill="#fff8e7"/><path d="M87 ${my}V${my+14}M100 ${my}V${my+14}M113 ${my}V${my+14}M74 ${my+7}H126" fill="none" stroke-width="3"/>`][n(9,4)];
+  const limb=[`<path d="M34 122L4 98 10 138 0 150 22 156 40 142ZM166 122L196 98 190 138 200 150 178 156 160 142Z"/>`,`<path d="M36 128Q4 130 8 168L22 162 30 174Q28 150 44 146ZM164 128Q196 130 192 168L178 162 170 174Q172 150 156 146Z"/>`,`<path d="M38 112L2 70 18 70 22 54 48 96ZM162 112L198 70 182 70 178 54 152 96Z"/>`][n(13,3)];
+  const deco=['',`<path d="M60 ${ey-30}L74 ${ey-20}M140 ${ey-30}L126 ${ey-20}" fill="none" stroke-width="7"/>`,`<circle cx="60" cy="${ey+30}" r="5" fill="${f.c}"/><circle cx="140" cy="${ey+30}" r="5" fill="${f.c}"/>`,`<path d="M66 ${ey+18}V${ey+42}M134 ${ey+18}V${ey+42}" fill="none" stroke="${f.c}" stroke-width="6"/>`][n(16,4)];
+  const aura=boss?`<path d="M100 2L114 30 146 8 144 38 180 34 164 60 198 76 168 92 198 124 164 126 176 166 140 154 128 196 100 168 72 196 60 154 24 166 36 126 2 124 32 92 2 76 36 60 20 34 56 38 54 8 86 30Z" fill="#05030a" stroke="${c2}" stroke-width="3"/>`:'';
+  const inner=`<g fill="${c2}" stroke="#05030a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">${limb}${BODY[g]}${deco}${eyes}${mouth}</g>`;
+  return `<svg viewBox="0 0 200 200" aria-hidden="true">${aura}${boss?`<g transform="translate(26 24) scale(.74)">${inner}</g><path d="M78 30L84 12 94 24 100 8 106 24 116 12 122 30Z" fill="#ffd02e" stroke="#05030a" stroke-width="4"/>`:inner}</svg>`}
+const WATCHER=`<svg viewBox="0 0 200 230" role="img" aria-label="替身單字守望者"><g stroke="#05030a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M100 60L24 120 8 230H192L176 120Z" fill="#2c1250"/><path d="M62 96L20 112 6 168 40 178 58 142ZM138 96L180 112 194 168 160 178 142 142Z" fill="#1fd6c1"/>
+<path d="M58 98H142L150 160 128 230H72L50 160Z" fill="#ffd02e"/><path d="M76 120Q100 102 124 120Q100 140 76 120Z" fill="#fff8e7"/><circle cx="100" cy="120" r="7" fill="#e6226f"/>
+<path d="M70 154H130M74 172H126M78 190H122" fill="none"/><path d="M4 166L44 166 48 204 26 214 2 200ZM196 166L156 166 152 204 174 214 198 200Z" fill="#ffd02e"/><path d="M14 180V196M26 180V200M38 180V196M186 180V196M174 180V200M162 180V196" fill="none" stroke-width="4"/>
+<path d="M64 30Q100 -8 136 30L142 72 120 96H80L58 72Z" fill="#1fd6c1"/><path d="M58 26L34 4 46 46ZM142 26L166 4 154 46Z" fill="#ffd02e"/><path d="M66 46L94 56V66L70 62ZM134 46L106 56V66L130 62Z" fill="#fff8e7"/><path d="M88 80H112M100 8V40" fill="none"/></g></svg>`;
+
+/* ========== 畫面 ========== */
+let view='home', sub=null, T0=0, cur=null, combo=0, note='';
+const app=$('#app');
+const SPK='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l6 5V4L7 9z"/><path d="M16 8q3 4 0 8M19 5q5 7 0 14" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>';
+function countdown(){const n=examLeft();return n>0?`會考倒數 <b>${n}</b> 天`:today()<=EXAM2?'會考進行中':'會考已結束'}
+const head=()=>`<div class="top"><div class="logo">單字守望者<b>戰線</b></div><div class="count">${countdown()}</div></div>`;
+function paint(h,full){app.innerHTML=head()+h;app.className=full?'full':'';$('#nav').hidden=!!full;document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===view));if(saveFail)app.insertAdjacentHTML('afterbegin','<p class="msg bad">這個瀏覽器無法存檔（可能是私密瀏覽），關掉後進度會消失。</p>')}
+function render(){if(!S.diag||!S.diag.done)return S.diag&&S.diag.res.length&&view==='diag'?diagQ():diagIntro();({home,codex,report,battle,settle,result}[view]||home)()}
+function go(v){hush();view=v;sub=null;note='';$('#modal').innerHTML='';render();scrollTo(0,0)}
+
+function diagIntro(){const on=S.diag&&S.diag.res.length;paint(`
+<div class="panel stand"><div>${WATCHER}</div><div><div class="nm"><small>替身</small>單字<br>守望者</div><p style="margin-top:10px;font-weight:700">你的替身還沒成形。<br>先測出它現在的力量。</p></div></div>
+<div class="panel"><h2>力量鑑定・50 題</h2><p style="margin:8px 0">認讀 30 題、聽辨 12 題、克漏字 8 題，大約 10 分鐘。</p><p class="dim">不會就按「不知道」，不用猜。結果只用來安排先打哪一組，跟分數無關。聽辨題要開聲音。</p></div>
+<button class="btn big" data-a="diag">${on?`繼續鑑定（${S.diag.res.length}/50）`:'開始鑑定'}</button>
+<button class="btn ghost" data-a="modal-import">我有存檔碼，要還原進度</button>`,true)}
+function diagQ(){const d=S.diag,i=d.res.length;if(i>=d.list.length){endDiag();view='result';return render()}
+  const q=d.list[i],x=W.get(q.w);if(!cur||cur.w!==q.w||cur.t!=='diag'+i)cur={w:q.w,t:'diag'+i,op:choices(x,q.t)};
+  const zh=q.t!=='C',ask=q.t==='R'?`<div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div>`:q.t==='L'?hearBtn(x.w):sent(x,true);
+  paint(`<div class="prog"><div class="bar"><i style="width:${i/d.list.length*100}%"></i></div><b>${i+1}/50</b></div>
+<div class="panel"><div class="tag">${{R:'認讀：選中文意思',L:'聽辨：聽發音，選中文意思',C:'克漏字：選出空格的字'}[q.t]}</div>${ask}</div>
+<div class="opts">${cur.op.map((y,j)=>`<button class="opt" data-a="dpick" data-v="${j}">${esc(zh?y.zh:y.w)}</button>`).join('')}</div>
+<button class="btn ghost" data-a="dpick" data-v="-1">不知道</button>`,true);
+  if(q.t==='L'&&cur.said!==i){cur.said=i;sayEn(x.w)}}
+const hearBtn=w=>`<button class="hear say" data-a="say" data-v="${esc(w)}" aria-label="重播發音">${SPK}再聽一次</button>`;
+const sent=(x,blank)=>`<p class="ex">${esc(x.ex).replace(/\[(.+?)\]/,blank?'<span class="gap">&nbsp;</span>':'<b>$1</b>')}</p><p class="dim">${esc(x.tr)}</p>`;
+function groupBars(diag){const r=rates();return (diag?S.order:GROUPS).map(g=>{const n=byG[g].length,p=diag?Math.round(r[g]*100):pc(byG[g].filter(x=>mastered(x.w)).length,n);
+  return `<div class="gbar"><span>${FAC[g].t}</span><div class="bar"><i style="width:${p}%;${diag&&p<40?'background:var(--pink)':''}"></i></div><span>${diag?'約 '+p+'%':byG[g].filter(x=>mastered(x.w)).length+'/'+n}</span></div>`}).join('')}
+function result(){const n=gap();paint(`<div class="panel"><h3>鑑定結果</h3><div class="pct">${n}<small style="font-family:var(--tc);font-weight:900"> 字</small></div><p>${WORDS.length} 個基本字裡，估計還有這麼多字要收服。</p><p class="dim">50 題抽樣的估計值，開戰後會越來越準。</p></div>
+<div class="panel"><h3>各組強弱（弱的先打）</h3>${groupBars(true)}</div>
+${n>600?`<div class="panel"><h3>建議：每天新字 20 個</h3><p style="margin-bottom:12px">缺口超過 600 字，每天 20 個會比較來得及。之後隨時可以在戰報頁改。</p><div class="row"><button class="btn ${S.set.per===20?'teal':'ghost'}" data-a="per" data-v="20">每天 20</button><button class="btn ${S.set.per===15?'teal':'ghost'}" data-a="per" data-v="15">每天 15</button></div></div>`:''}
+<button class="btn big" data-a="go" data-v="home">替身覺醒！</button>`,true)}
+
+function abil(){const s=S.stat,a=([x,n])=>n?x/n:0,sec=s.time[1]?s.time[0]/s.time[1]/1000:0,st=streak(),wk=weekNew();
+  return [['破壞力',a(s.read),s.read[1]?pc(...s.read)+'%':'—'],['速度',sec?Math.max(.05,Math.min(1,(12-sec)/9)):0,sec?sec.toFixed(1)+'秒':'—'],['射程',a(s.listen),s.listen[1]?pc(...s.listen)+'%':'—'],['持續力',Math.min(1,st/30),st+'天'],['精密性',a(s.cloze),s.cloze[1]?pc(...s.cloze)+'%':'—'],['成長性',Math.min(1,wk/(S.set.per*7)),wk+'字']]}
+function radar(){const A=abil(),P=(i,r)=>{const t=-Math.PI/2+i*Math.PI/3;return [160+Math.cos(t)*r,128+Math.sin(t)*r]},poly=r=>A.map((_,i)=>P(i,typeof r==='function'?r(i):r).map(v=>v.toFixed(1)).join()).join(' ');
+  const L=v=>v>=.9?'A':v>=.75?'B':v>=.55?'C':v>=.3?'D':'E';
+  return `<svg viewBox="0 0 320 262" style="width:100%;display:block" role="img" aria-label="${A.map(a=>a[0]+a[2]).join('，')}">
+${[84,63,42,21].map(r=>`<polygon points="${poly(r)}" fill="${r===84?'#15101f':'none'}" stroke="#5b4788" stroke-width="${r===84?3:1}"/>`).join('')}
+<polygon points="${poly(i=>8+76*A[i][1])}" fill="#ff3d86" fill-opacity=".6" stroke="#ffd02e" stroke-width="3" stroke-linejoin="round"/>
+${A.map((a,i)=>{const [x,y]=P(i,i%3?112:102);return `<text x="${x}" y="${y}" text-anchor="middle" fill="#fff8e7" font-size="15" font-weight="900">${a[0]} <tspan fill="#ffd02e">${a[2]==='—'?'?':L(a[1])}</tspan></text><text x="${x}" y="${y+16}" text-anchor="middle" fill="#b9adcf" font-size="13">${a[2]}</text>`}).join('')}</svg>`}
+function home(){const m=WORDS.filter(x=>mastered(x.w)).length,g=curGroup(),live=runLive(),fin=(S.days[today()]||{}).f,due=dueList().length,b=batch(),nn=g?Math.min(b,unseen(g).length):0;
+  const p=m/WORDS.length*100;
+  paint(`<div class="panel stand"><div>${WATCHER}</div><div><div class="nm"><small>替身</small>單字<br>守望者</div><div class="pct">${p<10?p.toFixed(1):Math.floor(p)}<small>%</small></div><div style="font-weight:700;font-size:15px">完整度　精熟 ${m}/${WORDS.length}</div></div></div>
+${live?`<button class="btn big" data-a="resume">繼續戰鬥</button>`:fin?`<div class="panel"><h2>今日戰線已守住</h2><p class="dim">明天見，或是趁勢超前。</p></div>${nn?`<button class="btn teal" data-a="extra">再來 ${nn} 個<small>${FAC[g].t}</small></button>`:''}${due?`<button class="btn" data-a="start">複習到期的字</button>`:''}`
+ :nn||due?`<button class="btn big" data-a="start">開戰！</button>`:`<div class="panel"><h2>今天沒有要打的字</h2><p class="dim">休息也是戰術。</p></div>`}
+${g&&b?`<div class="panel"><h3>目前戰場：${FAC[g].n}</h3><p class="dim">第 ${phase().id} 階段・${phase().name}</p><p>${FAC[g].t}，還有 ${unseen(g).length} 個沒見過的字。</p>${!fin&&!live?`<p class="dim">今天：新字 ${nn} 個${due?`、複習 ${due} 張`:''}${S.set.half?'（減量中）':''}</p>`:''}</div>`:g?'<div class="panel"><h3>考前最後一週</h3><p>不進新字，只複習。</p></div>':'<div class="panel"><h3>全部勢力都交過手了</h3><p>接下來靠複習把它們留住。</p></div>'}
+<div class="panel"><h3>替身能力值</h3>${radar()}</div>`)}
+
+/* 戰鬥 */
+function foeBox(x,hid){const f=FAC[x.g],c=C(x.w);return `<div class="arena ${hid?'hid':''}" style="--c:${hid?'#4a3870':f.c}"><div class="info">${hid?'？？？<small>敵方使者接近中</small>':esc(x.foe)+`<small>${f.n}・威脅級 ${threat(c)}</small>`}</div>${foe(x.g,x.w)}<div class="sfx">${hid?'…………':f.s}</div></div>`}
+const threat=c=>{const l=c?c.l:0;return l>=5?'S':l>=3?'A':l===2?'B':l===1?'C':'D'};
+function battle(){const R=S.run;if(!R||R.date!==today()){view='home';return home()}
+  if(R.i>=R.q.length){if(!R.end){R.end=true;day().f=1;save()}view='settle';return settle()}
+  const q=R.q[R.i],x=W.get(q.w);
+  const bar=`<div class="prog"><button class="x" data-a="go" data-v="home" aria-label="離開戰鬥">✕</button><div class="bar"><i style="width:${R.i/R.q.length*100}%"></i></div></div>`;
+  if(q.m==='a'){cur=null;paint(bar+foeBox(x,false)+`<div class="panel"><div class="tag">覺醒・新字</div><div class="row" style="align-items:center"><div><div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div>${x.alt?`<div class="dim">也寫作 ${esc(x.alt)}</div>`:''}<div class="zh">${esc(x.zh)} <span class="dim">${POS[x.pos]}</span></div></div><button class="say" data-a="say" data-v="${esc(x.w)}" aria-label="播放發音">${SPK}</button></div>${sent(x)}</div>
+<button class="btn" data-a="met">記下了，下一個</button>${q.f?'':'<button class="btn ghost" data-a="know">早就會了<small>考一題證明</small></button>'}`,true);return}
+  if(!cur||cur.i!==R.i||cur.w!==q.w){const c=C(q.w);let L=canListen(x)&&(c?c.t!=='L':rnd(2)===0);
+    const kind=L?'L':c&&c.b>=2&&!q.re?'D':'C';cur={i:R.i,w:q.w,kind,op:choices(x,kind),pick:null};T0=Date.now()}
+  const zh=cur.kind==='L',done=cur.pick!==null,ok=done&&cur.op[cur.pick]===x;
+  paint(bar+foeBox(x,!done)+`<div class="panel">${done?`<div class="verdict" style="color:var(${ok?'--teal':'--red'})">${ok?'命中！':'被閃開了，看清楚它的真面目'}</div><div class="row" style="align-items:center"><div><div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div><div class="zh">${esc(x.zh)}</div></div><button class="say" data-a="say" data-v="${esc(x.w)}" aria-label="播放發音">${SPK}</button></div>${sent(x)}`
+   :`<div class="tag">${q.m==='k'?'證明一下・':q.re?'再戰・':''}${zh?'聽發音，選中文意思':cur.kind==='D'?'小心混淆，選出空格的字':'選出空格的字'}</div>${zh?hearBtn(x.w):sent(x,true)}`}</div>
+${done&&ok?'':`<div class="opts">${cur.op.map((y,j)=>`<button class="opt ${done?(y===x?'ok':j===cur.pick?'no':''):''}" ${done?'disabled':''} data-a="pick" data-v="${j}">${esc(zh?y.zh:y.w)}${done&&j===cur.pick&&y!==x?` <small>＝${esc(zh?y.w:y.zh)}</small>`:''}</button>`).join('')}</div>`}
+${!done?'':q.m==='k'?`<button class="btn" data-a="kend">${ok?'確認收服':'好，重新認識它'}</button>`:!ok?`<button class="btn red" data-a="grade" data-v="0">再戰一次<small>等一下還會遇到它</small></button>`:`<div class="row grade"><button class="btn red" data-a="grade" data-v="0">忘記了</button><button class="btn" data-a="grade" data-v="1">有點難</button><button class="btn teal" data-a="grade" data-v="2">記住了</button></div>`}`,true);
+  if(zh&&!done&&!cur.said){cur.said=true;sayEn(x.w)}}
+function pick(j){if(!cur||cur.pick!==null)return;const R=S.run,q=R.q[R.i],x=W.get(q.w),ok=cur.op[j]===x;cur.pick=j;
+  const s=S.stat[{L:'listen',C:'read',D:'cloze'}[cur.kind]];s[1]++;if(ok)s[0]++;
+  S.stat.time[0]+=Math.min(30000,Date.now()-T0);S.stat.time[1]++;day().a++;ok?R.ok++:R.no++;
+  if(C(q.w))C(q.w).t=cur.kind==='L'?'L':'R';
+  combo=ok?combo+1:0;battle();save();scrollTo(0,0);
+  if(cur.kind!=='L')sayEn(x.w);else hush();
+  if(combo>=2){fx(combo);sayOra(combo)}}
+function fx(n){const k=Math.min(5,n),sp=[[0,0],[-24,-22],[24,-13],[-22,18],[23,25]];
+  $('#fx').innerHTML=`<div class="combo">${sp.slice(0,k).map(([x,y],i)=>`<p style="font-size:${[62,42,46,40,50][i]}px;left:calc(50% + ${x}vw - 2em);top:calc(42% + ${y}vh);animation-delay:${i*.09}s">歐啦！</p>`).join('')}<em>${n} HIT!</em></div>`;
+  app.classList.remove('shake');void app.offsetWidth;app.classList.add('shake');clearTimeout(fx.t);fx.t=setTimeout(()=>{$('#fx').innerHTML='';app.classList.remove('shake')},1000)}
+function next(){S.run.i++;cur=null;save();battle();const q=S.run.q[S.run.i];if(q&&q.m==='a'&&view==='battle')sayEn(q.w);scrollTo(0,0)}
+function settle(){const R=S.run;if(!R)return go('home');const g=curGroup(),n=g?Math.min(batch(),unseen(g).length):0,t=R.ok+R.no,chips=l=>l.map(w=>`<span>${esc(w)} ${esc(W.get(w).zh.split('；')[0])}</span>`).join('');
+  paint(`<div class="panel" style="text-align:center;background:linear-gradient(160deg,#5b1f86,#241a36)"><div class="sfx" style="font-size:44px">戰鬥結束！</div><p style="font-weight:700">連續 ${streak()} 天守住戰線</p></div>
+<div class="panel"><div class="nums"><div><b>${R.learn.length}</b>新學的字</div><div><b>${R.cap.length}</b>這場收服</div><div><b>${t?pc(R.ok,t)+'%':'—'}</b>命中率</div><div><b>${gap()}</b>估計剩餘缺口</div></div></div>
+${R.cap.length?`<div class="panel"><h3>收服名單</h3><div class="chips">${chips(R.cap)}</div></div>`:''}
+${R.bad.length?`<div class="panel"><h3>明天再戰</h3><div class="chips">${chips(R.bad)}</div></div>`:''}
+${n?`<button class="btn teal" data-a="extra">再來 ${n} 個<small>${FAC[g].t}</small></button>`:''}<button class="btn" data-a="go" data-v="home">收工，回戰線</button>`,true)}
+
+/* 圖鑑 */
+function codex(){if(sub)return facPage(sub);paint(`<div class="panel"><h2>敵方圖鑑</h2><p class="dim">連對 2 次就能收服。整組收服，解鎖勢力首領的大圖卡。</p></div>`+GROUPS.map(g=>{const n=byG[g].filter(x=>captured(x.w)).length,t=byG[g].length;
+  return `<button class="fac" data-a="fac" data-v="${g}" style="--c:${n===t?FAC[g].c:'#4a3870'}">${foe(g,FAC[g].n,n===t).replace('<svg',`<svg class="${n===t?'':'sil'}"`)}<span>${FAC[g].n}<small>${FAC[g].t}・收服 ${n}/${t}</small><div class="bar" style="margin-top:5px"><i style="width:${n/t*100}%"></i></div></span></button>`}).join(''))}
+function facPage(g){const f=FAC[g],n=byG[g].filter(x=>captured(x.w)).length,all=n===byG[g].length;
+  paint(`<button class="btn ghost" data-a="go" data-v="codex">回 12 勢力</button><div class="panel"><h2>${f.n}</h2><p>${f.t}・收服 ${n}/${byG[g].length}</p></div>
+<button class="btn ${all?'':'ghost'}" data-a="boss" data-v="${g}">${all?'看首領大圖卡':`首領未現身，還差 ${byG[g].length-n} 個`}</button>
+<div class="grid">${byG[g].map(x=>{const c=captured(x.w);return `<button class="cell ${c?'':'off'}" style="--c:${f.c}" data-a="card" data-v="${esc(x.w)}" ${c?'':'disabled'}>${foe(g,x.w).replace('<svg',`<svg class="${c?'':'sil'}"`)}<span>${c?esc(x.w):'？？？'}</span></button>`}).join('')}</div>`)}
+function hint(x){const l=WORDS.filter(y=>y!==x&&y.w.length>2&&x.w.length>2&&!clash(x,y)).map(y=>[alike(x,y),y]).sort((a,b)=>a[0]-b[0])[0];
+  return l&&l[0]<=.22?`別跟 ${l[1].w}（${l[1].zh.split('；')[0]}）搞混。`:`想起這句就認得出它：${x.ex.replace(/[[\]]/g,'')}`}
+function openCard(w){const x=W.get(w),f=FAC[x.g],c=C(w);if(!x||!captured(w))return;
+  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="ecard" style="--c:${f.c}"><div class="art">${foe(x.g,w)}<div class="sfx">${f.s}</div><div class="sfx">${f.s}</div></div><div class="bd"><div class="en">${esc(x.foe)}</div><div class="row" style="align-items:center;margin-top:8px"><div><div class="word${w.length>12?' long':''}">${esc(w)}</div><div class="zh" style="color:var(--ink)">${esc(x.zh)}</div></div><button class="say" data-a="say" data-v="${esc(w)}" aria-label="播放發音">${SPK}</button></div>
+<div class="kv"><b>勢力</b><span>${f.n}（${f.t}）</span><b>威脅級</b><span>${threat(c)}${c.l?`・讓你失手 ${c.l} 次`:''}</span><b>弱點</b><span>${esc(hint(x))}</span><b>狀態</b><span>${c.k?'已收服（早就會了）':mastered(w)?'已收服・精熟':'已收服'}</span></div></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
+function boss(g){const f=FAC[g];if(!byG[g].every(x=>captured(x.w)))return;
+  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="ecard" style="--c:${f.c}"><div class="art" style="padding:84px 0 56px">${foe(g,f.n,true).replace('<svg','<svg style="width:100%"')}<div class="sfx" style="font-size:54px">${f.s}</div><div class="sfx" style="font-size:40px">${f.s}</div></div><div class="bd"><div class="en" style="font-size:29px">${f.n}・首領</div><p>${f.t}的 ${byG[g].length} 名使者全數收服。這個勢力已經歸順單字守望者。</p></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
+
+/* 戰報：家長／老師檢視 */
+function report(){const s=S.stat,a=x=>x[1]?`${pc(...x)}%<small>（${x[1]} 題）</small>`:'—',z=zhVoice(),m=WORDS.filter(x=>mastered(x.w)).length;
+  const sw=(k,v,on)=>`<button class="sw ${on?'on':''}" data-a="${k}" data-v="${v}" aria-pressed="${!!on}">${on?'開':'關'}</button>`;
+  paint(`<div class="panel"><h2>戰報</h2><p class="dim">給家長和老師看的進度。</p></div>
+<div class="panel"><div class="nums"><div><b>${gap()}<small> 字</small></b>估計缺口</div><div><b>${m}<small> 字</small></b>已精熟</div><div><b>${streak()}<small> 天</small></b>連續天數</div><div><b>${weekNew()}<small> 字</small></b>近 7 天新學</div></div></div>
+<div class="panel"><h3>正確率</h3><div class="kv" style="margin-top:0"><b>認讀</b><span>${a(s.read)}</span><b>聽力</b><span>${a(s.listen)}</span><b>克漏字</b><span>${a(s.cloze)}</span><b>平均作答</b><span>${s.time[1]?(s.time[0]/s.time[1]/1000).toFixed(1)+' 秒':'—'}</span></div><p class="dim" style="margin-top:8px">含鑑定成績。克漏字是熟字的易混淆題，所以通常比較低。</p></div>
+<div class="panel"><h3>各組完成度（已精熟）</h3>${groupBars(false)}<p class="dim">精熟：複習間隔已到 14 天以上，或原本就會。</p></div>
+<div class="panel"><h3>設定</h3>
+<div class="set"><span>連打配音<small>連對時喊「歐啦」${TTS?(z.v?`，目前聲音：${esc(z.v.name)}`:'，這台裝置沒有中文語音'):'，這個瀏覽器不支援語音'}</small></span>${sw('voice','',S.set.voice)}</div>
+<div class="set"><span>試聽連打配音</span><button class="sw" data-a="test">試聽</button></div>
+<div class="set"><span>段考減量模式<small>新字減半，複習照常</small></span>${sw('half','',S.set.half)}</div>
+<div class="set"><span>每天新字<small>缺口超過 600 字建議 20</small></span><button class="sw" data-a="per" data-v="${S.set.per===15?20:15}">${S.set.per} 個</button></div></div>
+<div class="panel"><h3>存檔碼</h3><p class="dim" style="margin-bottom:12px">進度只存在這台手機的瀏覽器。換手機前，或每隔一陣子，複製一份貼到備忘錄。</p>${note}<button class="btn teal" data-a="export">產生存檔碼</button><button class="btn ghost" data-a="modal-import">用存檔碼還原</button></div>`)}
+async function doExport(){const c=await exportCode();
+  $('#modal').innerHTML=`<div class="modal"><div><div class="panel"><h3>存檔碼</h3><p id="xm" class="msg">按「複製」，再貼到備忘錄保存。</p><textarea id="xc" readonly aria-label="存檔碼">${c}</textarea><button class="btn teal" data-a="copy">複製</button><button class="btn ghost" data-a="close">關閉</button></div></div></div>`}
+function openImport(){$('#modal').innerHTML=`<div class="modal"><div><div class="panel"><h3>用存檔碼還原</h3><p id="xm" class="msg">貼上存檔碼。${Object.keys(S.cards).length?'這台裝置目前的進度會被取代。':''}</p><textarea id="xi" aria-label="貼上存檔碼" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea><button class="btn teal" data-a="import">還原進度</button><button class="btn ghost" data-a="close">取消</button></div></div></div>`}
+const msg=(t,bad)=>{const e=$('#xm');if(e){e.textContent=t;e.className='msg'+(bad?' bad':'')}};
+
+/* ========== 操作 ========== */
+const ACT={go,
+ diag(){if(!S.diag)makeDiag();view='diag';cur=null;diagQ();scrollTo(0,0)},
+ dpick(v){const d=S.diag;if(view!=='diag'||d.done)return;const j=+v;d.res.push(j<0?2:cur.op[j].w===d.list[d.res.length].w?1:0);cur=null;hush();save();diagQ();scrollTo(0,0)},
+ per(v){S.set.per=+v;save();render()},
+ start(){startRun(false);combo=0;cur=null;view='battle';enter()},
+ extra(){startRun(true);combo=0;cur=null;view='battle';enter()},
+ resume(){combo=0;cur=null;view='battle';enter()},
+ say(v){sayEn(v)},
+ met(){next()},
+ know(){const R=S.run,q=R.q[R.i];if(q.m!=='a')return;q.m='k';cur=null;save();battle();scrollTo(0,0)},
+ kend(){const R=S.run,q=R.q[R.i];if(cur.op[cur.pick].w===q.w){markKnown(q.w);next()}else{q.m='a';q.f=true;cur=null;save();battle();sayEn(q.w);scrollTo(0,0)}},
+ pick(v){pick(+v)},
+ grade(v){if(!cur||cur.pick===null)return;const R=S.run,q=R.q[R.i],t=cur.kind==='L'?'L':'R';grade(q,+v);C(q.w).t=t;next()},
+ fac(v){sub=+v;render();scrollTo(0,0)},card(v){openCard(v)},boss(v){boss(+v)},
+ close(){hush();$('#modal').innerHTML=''},
+ voice(){S.set.voice=!S.set.voice;if(!S.set.voice)hush();save();render()},
+ half(){S.set.half=!S.set.half;save();render()},
+ test(){hush();const v=S.set.voice;S.set.voice=true;sayOra(5);S.set.voice=v},
+ export(){doExport()},
+ async copy(){const t=$('#xc');try{await navigator.clipboard.writeText(t.value);msg('已複製。')}catch(e){t.focus();t.select();t.setSelectionRange(0,t.value.length);let ok=false;try{ok=document.execCommand('copy')}catch(_){}msg(ok?'已複製。':'沒辦法自動複製，請長按文字全選後複製。',!ok)}},
+ 'modal-import'(){openImport()},
+ async import(){try{const n=await importCode($('#xi').value);S=n;_ds=null;cur=null;save();$('#modal').innerHTML='';view='home';note='';render();scrollTo(0,0)}catch(e){msg(/[一-鿿]/.test(e.message)?e.message:'存檔碼讀不出來，請重新複製一次。',true)}}};
+function enter(){battle();const q=S.run.q[S.run.i];if(q&&q.m==='a')sayEn(q.w);scrollTo(0,0)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;
+  if(b.classList.contains('modal')&&e.target!==b)return;const f=ACT[b.dataset.a];if(f)f(b.dataset.v)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')ACT.close()});
+let shown=today();document.addEventListener('visibilitychange',()=>{if(document.hidden){hush();return}if(today()!==shown){shown=today();if(view==='home'||view==='settle'||view==='battle'){view='home';cur=null;render()}}});
+render();
+</script>
+</body>
+</html>

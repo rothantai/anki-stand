@@ -1,0 +1,98 @@
+car|n|汽車|Our car is very old.|我們的汽車很舊。
+bus|n|公車|I missed the last bus.|我錯過末班公車。
+taxi|n|計程車|Let's take a taxi home.|我們搭計程車回家吧。
+train|n|火車|The train leaves at nine.|火車九點開。
+metro|n|地鐵；捷運|The metro is fast and clean.|捷運又快又乾淨。
+truck|n|卡車|The truck is full of fruit.|卡車裝滿水果。
+motorcycle|n|機車（重型）|He rides a black motorcycle.|他騎黑色機車。
+scooter|n|輕型機車；滑板車|Mom rides a scooter to work.|媽媽騎機車上班。
+bicycle=bike|n|腳踏車|I go to school by bicycle.|我騎腳踏車上學。
+airplane=plane|n|飛機|The airplane is flying over us.|飛機正飛過我們上方。
+airport|n|機場|We arrived at the airport early.|我們提早到機場。
+boat|n|小船|We took a boat to the island.|我們搭小船去島上。
+ship|n|大船|The ship carries hundreds of cars.|那艘大船載數百輛車。
+sail|v|航行|They will sail to Japan.|他們將航行到日本。
+station|n|車站|Where is the train station?|火車站在哪裡？
+stop|v|停止|Please stop the car here.|請在這裡停車。
+street|n|街道|I live on this street.|我住在這條街。
+road|n|道路|This road is too narrow.|這條路太窄。
+sidewalk|n|人行道|Walk on the sidewalk, not the road.|走人行道，別走馬路。
+bridge|n|橋|The bridge is 100 years old.|這座橋有一百年了。
+traffic|n|交通|The traffic is heavy this morning.|今早交通繁忙。
+way|n|路；方法|Is this the way to the park?|這是去公園的路嗎？
+map|n|地圖|Let me look at the map.|讓我看看地圖。
+sign|n|標誌；招牌|The sign says "Stop."|標誌寫著「停」。
+ticket|n|票|I bought a train ticket online.|我在網上買了火車票。
+trip|n|旅行|How was your trip to Tokyo?|你的東京之旅如何？
+vacation|n|假期|We went to Kenting on vacation.|我們放假去了墾丁。
+hotel|n|飯店；旅館|Our hotel is near the beach.|我們的飯店靠近海灘。
+postcard|n|明信片|She sent me a postcard from Paris.|她從巴黎寄明信片給我。
+post office|n|郵局|I mailed it at the post office.|我在郵局寄了它。
+bank|n|銀行|The bank closes at 3:30.|銀行三點半關門。
+bookstore|n|書店|I met her at the bookstore.|我在書店遇見她。
+museum|n|博物館|We saw old coins in the museum.|我們在博物館看到古錢。
+temple|n|廟|My grandma prays at the temple.|奶奶在廟裡拜拜。
+church|n|教堂|They go to church on Sundays.|他們週日上教堂。
+park|n|公園|Let's walk in the park.|我們去公園散步吧。
+theater|n|劇院；電影院|The theater is full tonight.|劇院今晚客滿。
+factory|n|工廠|My father works in a car factory.|我父親在汽車工廠工作。
+castle|n|城堡|The old castle is on a hill.|老城堡在山丘上。
+center|n|中心|The store is in the city center.|那家店在市中心。
+mile|n|英里|It's one mile from here.|離這裡一英里。
+drive|v|開車|My sister can drive a truck.|我姊姊會開卡車。
+ride|v|騎；搭乘|I can ride a bike.|我會騎腳踏車。
+take|v|拿；搭乘；花費|We can take the bus.|我們可以搭公車。
+go|v|去|Where did you go yesterday?|你昨天去哪裡？
+come|v|來|Can you come to my house?|你可以來我家嗎？
+leave|v|離開；遺留|We must leave at seven.|我們必須七點離開。
+arrive|v|到達|When will we arrive in Tainan?|我們何時到台南？
+reach|v|抵達；伸手碰到|We can reach the top by noon.|我們中午前能抵達山頂。
+enter|v|進入|Knock before you enter the room.|進房間前先敲門。
+move|v|移動；搬家|They will move to Taichung.|他們會搬到台中。
+turn|v|轉彎；轉動|Turn left at the bank.|在銀行左轉。
+cross|v|穿越|Don't cross the street here.|別在這裡過馬路。
+hurry|v|趕快|Hurry! The bus is coming.|快點！公車來了。
+slide|v|滑動|Cars can slide on wet roads.|車在濕路上會打滑。
+bring|v|帶來|Bring your map with you.|帶著你的地圖來。
+send|v|寄；送|I will send you a postcard.|我會寄明信片給你。
+get|v|得到；變得|How can I get to the zoo?|我要怎麼到動物園？
+stay|v|停留；待|We will stay for three nights.|我們會待三晚。
+wish|v|希望；祝福|We wish you a good trip.|我們祝你旅途愉快。
+straight|adv|直直地|Go straight for two blocks.|直走兩個街區。
+right|n|右邊；權利|The bank is on your right.|銀行在你右邊。
+left|n|左邊|My house is on the left.|我家在左邊。
+far|adj|遠的|Is the station far from here?|車站離這裡遠嗎？
+near|prep|在…附近|I live near the school.|我住在學校附近。
+away|adv|離開；遠離|The thief ran away.|小偷跑走了。
+abroad|adv|在國外；到國外|My brother studies abroad.|我哥哥在國外讀書。
+here|adv|這裡|Please wait here for me.|請在這裡等我。
+there|adv|那裡|Look over there!|看那裡！
+somewhere|adv|某處|I left my ticket somewhere.|我把票忘在某處。
+where|adv|哪裡|I don't know where he lives.|我不知道他住哪裡。
+up|adv|向上|The kite went up into the sky.|風箏向上飛到天空。
+down|adv|向下|The boy fell down.|男孩跌倒了。
+above|prep|在…上方|The plane is above the clouds.|飛機在雲的上方。
+below|prep|在…下方|The sun went below the mountains.|太陽落到山的下方。
+over|prep|越過；在…正上方|The dog jumped over the box.|狗跳過箱子。
+under|prep|在…下面|The ball is under the car.|球在車子下面。
+on|prep|在…上面|Your ticket is on the table.|你的票在桌上。
+in|prep|在…裡面|The keys are in my bag.|鑰匙在我包包裡。
+at|prep|在（某地點、時刻）|Meet me at the bus stop.|在公車站牌跟我碰面。
+to|prep|到；往|I walked to the station.|我走到車站。
+from|prep|從|The train from Taipei is late.|從台北來的火車誤點。
+into|prep|進入…裡|She walked into the bank.|她走進銀行。
+out|adv|出去；向外|Let's go out for dinner.|我們出去吃晚餐吧。
+off|adv|離開；關掉|Please turn off the light.|請關掉燈。
+across|prep|穿越；在…對面|The bank is across the street.|銀行在對街。
+through|prep|穿過|The train went through the mountain.|火車穿過山。
+along|prep|沿著|We walked along the river.|我們沿著河走。
+around|prep|環繞；在…周圍|We sat around the fire.|我們圍著火坐。
+between|prep|在（兩者）之間|The shop is between two banks.|那家店在兩間銀行之間。
+beside|prep|在…旁邊|He sat beside me on the bus.|他在公車上坐我旁邊。
+behind|prep|在…後面|The park is behind the school.|公園在學校後面。
+front|n|前面|The taxi stopped in front of us.|計程車停在我們前面。
+ahead|adv|在前方|There is a bridge ahead.|前方有一座橋。
+middle|n|中間|He stopped in the middle of the road.|他停在路中間。
+service|n|服務|The service at this hotel is great.|這家飯店服務很棒。
+public|adj|公共的|Don't eat on public buses.|別在公共巴士上吃東西。
+tip|n|小費；訣竅|He left a tip for the driver.|他留小費給司機。

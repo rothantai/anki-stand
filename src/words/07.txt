@@ -1,0 +1,79 @@
+weather|n|天氣|The weather is nice today.|今天天氣很好。
+sun|n|太陽|The sun is shining.|太陽正在照耀。
+sunny|adj|晴朗的|It was sunny this morning.|今早天氣晴朗。
+rain|n|雨|We ran home in the rain.|我們在雨中跑回家。
+rainy|adj|下雨的|I stay home on rainy days.|下雨天我待在家。
+rainbow|n|彩虹|Look! There is a rainbow.|看！有彩虹。
+snow|n|雪|The kids are playing in the snow.|孩子們在雪中玩。
+snowy|adj|下雪的|The roads are dangerous on snowy days.|下雪天道路危險。
+wind|n|風|A strong wind blew my hat away.|強風吹走我的帽子。
+windy|adj|風大的|It's too windy to ride a bike.|風太大不能騎車。
+cloud|n|雲|That cloud looks like a sheep.|那朵雲像綿羊。
+cloudy|adj|多雲的|It is cloudy but not raining.|多雲但沒下雨。
+typhoon|n|颱風|The typhoon is coming tonight.|颱風今晚來。
+earthquake|n|地震|The earthquake woke me up.|地震把我震醒。
+hot|adj|熱的；辣的|It's hot in July.|七月很熱。
+warm|adj|溫暖的|Spring is warm in Taiwan.|台灣春天很溫暖。
+cool|adj|涼爽的；酷的|It gets cool at night.|晚上變涼爽。
+heat|n|熱；高溫|I can't stand the heat.|我受不了高溫。
+clear|adj|清澈的；清楚的|The water is clear and clean.|水清澈又乾淨。
+sky|n|天空|Birds fly across the sky.|鳥飛過天空。
+star|n|星星；明星|I can see a star tonight.|今晚我看得到一顆星。
+moon|n|月亮|The moon is full tonight.|今晚是滿月。
+earth|n|地球|The earth goes around the sun.|地球繞著太陽轉。
+planet|n|行星|Mars is a red planet.|火星是紅色行星。
+space|n|太空；空間|He wants to travel in space.|他想去太空旅行。
+air|n|空氣|The air here is fresh.|這裡空氣新鮮。
+world|n|世界|She traveled around the world.|她環遊世界。
+nature|n|大自然|I enjoy walking in nature.|我喜歡在大自然中散步。
+land|n|土地；陸地|The farmer sold his land.|農夫賣了他的土地。
+ground|n|地面|The apple fell to the ground.|蘋果掉到地面。
+mountain|n|山|Yushan is a high mountain.|玉山是座高山。
+hill|n|小山丘|We walked up the hill.|我們走上小山丘。
+river|n|河流|Don't swim in this river.|別在這條河游泳。
+lake|n|湖|There is a boat on the lake.|湖上有艘船。
+sea|n|海|I can see the sea from here.|我從這裡看得到海。
+beach|n|海灘|We played on the beach.|我們在海灘玩。
+island|n|島嶼|Taiwan is a beautiful island.|台灣是美麗的島嶼。
+pond|n|池塘|Two ducks are in the pond.|兩隻鴨在池塘裡。
+pool|n|水池；游泳池|The pool is closed today.|游泳池今天不開。
+wave|n|海浪|A big wave hit the boat.|大浪打到船。
+rock|n|岩石|He sat on a big rock.|他坐在大岩石上。
+mud|n|泥巴|The pig plays in the mud.|豬在泥巴裡玩。
+fire|n|火|Fire can be dangerous.|火可能很危險。
+gas|n|瓦斯；汽油；氣體|The car needs more gas.|車子需要加油。
+tree|n|樹|A bird is in the tree.|樹上有隻鳥。
+grass|n|草|Don't walk on the grass.|別踩草地。
+flower|n|花|He gave her a flower.|他送她一朵花。
+rose|n|玫瑰|A red rose means love.|紅玫瑰代表愛。
+plant|n|植物|Water the plant twice a week.|一週給植物澆水兩次。
+seed|n|種子|A small seed becomes a tree.|小種子長成大樹。
+root|n|根|The root takes in water.|根吸收水分。
+farm|n|農場|They keep pigs on the farm.|他們在農場養豬。
+country|n|國家；鄉下|Which country do you come from?|你來自哪個國家？
+city|n|城市|Taipei is a busy city.|台北是繁忙的城市。
+town|n|城鎮|I grew up in a small town.|我在小鎮長大。
+area|n|地區；區域|This is a no-parking area.|這是禁停區域。
+place|n|地方|This is a good place to eat.|這是吃飯的好地方。
+Taiwan|n|台灣|Welcome to Taiwan!|歡迎來到台灣！
+China|n|中國|The Great Wall is in China.|長城在中國。
+America|n|美國；美洲|My uncle lives in America.|我叔叔住美國。
+American|adj|美國的；美國人的|He is an American singer.|他是美國歌手。
+USA=U.S.A.|n|美國（縮寫）|New York is in the USA.|紐約在美國。
+ROC=R.O.C.|n|中華民國（縮寫）|His passport says "Taiwan, [ROC]."|他的護照寫著「台灣，中華民國」。
+national|adj|國家的；全國的|October 10 is our National Day.|十月十日是國慶日。
+foreign|adj|外國的|Can you speak a foreign language?|你會說外語嗎？
+east|n|東方|The sun rises in the east.|太陽從東方升起。
+west|n|西方|The sun sets in the west.|太陽從西方落下。
+south|n|南方|Kaohsiung is in the south of Taiwan.|高雄在台灣南部。
+north|n|北方|Keelung is in the north of Taiwan.|基隆在台灣北部。
+high|adj|高的（高度）|The plane is very high.|飛機飛得很高。
+low|adj|低的|The bird flew low over the lake.|鳥低飛過湖面。
+deep|adj|深的|The lake is very deep.|湖很深。
+rise|v|上升；升起|Hot air will rise.|熱空氣會上升。
+shine|v|發光；照耀|Stars shine at night.|星星夜晚發光。
+fall|v|落下；跌倒|Leaves fall from the trees.|葉子從樹上落下。
+dangerous|adj|危險的|It's dangerous to swim here.|在這裡游泳很危險。
+strange|adj|奇怪的|I heard a strange sound.|我聽到奇怪的聲音。
+wonderful|adj|美妙的；極好的|We had a wonderful trip.|我們有趟美妙的旅行。
+terrible|adj|糟糕的；可怕的|The storm was terrible.|那場暴風雨很可怕。

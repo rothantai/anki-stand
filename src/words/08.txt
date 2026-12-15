@@ -1,0 +1,82 @@
+animal|n|動物|What animal do you like best?|你最喜歡什麼動物？
+pet|n|寵物|My pet is a turtle.|我的寵物是烏龜。
+dog|n|狗|The dog barks at strangers.|那隻狗對陌生人吠。
+puppy|n|小狗|The puppy is two months old.|這隻小狗兩個月大。
+cat|n|貓|The cat is chasing a mouse.|貓在追老鼠。
+rabbit|n|兔子|The rabbit has long ears.|兔子有長耳朵。
+mouse|n|老鼠；滑鼠|A mouse ate the cheese.|老鼠吃了起司。
+rat|n|大老鼠|A big rat ran into the kitchen.|一隻大老鼠跑進廚房。
+bird|n|鳥|A bird is singing outside.|一隻鳥在外面唱歌。
+duck|n|鴨子|The duck can swim and fly.|鴨子會游泳也會飛。
+goose|n|鵝|The goose has a long neck.|鵝有長脖子。
+hen|n|母雞|The hen laid three eggs.|母雞下了三顆蛋。
+pig|n|豬|The pig is eating again.|那隻豬又在吃了。
+cow|n|母牛|The cow gives us milk.|母牛給我們牛奶。
+horse|n|馬|She can ride a horse.|她會騎馬。
+sheep|n|綿羊|The sheep has thick white hair.|綿羊有厚白毛。
+goat|n|山羊|The goat climbed the rock.|山羊爬上岩石。
+lion|n|獅子|The lion is the king of animals.|獅子是萬獸之王。
+tiger|n|老虎|The tiger has black stripes.|老虎有黑色條紋。
+bear|n|熊|The bear is looking for honey.|熊在找蜂蜜。
+elephant|n|大象|An elephant has a long nose.|大象有長鼻子。
+monkey|n|猴子|The monkey took my banana.|猴子拿走我的香蕉。
+zebra|n|斑馬|A zebra is black and white.|斑馬黑白相間。
+fox|n|狐狸|The fox is hiding in the trees.|狐狸躲在樹林裡。
+snake|n|蛇|A snake has no legs.|蛇沒有腳。
+frog|n|青蛙|The frog jumped into the pond.|青蛙跳進池塘。
+turtle|n|烏龜|The turtle walks slowly.|烏龜走得很慢。
+fish|n|魚|There is one fish in the bowl.|魚缸裡有一條魚。
+insect|n|昆蟲|An insect has six legs.|昆蟲有六隻腳。
+bug|n|蟲子|There is a bug in my soup!|我的湯裡有蟲！
+ant|n|螞蟻|An ant is small but strong.|螞蟻小但強壯。
+bee|n|蜜蜂|The bee is on the flower.|蜜蜂在花上。
+butterfly|n|蝴蝶|A butterfly landed on my hand.|蝴蝶停在我手上。
+spider|n|蜘蛛|A spider has eight legs.|蜘蛛有八隻腳。
+bat|n|蝙蝠；球棒|A bat sleeps in the day.|蝙蝠白天睡覺。
+zoo|n|動物園|We saw lions at the zoo.|我們在動物園看到獅子。
+tail|n|尾巴|The dog has a short tail.|那隻狗尾巴很短。
+feed|v|餵|Don't feed the monkeys.|別餵猴子。
+hunt|v|打獵；獵食|Lions hunt at night.|獅子在夜間獵食。
+kill|v|殺死|Some snakes can kill people.|有些蛇能殺死人。
+catch|v|抓住；接住|Cats catch mice.|貓會抓老鼠。
+attack|v|攻擊|Bees attack when they are scared.|蜜蜂害怕時會攻擊。
+hide|v|躲藏；隱藏|Where did the cat hide?|貓躲去哪了？
+fly|v|飛|Penguins can't fly.|企鵝不會飛。
+run|v|跑|Horses run very fast.|馬跑得很快。
+jump|v|跳|Frogs can jump far.|青蛙能跳很遠。
+climb|v|爬|Monkeys climb trees well.|猴子很會爬樹。
+swim|v|游泳|Can dogs swim?|狗會游泳嗎？
+walk|v|走路|I walk my dog every evening.|我每天傍晚遛狗。
+dig|v|挖|Dogs like to dig in the yard.|狗喜歡在院子挖洞。
+follow|v|跟隨|The little ducks follow their mother.|小鴨跟著媽媽。
+lead|v|帶領；通往|Dogs can lead blind people.|狗能帶領盲人。
+pull|v|拉|Two horses pull the cart.|兩匹馬拉車。
+push|v|推|The elephant can push a car.|大象能推動汽車。
+carry|v|攜帶；搬運|Ants carry food home.|螞蟻把食物搬回家。
+kick|v|踢|A horse can kick very hard.|馬踢人很用力。
+hit|v|打；撞|The car almost hit the dog.|車差點撞到狗。
+roll|v|滾動|Pigs love to roll in mud.|豬愛在泥巴裡打滾。
+shout|v|大喊|Don't shout at the animals.|別對動物大喊。
+lie|v|躺；說謊|Dogs lie in the sun.|狗躺在太陽下。
+sit|v|坐|I taught my dog to sit.|我教我的狗坐下。
+stand|v|站立|Bears can stand on two legs.|熊能用兩腳站立。
+wait|v|等待|My dog will wait for me.|我的狗會等我。
+save|v|拯救；節省|We must save these animals.|我們必須拯救這些動物。
+help|v|幫助|We help street cats.|我們幫助街貓。
+care|v|關心；在乎|I care about animals.|我關心動物。
+lose|v|失去；輸|I don't want to lose my dog.|我不想失去我的狗。
+find|v|找到|Did you find your cat?|你找到貓了嗎？
+belong|v|屬於|Wild birds don't belong in cages.|野鳥不屬於籠子。
+wise|adj|有智慧的|The old turtle is wise.|那隻老烏龜很有智慧。
+quick|adj|快速的|The quick fox ran away.|敏捷的狐狸跑走了。
+slow|adj|慢的|A turtle is slow on land.|烏龜在陸地上很慢。
+fast|adj|快的|The horse is strong and fast.|那匹馬又強壯又快。
+kind|adj|仁慈的；親切的|Be kind to animals.|對動物要仁慈。
+raise|v|飼養；舉起|They raise pigs on their farm.|他們在農場養豬。
+share|v|分享|The two cats share one bed.|兩隻貓分享一張床。
+appear|v|出現|Bears sometimes appear near the river.|熊有時出現在河邊。
+happen|v|發生|What will happen to the cat?|那隻貓會發生什麼事？
+notice|v|注意到|Did you notice the bird?|你有注意到那隻鳥嗎？
+treat|v|對待；請客|Treat your pet with love.|用愛對待你的寵物。
+sharp|adj|銳利的|The tiger has sharp teeth.|老虎有銳利的牙齒。
+trouble|n|麻煩|My dog is in trouble again.|我的狗又惹麻煩了。

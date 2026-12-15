@@ -1,0 +1,94 @@
+body|n|身體|Exercise is good for your body.|運動對身體好。
+head|n|頭|He hit his head on the door.|他的頭撞到門。
+hair|n|頭髮|Her hair is long and black.|她的頭髮又長又黑。
+face|n|臉|Wash your face first.|先洗臉。
+eye|n|眼睛|Something is in my eye.|有東西跑進我眼睛。
+ear|n|耳朵|He whispered in my ear.|他在我耳邊小聲說。
+nose|n|鼻子|The clown has a red nose.|小丑有個紅鼻子。
+mouth|n|嘴巴|Open your mouth, please.|請張開嘴巴。
+lip|n|嘴唇|I bit my lip by mistake.|我不小心咬到嘴唇。
+tooth|n|牙齒|The little boy lost a tooth.|小男孩掉了一顆牙。
+neck|n|脖子|A giraffe has a long neck.|長頸鹿有長脖子。
+throat|n|喉嚨|I have a sore throat.|我喉嚨痛。
+shoulder|n|肩膀|He put his hand on my shoulder.|他把手放在我肩上。
+arm|n|手臂|She broke her arm.|她手臂骨折了。
+hand|n|手|Hold my hand, please.|請牽我的手。
+finger|n|手指|I cut my finger with a knife.|我被刀切到手指。
+nail|n|指甲；釘子|She painted a star on her nail.|她在指甲上畫星星。
+leg|n|腿|My left leg hurts.|我的左腿痛。
+knee|n|膝蓋|He fell and hurt his knee.|他跌倒傷了膝蓋。
+foot|n|腳|My foot is bigger than yours.|我的腳比你的大。
+toe|n|腳趾|The chair hit my toe.|椅子撞到我的腳趾。
+heart|n|心；心臟|My heart is beating fast.|我的心跳得很快。
+stomach|n|胃；肚子|My stomach is empty.|我的肚子空空的。
+back|n|背部；後面|My back hurts after work.|工作後我背痛。
+health|n|健康|Smoking is bad for your health.|抽菸有害健康。
+healthy|adj|健康的|My grandpa is old but healthy.|我爺爺年紀大但健康。
+sick|adj|生病的|I was sick for two days.|我病了兩天。
+sore|adj|痠痛的|My legs are sore from running.|我跑步跑得腿很痠。
+weak|adj|虛弱的|She felt weak after the fever.|發燒後她感到虛弱。
+strong|adj|強壯的|He is strong enough to carry it.|他夠強壯能搬它。
+tired|adj|疲倦的|I'm tired. I need some sleep.|我累了，需要睡覺。
+blind|adj|失明的|The dog helps the blind man.|那隻狗幫助盲人。
+dead|adj|死的|The plant is dead.|那株植物死了。
+die|v|死亡|Plants die without water.|植物沒水會死。
+death|n|死亡|His death made everyone sad.|他的死讓大家難過。
+life|n|生命；生活|The doctor saved my life.|醫生救了我的命。
+hurt|v|受傷；疼痛|Did you hurt yourself?|你受傷了嗎？
+cold|n|感冒；冷|I caught a cold last week.|我上週感冒了。
+fever|n|發燒|The baby has a high fever.|寶寶發高燒。
+headache|n|頭痛|Loud music gives me a headache.|吵鬧的音樂讓我頭痛。
+medicine|n|藥|Take this medicine after meals.|飯後吃這個藥。
+doctor=Dr.|n|醫生|You should see a doctor.|你該去看醫生。
+dentist|n|牙醫|I'm afraid of the dentist.|我怕牙醫。
+nurse|n|護理師|The nurse took my temperature.|護理師量了我的體溫。
+hospital|n|醫院|He stayed in the hospital for days.|他住院好幾天。
+mask|n|口罩；面具|Wear a mask on the bus.|在公車上戴口罩。
+rest|n|休息|Take a rest for ten minutes.|休息十分鐘。
+sleep|v|睡覺|I sleep eight hours a night.|我每晚睡八小時。
+dream|n|夢；夢想|I had a strange dream.|我做了奇怪的夢。
+wake|v|醒來；叫醒|Please wake me up at six.|請六點叫我起床。
+exercise|n|運動；練習|Walking is good exercise.|走路是很好的運動。
+smoke|v|抽菸|You can't smoke here.|這裡不能抽菸。
+cry|v|哭|Please don't cry.|請不要哭。
+laugh|v|大笑|His jokes make me laugh.|他的笑話讓我大笑。
+smile|v|微笑|Smile! I'm taking a photo.|笑一個！我在拍照。
+feel|v|感覺|I feel much better today.|我今天感覺好多了。
+see|v|看見|I can't see without my glasses.|沒眼鏡我看不見。
+hear|v|聽見|Did you hear that noise?|你聽見那聲音了嗎？
+look|v|看；看起來|You look tired today.|你今天看起來很累。
+watch|v|觀看|We watch TV after dinner.|我們晚餐後看電視。
+touch|v|觸摸|Don't touch my phone.|別碰我的手機。
+sight|n|視力；景象|He lost his sight at ten.|他十歲時失去視力。
+voice|n|聲音（人聲）|She has a beautiful voice.|她聲音很美。
+happy|adj|快樂的|I'm happy to see you.|我很高興見到你。
+unhappy|adj|不快樂的|He is unhappy with his grade.|他對成績不開心。
+sad|adj|難過的|The sad movie made her cry.|那部悲傷的電影讓她哭。
+angry|adj|生氣的|Why are you angry with me?|你為什麼生我的氣？
+mad|adj|生氣的；瘋狂的|Dad got mad at me.|爸爸對我發火了。
+afraid|adj|害怕的|I'm afraid of dogs.|我怕狗。
+scared|adj|感到害怕的|The scared cat ran away.|受驚的貓跑走了。
+worry|v|擔心|Don't worry about the test.|別擔心考試。
+excited|adj|感到興奮的|We are excited about the trip.|我們對旅行很興奮。
+bored|adj|感到無聊的|I was bored in class.|我上課覺得無聊。
+surprised|adj|感到驚訝的|I was surprised by the news.|那消息讓我驚訝。
+interested|adj|感興趣的|I'm interested in robots.|我對機器人有興趣。
+glad|adj|高興的|I'm glad you came.|我很高興你來了。
+proud|adj|驕傲的；自豪的|Mom is proud of me.|媽媽以我為榮。
+shy|adj|害羞的|The shy boy didn't talk.|那個害羞的男孩沒說話。
+brave|adj|勇敢的|The brave girl saved the cat.|勇敢的女孩救了貓。
+lazy|adj|懶惰的|Get up! Don't be lazy.|起床！別懶惰。
+careful|adj|小心的|Be careful on the stairs.|在樓梯上要小心。
+crazy|adj|瘋狂的|That's a crazy idea.|那是個瘋狂的點子。
+hate|v|討厭|I hate getting up early.|我討厭早起。
+enjoy|v|享受；喜歡|Did you enjoy the party?|你喜歡那場派對嗎？
+hope|v|希望|I hope you feel better.|希望你感覺好些。
+joy|n|喜悅|She cried with joy.|她喜極而泣。
+pleasure|n|愉快；樂趣|Reading gives me great pleasure.|閱讀帶給我很大樂趣。
+comfortable|adj|舒適的|This sofa is comfortable.|這沙發很舒適。
+bath|n|泡澡；洗澡|I take a hot bath at night.|我晚上泡熱水澡。
+shower|n|淋浴；陣雨|He sings in the shower.|他淋浴時唱歌。
+wash|v|洗|Wash your hands before lunch.|午餐前洗手。
+brush|v|刷|I brush my teeth twice a day.|我一天刷牙兩次。
+blow|v|吹|Blow out the candles.|吹熄蠟燭。
+bite|v|咬|The dog won't bite you.|那隻狗不會咬你。

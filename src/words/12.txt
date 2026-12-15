@@ -1,0 +1,130 @@
+an=a|det|一個|I have [an] idea.|我有一個主意。
+the|det|這個；那個（特指）|Please close the window.|請關上那扇窗。
+this|det|這個|I like this song.|我喜歡這首歌。
+that|det|那個|Who is that man?|那個男人是誰？
+these|det|這些|Are these books yours?|這些書是你的嗎？
+those|det|那些|Look at those birds!|看那些鳥！
+another|det|另一個（不特定）|Can I have another cookie?|我可以再吃一塊餅乾嗎？
+other|adj|其他的|Do you have other colors?|你們有其他顏色嗎？
+own|adj|自己的|I want my own room.|我想要自己的房間。
+same|adj|相同的|We go to the same school.|我們念同一所學校。
+different|adj|不同的|My two sisters are very different.|我兩個姊姊很不同。
+and|conj|和；而且|I like dogs and cats.|我喜歡狗和貓。
+or|conj|或者|Do you want tea or coffee?|你要茶或咖啡？
+but|conj|但是|I'm tired but happy.|我很累但很快樂。
+because|conj|因為|I stayed home because I was sick.|我因為生病待在家。
+if|conj|如果|Call me if you need help.|如果需要幫忙就打給我。
+though=although|conj|雖然|I went out though it was raining.|雖然下雨，我還是出門。
+whether|conj|是否|I don't know whether he will come.|我不知道他是否會來。
+than|conj|比|She is taller than her mother.|她比她媽媽高。
+as|prep|作為；像…一樣|He works as a driver.|他的工作是當司機。
+of|prep|…的|The color of the car is blue.|車子的顏色是藍色。
+for|prep|為了；給|This cake is for you.|這蛋糕是給你的。
+by|prep|藉由；在…旁|She goes to work by bus.|她搭公車上班。
+with|prep|和…一起；用|Come with me, please.|請跟我一起來。
+without|prep|沒有|I can't see without my glasses.|沒有眼鏡我看不見。
+about|prep|關於|This movie is about a robot.|這部電影是關於機器人。
+except|prep|除了…之外|Everyone went except me.|除了我，大家都去了。
+what|pron|什麼|What did you eat for lunch?|你午餐吃什麼？
+which|pron|哪一個|Which is your bag?|哪一個是你的包包？
+why|adv|為什麼|Why were you late today?|你今天為什麼遲到？
+how|adv|如何|How do you make this cake?|你如何做這蛋糕？
+anything|pron|任何事物|Did you buy anything?|你有買任何東西嗎？
+everything|pron|每件事物|Thank you for everything.|謝謝你做的每件事。
+something|pron|某事物|I want something to drink.|我想要喝點東西。
+nothing|pron|沒有東西|There is nothing in the box.|盒子裡沒有東西。
+thing|n|東西；事情|What is that thing?|那是什麼東西？
+be=am, is, are, was, were, been|v|是；成為|I want to be a doctor.|我想成為醫生。
+do=does, did, done|v|做|What can I do for you?|我能為你做什麼？
+have=has, had|v|有；吃|I have two brothers.|我有兩個兄弟。
+can|aux|能；會|She can swim very well.|她很會游泳。
+could|aux|能夠（can 過去式）；可以|Could you help me, please?|可以請你幫我嗎？
+may=might|aux|可以；可能|You may go home now.|你現在可以回家了。
+must|aux|必須|You must wear a seat belt.|你必須繫安全帶。
+should|aux|應該|You should go to bed early.|你應該早點睡。
+will=would|aux|將會|It will rain tomorrow.|明天將會下雨。
+able|adj|能夠的|I am able to run 10 kilometers.|我能夠跑十公里。
+begin|v|開始（較正式）|Let's begin with page one.|我們從第一頁開始。
+become|v|變成；成為|He wants to become a singer.|他想成為歌手。
+believe|v|相信|I believe your story.|我相信你的故事。
+agree|v|同意|I agree with you.|我同意你的看法。
+allow|v|允許|They don't allow dogs here.|這裡不允許狗進入。
+decide|v|決定|I can't decide what to eat.|我無法決定吃什麼。
+expect|v|期待；預期|I didn't expect to see you.|我沒預期會見到你。
+let|v|讓|Let me try it again.|讓我再試一次。
+make|v|製作；使得|Can you make a paper bird?|你會做紙鳥嗎？
+give|v|給|Please give me some water.|請給我一些水。
+borrow|v|借入|Can I borrow your umbrella?|我可以向你借傘嗎？
+lend|v|借出|Can you lend me your umbrella?|你可以把傘借給我嗎？
+use|v|使用|May I use your phone?|我可以用你的手機嗎？
+work|v|工作；運轉|My parents work on Saturdays.|我爸媽星期六工作。
+call|v|打電話；呼叫|Call me when you get home.|到家時打給我。
+like|v|喜歡|I like this color.|我喜歡這個顏色。
+miss|v|想念；錯過|I miss my old school.|我想念我的舊學校。
+mind|v|介意|Do you mind if I sit here?|你介意我坐這裡嗎？
+matter|v|要緊；有關係|It doesn't matter at all.|一點也不要緊。
+deal|v|處理；應付|I can deal with this problem.|我能處理這個問題。
+prepare|v|準備|We must prepare for the party.|我們必須為派對做準備。
+pray|v|祈禱|They pray before every meal.|他們每餐前祈禱。
+set|v|設定；擺放|Set your alarm for six.|把鬧鐘設在六點。
+end|v|結束|The class will end at five.|課五點結束。
+excuse|v|原諒|Please excuse me for being late.|請原諒我遲到。
+thank|v|感謝|I want to thank my teacher.|我想感謝我的老師。
+sorry|adj|抱歉的；難過的|I'm sorry about that.|那件事我很抱歉。
+please|adv|請|Please sit down.|請坐下。
+yes=yeah|adv|是的|Yes, I did it.|是的，是我做的。
+no|adv|不；不是|No, I don't like it.|不，我不喜歡。
+not|adv|不（否定）|This is not my bag.|這不是我的包包。
+OK|adj|好的；沒問題的|Are you OK?|你還好嗎？
+good|adj|好的|That was a good movie.|那是部好電影。
+bad|adj|壞的|I had a bad day.|我今天過得很糟。
+great|adj|很棒的；偉大的|You did a great job!|你做得很棒！
+nice|adj|好的；親切的|It's nice to meet you.|很高興認識你。
+fine|adj|很好的；健康的|I'm fine, thank you.|我很好，謝謝。
+dear|adj|親愛的|She is my dear friend.|她是我親愛的朋友。
+hard|adj|困難的；硬的|This question is too hard.|這題太難了。
+simple|adj|簡單的|The answer is very simple.|答案非常簡單。
+important|adj|重要的|Sleep is important for teenagers.|睡眠對青少年很重要。
+special|adj|特別的|Today is a special day.|今天是特別的日子。
+common|adj|常見的|Wang is a common name here.|王在這裡是常見的姓。
+convenient|adj|方便的|The metro is very convenient.|捷運非常方便。
+useful|adj|有用的|This app is really useful.|這個程式真有用。
+helpful|adj|有幫助的|Thanks. You're very helpful.|謝謝，你幫了大忙。
+possible|adj|可能的|Is it possible to change seats?|有可能換座位嗎？
+serious|adj|嚴肅的；嚴重的|Our teacher looks serious today.|老師今天看起來很嚴肅。
+true|adj|真的|Is the story true?|這故事是真的嗎？
+real|adj|真實的|Is that a real snake?|那是真的蛇嗎？
+sure|adj|確定的|Are you sure about that?|你確定嗎？
+main|adj|主要的|What is the main idea?|主旨是什麼？
+very|adv|非常|This soup is very hot.|這湯非常燙。
+too|adv|太；也|It's too late to go out.|太晚了，不能出門。
+so|adv|如此；這麼|Why are you so happy?|你為什麼這麼開心？
+quite|adv|相當|The test was quite easy.|測驗相當簡單。
+really|adv|真正地；很|Do you really like him?|你真的喜歡他嗎？
+just|adv|只是；剛剛|I was just joking.|我只是開玩笑。
+only|adv|只有|I only have ten dollars.|我只有十元。
+also|adv|也|She also likes baseball.|她也喜歡棒球。
+either|adv|也（不）|I don't like it, either.|我也不喜歡它。
+even|adv|甚至|Even my dad was crying.|連我爸爸都哭了。
+else|adv|其他；另外|What else do you need?|你還需要其他什麼？
+almost|adv|幾乎|I almost forgot your birthday.|我差點忘了你的生日。
+actually|adv|事實上|He looks young, but actually he's fifty.|他看似年輕，事實上五十歲了。
+finally|adv|終於|The bus finally came.|公車終於來了。
+maybe|adv|也許|Maybe he is sick.|也許他生病了。
+perhaps|adv|或許（較正式）|Perhaps we can meet tomorrow.|或許我們明天可以見面。
+probably|adv|很可能|She is probably at home.|她很可能在家。
+however|adv|然而|He was tired. However, he kept walking.|他很累，然而他繼續走。
+then|adv|然後；那時|Wash it, and then cut it.|先洗，然後切。
+together|adv|一起|Let's study together.|我們一起讀書吧。
+well|adv|很好地|She sings very well.|她唱得很好。
+action|n|行動；動作|We need to take action now.|我們現在需要採取行動。
+fact|n|事實|The fact is that he lied.|事實是他說了謊。
+experience|n|經驗|The trip was a good experience.|那趟旅行是很好的經驗。
+case|n|情況；案件；盒|In that case, let's go now.|那種情況的話，我們現在走。
+type|n|類型|What type of music is this?|這是什麼類型的音樂？
+part|n|部分|This is the best part.|這是最棒的部分。
+power|n|力量；電力|Knowledge is power.|知識就是力量。
+fool|n|傻瓜|Don't be a fool.|別當傻瓜。
+business|n|生意；事業|My aunt has her own business.|我阿姨有自己的生意。
+meeting|n|會議|The meeting starts at ten.|會議十點開始。
+interview|n|面試；訪談|I have a job interview today.|我今天有工作面試。
