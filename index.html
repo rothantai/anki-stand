@@ -55,17 +55,36 @@ nav button{flex:1;min-height:60px;background:none;color:var(--dim);font-weight:9
 nav button.on{color:var(--blk);background:var(--gold)}
 .sfx{font-weight:900;font-style:italic;color:var(--gold);-webkit-text-stroke:1.5px var(--blk);paint-order:stroke fill;letter-spacing:2px}
 .prog{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.prog .bar{flex:1}
+.prog .bar{flex:1}.prog b{font-size:14px;white-space:nowrap}.prog .count{font-size:13px;padding:2px 7px}.prog .count b{font-size:17px}
 .x{width:46px;height:46px;background:var(--panel2);border:3px solid var(--blk);font-weight:900;font-size:20px;flex:none}
-.arena{position:relative;overflow:hidden;height:auto;aspect-ratio:1/.58;border:4px solid var(--blk);box-shadow:0 0 0 2px #4a3870;margin-bottom:12px;background:var(--c,#444)}
-.pic{display:block;width:100%;height:100%;object-fit:cover}
-.sil{filter:grayscale(1) brightness(.5)}
-.th .sil{filter:grayscale(1) brightness(.9) blur(1px)}.rep .sil{filter:grayscale(1) brightness(.8) blur(3px)}
-.arena .sil{filter:grayscale(1) brightness(1.5) contrast(1.4) blur(3px);transform:scale(1.05)}
-.arena.hid::after{content:"";position:absolute;inset:0;background:#7a4fd0;mix-blend-mode:multiply}
-.arena .info{position:absolute;z-index:2;left:8px;bottom:8px;max-width:62%;background:var(--ink);color:var(--blk);border:3px solid var(--blk);padding:4px 9px;font-weight:900;font-size:15px;line-height:1.3}
+.arena{position:relative;overflow:hidden;border:4px solid var(--blk);box-shadow:0 0 0 2px #4a3870;margin-bottom:12px;background:#15101f}
+.pic{display:block;width:100%;height:auto;max-width:none}
+/* 單字敵人的變體：--v 變體色、f0–f4 邊框 */
+.v{position:absolute;inset:0;overflow:hidden;isolation:isolate;background:#0a0713}
+.v .pic{position:absolute}
+.v::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none}
+.v.f0::after{border:5px solid var(--v)}
+.v.f1::after{border:8px double var(--v)}
+.v.f2::after{border:8px solid;border-image:repeating-linear-gradient(45deg,var(--v) 0 7px,#05030a 7px 13px) 8}
+.v.f3::after{border:5px dashed var(--v)}
+.v.f4::after{background:linear-gradient(135deg,var(--v) 18px,transparent 18.5px) 0 0/50% 50% no-repeat,linear-gradient(225deg,var(--v) 18px,transparent 18.5px) 100% 0/50% 50% no-repeat,linear-gradient(45deg,var(--v) 18px,transparent 18.5px) 0 100%/50% 50% no-repeat,linear-gradient(315deg,var(--v) 18px,transparent 18.5px) 100% 100%/50% 50% no-repeat;border:2px solid var(--v)}
+.v.h::before{content:"";position:absolute;inset:0;z-index:1;background:var(--v);mix-blend-mode:multiply}
+.sil{filter:grayscale(1) brightness(.75)!important}
+.arena .sil{filter:grayscale(1) brightness(1.5) contrast(1.4) blur(3px)!important}
+.rep .sil{filter:grayscale(1) brightness(.8) blur(3px)!important}
+.seal,.thr{position:absolute;z-index:2;display:grid;place-items:center;font:400 20px/1 var(--en);border:2px solid var(--blk);text-shadow:none}
+.seal{width:30px;height:30px;background:var(--v);color:var(--blk);text-transform:uppercase}
+.seal.s0{border-radius:50%}.seal.s1{transform:rotate(45deg)}.seal.s1>*{transform:rotate(-45deg)}.seal.s2{transform:skewX(-12deg)}
+.seal.zh{font:900 17px/1 var(--tc)}
+.thr{min-width:26px;height:26px;padding:0 5px;background:var(--blk);color:#fff;border-color:var(--v)}
+.thr.tS{background:var(--pink)}.thr.tA{background:#c2410c}.thr.tB{background:#7a4fd0}
+.arena .seal{right:14px;bottom:14px;width:42px;height:42px;font-size:27px}.arena .thr{left:12px;top:12px;height:32px;min-width:32px;font-size:22px}
+.arena .info{position:absolute;z-index:2;left:12px;bottom:12px;max-width:62%;background:var(--ink);color:var(--blk);border:3px solid var(--blk);padding:4px 9px;font-weight:900;font-size:15px;line-height:1.3}
 .arena .info small{display:block;font-size:13px;font-weight:700}
-.arena .sfx{position:absolute;z-index:2;right:10px;top:6px;font-size:29px;transform:rotate(7deg)}
+.arena .sfx{position:absolute;z-index:3;right:12px;top:8px;font-size:36px;animation:sfx .9s forwards}
+@keyframes sfx{0%{transform:scale(2.4) rotate(14deg);opacity:0}18%,70%{transform:rotate(7deg);opacity:1}100%{transform:rotate(7deg);opacity:0}}
+.reveal{animation:reveal .35s}
+@keyframes reveal{from{filter:brightness(4);transform:scale(1.08)}}
 .tag{display:inline-block;background:var(--blk);color:var(--gold);font-weight:900;font-size:14px;padding:2px 10px;margin-bottom:8px}
 .word{font-weight:900;font-size:36px;line-height:1.15;overflow-wrap:anywhere}
 .word.long{font-size:27px}
@@ -77,7 +96,20 @@ nav button.on{color:var(--blk);background:var(--gold)}
 .say svg{width:28px}
 .hear{width:100%;height:112px;display:flex;align-items:center;justify-content:center;gap:12px;font-weight:900;font-size:19px}
 .hear svg{width:52px}
-.opts{display:grid;gap:10px;margin-bottom:12px}
+.say.on{background:var(--gold)}.say.on svg{animation:beat .5s infinite alternate}@keyframes beat{to{transform:scale(1.18)}}
+.hear.first{background:var(--gold);box-shadow:0 0 0 4px var(--pink);font-size:22px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.opts.in{animation:arm .3s}@keyframes arm{from{opacity:.25}}
+.opt.hit{background:var(--teal);opacity:1!important}.opt.miss{background:#ffb3ac;opacity:1!important}
+.tag.hit{background:var(--teal);color:var(--blk)}.tag.miss{background:#ffb3ac;color:var(--blk)}
+.fuse{height:16px;background:var(--blk);border:2px solid var(--blk);margin-bottom:12px;overflow:hidden}.fuse i{display:block;height:100%;background:var(--red);transform-origin:left}
+.fuse.on i{animation:fuse 5s linear forwards!important}@keyframes fuse{to{transform:scaleX(0)}}
+#dock{position:fixed;z-index:15;left:0;right:0;bottom:0;padding:16px 14px calc(env(safe-area-inset-bottom) + 12px);background:linear-gradient(transparent,var(--bg) 16px)}
+#dock:empty{display:none}#dock>div{max-width:492px;margin:auto;display:flex;gap:10px}#dock .btn{margin:0;flex:1;min-width:0}
+#dock.nav{bottom:calc(env(safe-area-inset-bottom) + 64px);padding-bottom:12px}
+.btn.sub{flex-direction:column;gap:0;min-height:72px;padding:6px 4px}.btn.sub small{font-size:13px}
+.mission{background:linear-gradient(115deg,#7a1747,#241a36 70%)}.mission h2{font-size:27px}.mission p{font-weight:700}
+.mission .big{color:var(--gold);font:400 34px/1 var(--en);margin:0 5px}
 .opt{min-height:58px;background:var(--ink);color:var(--blk);border:4px solid var(--blk);box-shadow:3px 4px 0 var(--blk);font-weight:700;font-size:19px;line-height:1.25;padding:8px 12px;text-align:left;overflow-wrap:anywhere}
 .opt.ok{background:var(--teal)}.opt.no{background:#ffb3ac}.opt[disabled]:not(.ok):not(.no){opacity:.45}
 .opt:active{transform:translate(2px,3px)}
@@ -90,20 +122,22 @@ nav button.on{color:var(--blk);background:var(--gold)}
 @keyframes fade{0%,72%{opacity:1}100%{opacity:0}}
 .shake{animation:shake .3s}
 @keyframes shake{25%{transform:translate(-6px,3px)}50%{transform:translate(6px,-3px)}75%{transform:translate(-3px,-2px)}}
-.fac{display:flex;width:100%;gap:12px;align-items:center;text-align:left;background:var(--panel);border:4px solid var(--blk);box-shadow:0 0 0 2px #4a3870;margin-bottom:12px;padding:8px}
-.fac .th{display:block;width:72px;height:72px;flex:none;border:3px solid var(--blk);overflow:hidden}
-.fac span{flex:1;min-width:0;font-weight:900;font-size:18px;line-height:1.3}
-.fac small{display:block;font-weight:500;font-size:14px;color:var(--dim)}
+.facs{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.fac{position:relative;min-width:0;background:var(--panel);border:3px solid var(--blk);box-shadow:0 0 0 2px var(--v);padding:0 0 6px;font-weight:900;font-size:14px;line-height:1.3;overflow:hidden}
+.fac .th{position:relative;display:block;aspect-ratio:1/.82;margin-bottom:5px}
+.fac small{display:block;font-weight:700;font-size:13px;color:var(--dim)}
+.fac .seal{left:6px;top:6px;width:32px;height:32px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .cell{position:relative;aspect-ratio:1/1.3;background:#15101f;border:3px solid var(--blk);padding:0;font-weight:900;font-size:15px;line-height:1.2;color:#fff;min-width:0;overflow:hidden;box-shadow:inset 0 0 0 2px var(--c);content-visibility:auto}
-.cell span{position:absolute;left:0;right:0;bottom:0;background:var(--c);padding:3px 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 2px #000,0 0 2px #000}
+.cell span{position:absolute;left:0;right:0;bottom:0;background:var(--c);padding:3px 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 2px #000,0 0 2px #000;z-index:2}
+.cell .seal{left:6px;top:6px;width:25px;height:25px;font-size:16px}.cell .thr{right:5px;top:6px;min-width:22px;height:22px;font-size:15px}
+.cell .seal.seal span{position:static;background:none;color:inherit;padding:0;overflow:visible;text-shadow:none}
 .cell.off span{background:#2a2140;color:var(--dim)}
 .modal{position:fixed;inset:0;z-index:40;background:rgba(5,3,10,.86);overflow:auto;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 20px)}
 .modal>div{max-width:440px;margin:auto}
 .ecard{background:var(--c);border:6px solid var(--blk);box-shadow:0 0 0 4px var(--gold);margin-bottom:16px;position:relative;overflow:hidden}
-.ecard{aspect-ratio:1/1.7}.ecard.rep{aspect-ratio:1/1.25}.ecard.full{aspect-ratio:auto}.ecard.full .pic{height:auto}
-.ecard .sfx{position:absolute;z-index:2;font-size:38px;left:8px;top:8px;transform:rotate(-7deg)}
-.ecard .bd{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(10,7,20,.88) 44px);padding:48px 14px 14px;text-shadow:0 1px 3px #000}
+.ecard{aspect-ratio:1/1.7}.ecard.rep{aspect-ratio:1/1.25}.ecard.full{aspect-ratio:auto}.ecard .seal{right:14px;top:14px;width:50px;height:50px;font-size:32px}.ecard .thr{left:14px;top:14px;height:40px;min-width:40px;font-size:27px}
+.ecard .bd{position:absolute;z-index:2;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(10,7,20,.88) 44px);padding:48px 14px 14px;text-shadow:0 1px 3px #000}
 .ecard .en{font-weight:900;font-size:22px;line-height:1.25;color:var(--gold)}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:16px;margin-top:10px}
 .kv b{color:var(--teal);white-space:nowrap}
@@ -126,7 +160,7 @@ textarea{width:100%;height:96px;background:var(--blk);border:3px solid #4a3870;p
 </style>
 </head>
 <body>
-<div id="app"></div>
+<div id="app"></div><div id="dock"></div>
 <nav id="nav" hidden><div>
 <button data-a="go" data-v="home">戰線</button><button data-a="go" data-v="codex">圖鑑</button><button data-a="go" data-v="report">戰報</button>
 </div></nav>
@@ -1367,6 +1401,7 @@ const FAC = [null,
  {t:'運動休閒',n:'狂歡競技團',c:'#c9228a',d:'#b8fff3',s:'咚咚咚',k:['隊長','裁判','鼓手','魔術師','拳師','啦啦隊','選手','小丑','指揮','賭徒']},
  {t:'時間數字',n:'齒輪曆局',c:'#9c7a12',d:'#fff3c2',s:'滴答滴答',k:['局長','報時者','計算師','發條匠','沙漏','曆官','秒針','倒數者','算盤','日晷']},
  {t:'動作描述',n:'無形動作社',c:'#16808a',d:'#fbe4ff',s:'咻咻咻',k:['社長','影子','操偶師','默劇師','回音','殘像','密探','變形者','傳話人','幻手']}];
+'家學食體衣居天獸行樂時動'.split('').forEach((c,i)=>{FAC[i+1].y=c});
 const GROUPS = [1,2,3,4,5,6,7,8,9,10,11,12];
 const byG = GROUPS.reduce((o,g)=>(o[g]=WORDS.filter(x=>x.g===g),o),{});
 GROUPS.forEach(g=>byG[g].forEach((x,i)=>{const j=(i*37)%140;x.i=i;x.foe=ADJ[j%14]+FAC[g].k[Math.floor(j/14)]}));
@@ -1415,7 +1450,7 @@ function clean(j){ /* 匯入的資料一律驗過型別與範圍 */
   const g=j.diag;
   if(g&&okQ(g.list)&&g.list.length&&Array.isArray(g.res))o.diag={list:g.list.map(x=>({w:x.w,t:['R','L','C'].includes(x.t)?x.t:'R'})),res:g.res.slice(0,g.list.length).map(x=>int(x,0,2)),done:g.done===true&&g.res.length>=g.list.length};
   const r=j.run;
-  if(r&&D.test(r.date)&&okQ(r.q))o.run={date:r.date,q:r.q.map(x=>({w:x.w,m:['a','q','k'].includes(x.m)?x.m:'q',n:!!x.n,re:!!x.re,f:!!x.f})),i:int(r.i,0,r.q.length),ok:int(r.ok,0,1e5),no:int(r.no,0,1e5),cap:(Array.isArray(r.cap)?r.cap:[]).filter(w=>W.has(w)),bad:(Array.isArray(r.bad)?r.bad:[]).filter(w=>W.has(w)),learn:(Array.isArray(r.learn)?r.learn:[]).filter(w=>W.has(w)),end:r.end===true};
+  if(r&&D.test(r.date)&&okQ(r.q))o.run={date:r.date,q:r.q.map(x=>({w:x.w,m:['a','q','k'].includes(x.m)?x.m:'q',n:!!x.n,re:!!x.re,f:!!x.f})),i:int(r.i,0,r.q.length),ok:int(r.ok,0,1e5),no:int(r.no,0,1e5),cap:(Array.isArray(r.cap)?r.cap:[]).filter(w=>W.has(w)),bad:(Array.isArray(r.bad)?r.bad:[]).filter(w=>W.has(w)),learn:(Array.isArray(r.learn)?r.learn:[]).filter(w=>W.has(w)),kill:(Array.isArray(r.kill)?r.kill:[]).filter(w=>W.has(w)),end:r.end===true};
   return o}
 const CRC = s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(36)};
 const b64 = u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
@@ -1438,9 +1473,16 @@ if(TTS){loadV();if(speechSynthesis.addEventListener)speechSynthesis.addEventList
 const SAYAS={'Mr.':'mister','Mrs.':'missis','Ms.':'mizz','a.m.':'A M','p.m.':'P M',PE:'P E',ROC:'R O C',USA:'U S A',bow:'bough',close:'cloze',an:'an'};
 const enVoice=()=>{const v=voices.filter(x=>/^en[-_]/i.test(x.lang)),us=v.filter(x=>/US/i.test(x.lang));
   for(const n of ['Samantha','Ava','Allison','Aria','Jenny','Google US','Zira','Alex']){const f=us.find(x=>x.name.includes(n));if(f)return f}return us[0]||v[0]};
-function utter(t,lang,v,rate,pitch){const u=new SpeechSynthesisUtterance(t);u.lang=lang;if(v)u.voice=v;u.rate=rate;u.pitch=pitch;keepU.push(u);if(keepU.length>6)keepU.shift();speechSynthesis.speak(u)}
-function hush(){if(TTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}
-function sayEn(w){if(!TTS)return;hush();utter(SAYAS[w]||w,'en-US',enVoice(),1,1)} /* 英文優先：先停掉其他聲音 */
+let ttsOK=false,playing=false,curU=null; /* ttsOK：這次開頁後真的出過聲 */
+const hearText=()=>playing?'播放中…':ttsOK?'聽發音':'點這裡聽發音';
+function setPlay(on){playing=on;document.querySelectorAll('.say').forEach(b=>b.classList.toggle('on',on));const h=$('.hear');if(h){h.classList.toggle('first',!ttsOK);h.querySelector('span').textContent=hearText()}}
+function utter(t,lang,v,rate,pitch,vol,end){const u=new SpeechSynthesisUtterance(t);u.lang=lang;if(v)u.voice=v;u.rate=rate;u.pitch=pitch;if(vol!==undefined)u.volume=vol;
+  if(vol!==0){curU=u;u.onstart=()=>{if(u!==curU)return;ttsOK=true;setPlay(true)};u.onend=()=>{if(u!==curU)return;setPlay(false);if(end)end()};u.onerror=()=>{if(u===curU)setPlay(false)}}
+  keepU.push(u);if(keepU.length>6)keepU.shift();speechSynthesis.speak(u)}
+function hush(){curU=null;if(playing)setPlay(false);if(TTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}
+function sayEn(w,end){if(!TTS)return;hush();utter(SAYAS[w]||w,'en-US',enVoice(),1,1,undefined,end)}
+/* iOS 要先在點擊當下用過語音，之後才能自動播放：第一次點擊時送一個無聲字 */
+let unlocked=false;function unlock(){if(unlocked||!TTS)return;unlocked=true;utter(' ','en-US',null,1,1,0)}
 
 /* ========== 出題 ========== */
 const HOMO=['ant aunt','be bee','blue blow','buy by good-bye','dear deer','eye I','for four','hear here','hi high','hour we','know no','nose know','mail male','meat meet','one win','pair pear','right write','road ride','sail sale','sea see','son sun','there they','to too two','wear where','weak week','weather whether','may May','Miss miss Ms. Mrs.','than then','an and','close clothes','march March','pool pull','taste test','walk work','thirteen thirty','fourteen forty','fifteen fifty','sixteen sixty','seventeen seventy','eighteen eighty','nineteen ninety'].map(s=>s.split(' '));
@@ -1486,19 +1528,22 @@ function dueList(){const t=today(),done=(S.days[t]||{}).r||0;
 function newPart(){const g=curGroup(),n=batch();if(!g||!n)return [];const l=nextNew(g).slice(0,n).map(x=>x.w),q=[];
   for(let i=0;i<l.length;i+=5){const c=l.slice(i,i+5);c.forEach(w=>q.push({w,m:'a',n:true}));shuf(c).forEach(w=>q.push({w,m:'q',n:true}))}return q}
 function startRun(extra){const q=extra?[]:shuf(dueList()).map(w=>({w,m:'q'}));
-  S.run={date:today(),q:q.concat(newPart()),i:0,ok:0,no:0,cap:[],bad:[],learn:[],end:false};save()}
+  S.run={date:today(),q:q.concat(newPart()),i:0,ok:0,no:0,cap:[],bad:[],learn:[],kill:[],end:false};save()}
 const day=()=>S.days[today()]||(S.days[today()]={n:0,r:0,a:0,f:0});
 const runLive=()=>S.run&&S.run.date===today()&&!S.run.end&&S.run.i<S.run.q.length;
-function streak(){const ok=d=>S.days[d]&&(S.days[d].f||S.days[d].a>=10);let d=today(),n=0;if(!ok(d))d=addDay(d,-1);while(ok(d)){n++;d=addDay(d,-1)}return n}
+function streak(){const ok=d=>S.days[d]&&(S.days[d].f||S.days[d].a>0);let d=today(),n=0;if(!ok(d))d=addDay(d,-1);while(ok(d)){n++;d=addDay(d,-1)}return n}
 function weekNew(){let n=0;for(let i=0;i<7;i++)n+=(S.days[addDay(today(),-i)]||{}).n||0;return n}
+/* 新字：有點難 1 天、記住了 3 天；複習：有點難留在同一階、記住了進一階 */
+const nextStep=(w,g)=>{const c=C(w);return c?(g===2?Math.min(4,c.b+1):c.b):g===2?1:0};
+const whenText=(q,g)=>{const d=g===0||q.re?1:STEP[nextStep(q.w,g)];return d===1?'明天再來':d+' 天後再來'};
 function grade(q,g){ /* g: 0 忘記 1 有點難 2 記住 */
-  const w=q.w,t=today(),isNew=!C(w),c=C(w)||(S.cards[w]={b:0,d:null,r:0,l:0,n:t,k:0,t:'R'}),R=S.run,was=captured(w)&&!isNew;
+  const step=nextStep(q.w,g),w=q.w,t=today(),isNew=!C(w),c=C(w)||(S.cards[w]={b:0,d:null,r:0,l:0,n:t,k:0,t:'R'}),R=S.run,was=captured(w)&&!isNew;
   if(g===0){c.r=0;c.l++;c.k=0;c.b=0;c.d=addDay(t,1);R.q.push({w,m:'q',re:true,n:false});if(!R.bad.includes(w))R.bad.push(w)}
-  else{c.r++;if(!q.re){if(g===2&&!isNew)c.b=Math.min(4,c.b+1);c.d=addDay(t,STEP[c.b])}}
+  else{c.r++;if(!q.re){c.b=step;c.d=addDay(t,STEP[step])}}
   if(isNew){day().n++;R.learn.push(w);if(!c.n)c.n=t}else if(!q.re)day().r++;
   if(!was&&captured(w)&&!R.cap.includes(w))R.cap.push(w);
   if(g===0)R.cap=R.cap.filter(x=>x!==w)}
-function markKnown(w){const t=today();S.cards[w]={b:3,d:addDay(t,14),r:1,l:0,n:null,k:1,t:'R'};S.run.cap.push(w);
+function markKnown(w){const t=today();S.cards[w]={b:3,d:addDay(t,14),r:1,l:0,n:null,k:1,t:'R'};S.run.cap.push(w);S.run.kill.push(w);day().a++;
   const R=S.run,rest=R.q.slice(R.i+1),used=rest.filter(x=>x.n).map(x=>x.w).concat(w),y=nextNew(W.get(w).g,used)[0];
   const j=R.q.findIndex((x,i)=>i>R.i&&x.w===w&&x.n);
   if(y){if(j>0)R.q[j]={w:y.w,m:'q',n:true};R.q.splice(R.i+1,0,{w:y.w,m:'a',n:true})}else if(j>0)R.q.splice(j,1)}
@@ -1511,16 +1556,34 @@ function makeDiag(){const used=new Set(),pick=(g,t)=>{const x=shuf(byG[g]).find(
 function endDiag(){S.diag.done=true;const r=[0,0,0];
   S.diag.list.forEach((x,i)=>{const ok=S.diag.res[i]===1;if(ok&&!C(x.w))S.cards[x.w]={b:4,d:null,r:1,l:0,n:null,k:2,t:'R'};
     const s=S.stat[{R:'read',L:'listen',C:'cloze'}[x.t]];s[1]++;if(ok)s[0]++});
-  const k=rates();S.order=GROUPS.slice().sort((a,b)=>k[a]-k[b]);save()}
+  const k=rates();S.order=GROUPS.slice().sort((a,b)=>k[a]-k[b]);S.set.per=gap()>600?20:15;save()}
 
 /* ========== 圖卡（assets/，檔名編號＝組別） ========== */
 const HERO='assets/'+encodeURIComponent('00_主角_單字守望者.webp');
-/* f=臉的高度位置, a=圖片高寬比；裁切時讓臉留在畫面裡 */
-const PIC=[null,['family',.3,2],['school',.28,2],['food',.2,2],['body',.26,2],['clothes',.14,2],['home',.21,2],['nature',.26,2],['animal',.18,2],['travel',.22,1.5],['sport',.27,1.5],['time',.32,2],['action',.22,2]].map(x=>x&&{n:x[0],f:x[1],a:x[2]});
+/* f=臉的高度、x=臉的水平位置、a=圖片高寬比 */
+const PIC=[null,['family',.3,2,.5],['school',.28,2,.52],['food',.2,2,.45],['body',.26,2,.42],['clothes',.14,2,.42],['home',.21,2,.45],['nature',.26,2,.45],['animal',.18,2,.5],['travel',.22,1.5,.4],['sport',.27,1.5,.35],['time',.32,2,.52],['action',.22,2,.52]].map(x=>x&&{n:x[0],f:x[1],a:x[2],x:x[3]});
 const hero=()=>`<img class="hero" src="${HERO}" width="800" height="867" alt="替身單字守望者，身旁環繞著發光的英文字母" decoding="async">`;
-function pic(g,ratio,hid){ /* ratio=外框高／寬；0 表示完整不裁切 */
-  const q=PIC[g],v=ratio/q.a,y=ratio&&v<1?Math.max(0,Math.min(1,(q.f+.04-v/2)/(1-v))):0;
-  return `<img class="pic${hid?' sil':''}" src="assets/enemy-${pad(g)}-${q.n}.webp" width="800" height="${800*q.a}" loading="lazy" decoding="async" alt="" style="object-position:50% ${(y*100).toFixed(1)}%">`}
+const lim=(v,a,b)=>Math.max(a,Math.min(b,v));
+/* ratio=外框高／寬，crop=[放大, 焦點x, 焦點y, 鏡像]；ratio 0 表示整張不裁切 */
+function pic(g,ratio,hid,crop,filter){const q=PIC[g];let css='';
+  if(ratio){let [s,x,y,m]=crop||[1,.5,q.f+.04];s=Math.max(s,1,ratio/q.a);if(m)x=1-x;
+    const l=lim(.5-s*x,1-s,0),tp=lim(ratio*.44-s*q.a*y,ratio-s*q.a,0);
+    css=`width:${(s*100).toFixed(1)}%;left:${(l*100).toFixed(1)}%;top:${(tp/ratio*100).toFixed(1)}%;${m?'transform:scaleX(-1);':''}`}
+  if(filter&&!hid)css+='filter:'+filter;
+  return `<img class="pic${hid?' sil':''}" src="assets/enemy-${pad(g)}-${q.n}.webp" width="800" height="${800*q.a}" loading="lazy" decoding="async" alt="" style="${css}">`}
+/* 單字變體：12 色相 × 7 裁切 × 5 邊框。三個數兩兩互質，同組 420 字以內不會有兩張完全相同，相鄰卡三項都不同 */
+const variant=x=>({h:x.i*5%12*30,c:x.i%7,f:x.i*3%5});
+function crops(g){const {f,x}=PIC[g];return [[1,.5,f+.04],[1.9,x,f],[1.15,.5,f+.04,1],[1.6,.72,Math.max(.12,f-.08)],[1.5,x,f+.02,1],[1.35,x+.12,f+.07],[2.4,x,f+.01,1]]}
+const vcol=x=>`hsl(${(variant(x).h+x.g*25)%360} 85% 66%)`;
+function look(x,ratio,hid,max=9){const v=variant(x),c=crops(x.g)[v.c].slice();c[0]=Math.min(max,c[0]);
+  const fl=(x.g===11?'sepia(.95) saturate(2.6) ':'saturate(1.2) ')+`hue-rotate(${v.h}deg)`;
+  return `<div class="v f${v.f}${hid?' h':''}" style="--v:${vcol(x)}">${pic(x.g,ratio,hid,c,fl)}</div>`}
+/* 威脅級：字越長、失手越多越高 */
+const threat=x=>{const c=C(x.w);return 'DCBAS'[Math.min(4,(x.w.length<=4?0:x.w.length<=7?1:2)+(c?c.l:0))]};
+const seal=(x,q)=>`<div class="seal s${x.i%3}" style="--v:${vcol(x)}"><span>${q?'?':esc(x.w[0])}</span></div>`;
+const thr=x=>`<div class="thr t${threat(x)}" style="--v:${vcol(x)}">${threat(x)}</div>`;
+const facCol=g=>`hsl(${g*30-30} 80% 66%)`;
+const facPic=(g,ratio,hid)=>`<div class="v${hid?' h':''}" style="--v:${facCol(g)}">${pic(g,ratio,hid)}</div>`;
 
 /* ========== 畫面 ========== */
 let view='home', sub=null, T0=0, cur=null, combo=0, note='';
@@ -1528,31 +1591,35 @@ const app=$('#app');
 const SPK='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l6 5V4L7 9z"/><path d="M16 8q3 4 0 8M19 5q5 7 0 14" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>';
 function countdown(){const n=examLeft();return n>0?`會考倒數 <b>${n}</b> 天`:today()<=EXAM2?'會考進行中':'會考已結束'}
 const head=()=>`<div class="top"><div class="logo">單字守望者<b>戰線</b></div><div class="count">${countdown()}</div></div>`;
-function paint(h,full){app.innerHTML=head()+h;app.className=full?'full':'';$('#nav').hidden=!!full;document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===view));if(saveFail)app.insertAdjacentHTML('afterbegin','<p class="msg bad">這個瀏覽器無法存檔（可能是私密瀏覽），關掉後進度會消失。</p>')}
+let lock=0,foeT=0;const arm=()=>{lock=Date.now()+300}; /* 換卡後 300ms 內不接受作答，防連點誤觸 */
+const clearFx=()=>{clearTimeout(fx.t);$('#fx').innerHTML='';app.classList.remove('shake')};
+const mini=()=>{const n=examLeft();return `<div class="count">${n>0?`會考 <b>${n}</b> 天`:'會考'}</div>`};
+/* dock=固定在畫面底部的主按鈕；bare=作答畫面，標題列收掉省空間 */
+function paint(h,full,dock,bare){clearTimeout(foeT);app.innerHTML=(bare?'':head())+h;app.className=full?'full':'';$('#nav').hidden=!!full;
+  const d=$('#dock');d.innerHTML=dock?`<div>${dock}</div>`:'';d.className=full?'':'nav';
+  app.style.paddingBottom=dock?d.offsetHeight+(full?8:$('#nav').offsetHeight+8)+'px':'';
+  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===view));if(saveFail)app.insertAdjacentHTML('afterbegin','<p class="msg bad">這個瀏覽器無法存檔（可能是私密瀏覽），關掉後進度會消失。</p>')}
 function render(){if(!S.diag||!S.diag.done)return S.diag&&S.diag.res.length&&view==='diag'?diagQ():diagIntro();({home,codex,report,battle,settle,result}[view]||home)()}
-function go(v){hush();view=v;sub=null;note='';$('#modal').innerHTML='';render();scrollTo(0,0)}
+function go(v){hush();stopFuse();clearFx();cur=null;view=v;sub=null;note='';$('#modal').innerHTML='';render();scrollTo(0,0)}
 
 function diagIntro(){const on=S.diag&&S.diag.res.length;paint(`
-<div class="panel stand">${hero()}<div class="cap"><div class="nm"><small>替身</small>單字守望者</div><p style="font-weight:700">先測出它現在的力量。</p></div></div>
-<div class="panel"><h2>力量鑑定・50 題</h2><p style="margin:8px 0">認讀 30 題、聽辨 12 題、克漏字 8 題，大約 10 分鐘。</p><p class="dim">不會就按「不知道」，不用猜。結果只用來安排先打哪一組，跟分數無關。聽辨題要開聲音。</p></div>
-<button class="btn big" data-a="diag">${on?`繼續鑑定（${S.diag.res.length}/50）`:'開始鑑定'}</button>
-<button class="btn ghost" data-a="modal-import">我有存檔碼，要還原進度</button>`,true)}
-function diagQ(){const d=S.diag,i=d.res.length;if(i>=d.list.length){endDiag();view='result';return render()}
+<div class="panel"><h2>力量鑑定・50 題</h2><p style="margin:6px 0">認讀 30、聽辨 12、克漏字 8，大約 10 分鐘。</p><p class="dim">不會就按「不知道」，不用猜。結果只用來安排先打哪一組。聽辨題要開聲音。</p></div>
+<div class="panel stand">${hero()}<div class="cap"><div class="nm"><small>替身</small>單字守望者</div></div></div>
+<button class="btn ghost" data-a="modal-import">我有存檔碼，要還原進度</button>`,true,`<button class="btn big" data-a="diag">${on?`繼續鑑定（${S.diag.res.length}/50）`:'開始鑑定'}</button>`)}
+function diagQ(){const d=S.diag,i=d.res.length;if(i>=d.list.length){endDiag();view='result';render();return scrollTo(0,0)}
   const q=d.list[i],x=W.get(q.w);if(!cur||cur.w!==q.w||cur.t!=='diag'+i)cur={w:q.w,t:'diag'+i,op:choices(x,q.t)};
-  const zh=q.t!=='C',ask=q.t==='R'?`<div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div>`:q.t==='L'?hearBtn(x.w):sent(x,true);
-  paint(`<div class="prog"><div class="bar"><i style="width:${i/d.list.length*100}%"></i></div><b>${i+1}/50</b></div>
-<div class="panel"><div class="tag">${{R:'認讀：選中文意思',L:'聽辨：聽發音，選中文意思',C:'克漏字：選出空格的字'}[q.t]}</div>${ask}</div>
-<div class="opts">${cur.op.map((y,j)=>`<button class="opt" data-a="dpick" data-v="${j}">${esc(zh?y.zh:y.w)}</button>`).join('')}</div>
-<button class="btn ghost" data-a="dpick" data-v="-1">不知道</button>`,true);
-  if(q.t==='L'&&cur.said!==i){cur.said=i;sayEn(x.w)}}
-const hearBtn=w=>`<button class="hear say" data-a="say" data-v="${esc(w)}" aria-label="重播發音">${SPK}再聽一次</button>`;
+  const lab=cur.op.map(y=>q.t!=='C'?y.zh:y.w),ask=q.t==='R'?`<div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div>`:q.t==='L'?hearBtn(x.w):sent(x,true);
+  paint(`<div class="prog"><div class="bar"><i style="width:${i/d.list.length*100}%"></i></div><b>第 ${i+1} / 共 50 題</b>${mini()}</div>
+<div class="panel"><div class="tag" id="dt">${{R:'認讀：選中文意思',L:'聽辨：聽發音，選中文意思',C:'克漏字：選出空格的字'}[q.t]}</div>${ask}</div>
+<div class="opts in">${lab.map((s,j)=>`<button class="opt" data-a="dpick" data-v="${j}">${esc(s)}</button>`).join('')}</div>`,true,'<button class="btn ghost" data-a="dpick" data-v="-1">不知道</button>',true);
+  arm();if(q.t==='L'&&cur.said!==i){cur.said=i;sayEn(x.w)}}
+const hearBtn=w=>`<button class="hear say${ttsOK?'':' first'}${playing?' on':''}" data-a="say" data-v="${esc(w)}">${SPK}<span>${hearText()}</span></button>`;
 const sent=(x,blank)=>`<p class="ex">${esc(x.ex).replace(/\[(.+?)\]/,blank?'<span class="gap">&nbsp;</span>':'<b>$1</b>')}</p><p class="dim">${esc(x.tr)}</p>`;
 function groupBars(diag){const r=rates();return (diag?S.order:GROUPS).map(g=>{const n=byG[g].length,p=diag?Math.round(r[g]*100):pc(byG[g].filter(x=>mastered(x.w)).length,n);
   return `<div class="gbar"><span>${FAC[g].t}</span><div class="bar"><i style="width:${p}%;${diag&&p<40?'background:var(--pink)':''}"></i></div><span>${diag?'約 '+p+'%':byG[g].filter(x=>mastered(x.w)).length+'/'+n}</span></div>`}).join('')}
-function result(){const n=gap();paint(`<div class="panel"><h3>鑑定結果</h3><div class="pct">${n}<small style="font-family:var(--tc);font-weight:900"> 字</small></div><p>${WORDS.length} 個基本字裡，估計還有這麼多字要收服。</p><p class="dim">50 題抽樣的估計值，開戰後會越來越準。</p></div>
-<div class="panel"><h3>各組強弱（弱的先打）</h3>${groupBars(true)}</div>
-${n>600?`<div class="panel"><h3>建議：每天新字 20 個</h3><p style="margin-bottom:12px">缺口超過 600 字，每天 20 個會比較來得及。之後隨時可以在戰報頁改。</p><div class="row"><button class="btn ${S.set.per===20?'teal':'ghost'}" data-a="per" data-v="20">每天 20</button><button class="btn ${S.set.per===15?'teal':'ghost'}" data-a="per" data-v="15">每天 15</button></div></div>`:''}
-<button class="btn big" data-a="go" data-v="home">替身覺醒！</button>`,true)}
+function result(){const n=gap(),rec=n>600?20:15;paint(`<div class="panel"><h3>鑑定結果</h3><div class="pct">${n}<small style="font-family:var(--tc);font-weight:900"> 字</small></div><p>${WORDS.length} 個基本字裡，估計還有這麼多字要收服。</p><p class="dim">50 題抽樣的估計值，開戰後會越來越準。</p></div>
+<div class="panel"><h3>建議：每天新字 ${rec} 個</h3><p style="margin-bottom:12px">${rec===20?'缺口超過 600 字，每天 20 個比較來得及。':'照這個缺口，每天 15 個就夠了。'}已經幫你選好，之後可以在戰報頁改。</p><div class="row">${[15,20].map(v=>`<button class="btn ${S.set.per===v?'teal':'ghost'}" style="margin:0" data-a="per" data-v="${v}" aria-pressed="${S.set.per===v}">每天 ${v}${S.set.per===v?' ✓':''}</button>`).join('')}</div></div>
+<div class="panel"><h3>各組強弱（弱的先打）</h3>${groupBars(true)}</div>`,true,`<button class="btn big" data-a="go" data-v="home">替身覺醒！</button>`)}
 
 function abil(){const s=S.stat,a=([x,n])=>n?x/n:0,sec=s.time[1]?s.time[0]/s.time[1]/1000:0,st=streak(),wk=weekNew();
   return [['破壞力',a(s.read),s.read[1]?pc(...s.read)+'%':'—'],['速度',sec?Math.max(.05,Math.min(1,(12-sec)/9)):0,sec?sec.toFixed(1)+'秒':'—'],['射程',a(s.listen),s.listen[1]?pc(...s.listen)+'%':'—'],['持續力',Math.min(1,st/30),st+'天'],['精密性',a(s.cloze),s.cloze[1]?pc(...s.cloze)+'%':'—'],['成長性',Math.min(1,wk/(S.set.per*7)),wk+'字']]}
@@ -1562,72 +1629,93 @@ function radar(){const A=abil(),P=(i,r)=>{const t=-Math.PI/2+i*Math.PI/3;return 
 ${[84,63,42,21].map(r=>`<polygon points="${poly(r)}" fill="${r===84?'#15101f':'none'}" stroke="#5b4788" stroke-width="${r===84?3:1}"/>`).join('')}
 <polygon points="${poly(i=>8+76*A[i][1])}" fill="#ff3d86" fill-opacity=".6" stroke="#ffd02e" stroke-width="3" stroke-linejoin="round"/>
 ${A.map((a,i)=>{const [x,y]=P(i,i%3?112:102);return `<text x="${x}" y="${y}" text-anchor="middle" fill="#fff8e7" font-size="15" font-weight="900">${a[0]} <tspan fill="#ffd02e">${a[2]==='—'?'?':L(a[1])}</tspan></text><text x="${x}" y="${y+16}" text-anchor="middle" fill="#b9adcf" font-size="13">${a[2]}</text>`}).join('')}</svg>`}
-function home(){const m=WORDS.filter(x=>mastered(x.w)).length,g=curGroup(),live=runLive(),fin=(S.days[today()]||{}).f,due=dueList().length,b=batch(),nn=g?Math.min(b,unseen(g).length):0;
-  const p=m/WORDS.length*100;
-  paint(`<div class="panel stand">${hero()}<div class="cap"><div class="nm"><small>替身</small>單字守望者</div><div style="text-align:right"><div class="pct">${p<10?p.toFixed(1):Math.floor(p)}<small>%</small></div><div style="font-weight:700;font-size:14px">完整度　精熟 ${m}/${WORDS.length}</div></div></div></div>
-${live?`<button class="btn big" data-a="resume">繼續戰鬥</button>`:fin?`<div class="panel"><h2>今日戰線已守住</h2><p class="dim">明天見，或是趁勢超前。</p></div>${nn?`<button class="btn teal" data-a="extra">再來 ${nn} 個<small>${FAC[g].t}</small></button>`:''}${due?`<button class="btn" data-a="start">複習到期的字</button>`:''}`
- :nn||due?`<button class="btn big" data-a="start">開戰！</button>`:`<div class="panel"><h2>今天沒有要打的字</h2><p class="dim">休息也是戰術。</p></div>`}
-${g&&b?`<div class="panel"><h3>目前戰場：${FAC[g].n}</h3><p class="dim">第 ${phase().id} 階段・${phase().name}</p><p>${FAC[g].t}，還有 ${unseen(g).length} 個沒見過的字。</p>${!fin&&!live?`<p class="dim">今天：新字 ${nn} 個${due?`、複習 ${due} 張`:''}${S.set.half?'（減量中）':''}</p>`:''}</div>`:g?'<div class="panel"><h3>考前最後一週</h3><p>不進新字，只複習。</p></div>':'<div class="panel"><h3>全部勢力都交過手了</h3><p>接下來靠複習把它們留住。</p></div>'}
-<div class="panel"><h3>替身能力值</h3>${radar()}</div>`)}
+function home(){const m=WORDS.filter(x=>mastered(x.w)).length,g=curGroup(),live=runLive(),fin=(S.days[today()]||{}).f,due=dueList().length,b=batch(),nn=g?Math.min(b,unseen(g).length):0,R=S.run;
+  const p=m/WORDS.length*100,num=n=>`<span class="big">${n}</span>`;
+  const mis=live?`<h3>戰鬥進行中</h3><h2>${FAC[W.get(R.q[R.i].w).g].t}</h2><p>打到第${num(R.i+1)}張，共${num(R.q.length)}張</p>`
+   :fin?`<h3>今日戰線已守住</h3><h2>連續 ${streak()} 天</h2><p>${nn?`想趁勢超前，下一批是${FAC[g].t}，新字${num(nn)}個`:'明天見。'}</p>`
+   :nn||due?`<h3>今天的戰場</h3><h2>${nn?FAC[g].t:'只有複習'}</h2><p>${nn?`新字${num(nn)}個`:''}${nn&&due?'，':''}${due?`複習${num(due)}張`:''}</p><p class="dim">${nn?`敵方：${FAC[g].n}。這組還有 ${unseen(g).length} 個沒見過。`:''}${S.set.half?'減量模式中。':''}</p>`
+   :`<h3>今天沒有要打的字</h3><h2>休息也是戰術</h2>`;
+  const dock=live?`<button class="btn big" data-a="resume">繼續戰鬥</button>`:fin?(nn?`<button class="btn teal" data-a="extra">再來 ${nn} 個</button>`:'')+(due?`<button class="btn" data-a="start">複習到期的字</button>`:''):nn||due?`<button class="btn big" data-a="start">開戰！</button>`:'';
+  paint(`<div class="panel mission">${mis}</div>
+<div class="panel stand">${hero()}<div class="cap"><div class="nm"><small>替身</small>單字守望者</div><div style="text-align:right"><div class="pct">${p<10?p.toFixed(1):Math.floor(p)}<small>%</small></div><div style="font-weight:700;font-size:14px">完整度　精熟 ${m}/${WORDS.length}</div></div></div></div>
+<div class="panel"><h3>替身能力值</h3>${radar()}</div><p class="dim" style="text-align:center">第 ${phase().id} 階段・${phase().name}</p>`,false,dock)}
 
 /* 戰鬥 */
-function foeBox(x,hid){const f=FAC[x.g],c=C(x.w);return `<div class="arena ${hid?'hid':''}" style="--c:${hid?'#4a3870':f.c}"><div class="info">${hid?'？？？<small>敵方使者接近中</small>':esc(x.foe)+`<small>${f.n}・威脅級 ${threat(c)}</small>`}</div>${pic(x.g,.58,hid)}<div class="sfx">${hid?'…………':f.s}</div></div>`}
-const threat=c=>{const l=c?c.l:0;return l>=5?'S':l>=3?'A':l===2?'B':l===1?'C':'D'};
-function battle(){const R=S.run;if(!R||R.date!==today()){view='home';return home()}
+/* mode: q 出題前（遮名遮字）、s 覺醒懸念（剪影＋敵人名）、o 揭曉；flash=剛揭曉，擬聲字播一次就移除 */
+function foeBox(x,mode,flash){const f=FAC[x.g],ar=innerHeight<640?.44:.58;
+  return `<div class="arena${mode==='o'?'':' hid'}" style="aspect-ratio:1/${ar}">${flash?`<div class="reveal" style="position:absolute;inset:0">${look(x,ar,false)}</div>`:look(x,ar,mode!=='o')}${mode==='q'?'':thr(x)}<div class="info">${mode==='q'?'？？？<small>敵方使者接近中</small>':esc(x.foe)+`<small>${f.n}・威脅級 ${threat(x)}</small>`}</div>${seal(x,mode==='q')}${flash?`<div class="sfx">${f.s}</div>`:''}</div>`}
+const dropSfx=()=>{foeT=setTimeout(()=>{const s=$('.arena .sfx');if(s)s.remove()},900)};
+const wordBox=(x,alt)=>`<div class="row" style="align-items:center"><div><div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div>${alt&&x.alt?`<div class="dim">也寫作 ${esc(x.alt)}</div>`:''}<div class="zh">${esc(x.zh)} <span class="dim">${POS[x.pos]}</span></div></div><button class="say${playing?' on':''}" data-a="say" data-v="${esc(x.w)}" aria-label="聽發音">${SPK}</button></div>${sent(x)}`;
+function battle(flash){const R=S.run;if(!R||R.date!==today()){view='home';return home()}
+  while(R.i<R.q.length&&R.q[R.i].m==='k'&&captured(R.q[R.i].w)&&!(cur&&cur.i===R.i))R.i++; /* 秒殺後離開再回來，跳過已完成的 */
   if(R.i>=R.q.length){if(!R.end){R.end=true;day().f=1;save()}view='settle';return settle()}
-  const q=R.q[R.i],x=W.get(q.w);
-  const bar=`<div class="prog"><button class="x" data-a="go" data-v="home" aria-label="離開戰鬥">✕</button><div class="bar"><i style="width:${R.i/R.q.length*100}%"></i></div></div>`;
-  if(q.m==='a'){cur=null;paint(bar+foeBox(x,false)+`<div class="panel"><div class="tag">覺醒・新字</div><div class="row" style="align-items:center"><div><div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div>${x.alt?`<div class="dim">也寫作 ${esc(x.alt)}</div>`:''}<div class="zh">${esc(x.zh)} <span class="dim">${POS[x.pos]}</span></div></div><button class="say" data-a="say" data-v="${esc(x.w)}" aria-label="播放發音">${SPK}</button></div>${sent(x)}</div>
-<button class="btn" data-a="met">記下了，下一個</button>${q.f?'':'<button class="btn ghost" data-a="know">早就會了<small>考一題證明</small></button>'}`,true);return}
-  if(!cur||cur.i!==R.i||cur.w!==q.w){const c=C(q.w);let L=canListen(x)&&(c?c.t!=='L':rnd(2)===0);
-    const kind=L?'L':c&&c.b>=2&&!q.re?'D':'C';cur={i:R.i,w:q.w,kind,op:choices(x,kind),pick:null};T0=Date.now()}
-  const zh=cur.kind==='L',done=cur.pick!==null,ok=done&&cur.op[cur.pick]===x;
-  paint(bar+foeBox(x,!done)+`<div class="panel">${done?`<div class="verdict" style="color:var(${ok?'--teal':'--red'})">${ok?'命中！':'被閃開了，看清楚它的真面目'}</div><div class="row" style="align-items:center"><div><div class="word${x.w.length>12?' long':''}">${esc(x.w)}</div><div class="zh">${esc(x.zh)}</div></div><button class="say" data-a="say" data-v="${esc(x.w)}" aria-label="播放發音">${SPK}</button></div>${sent(x)}`
-   :`<div class="tag">${q.m==='k'?'證明一下・':q.re?'再戰・':''}${zh?'聽發音，選中文意思':cur.kind==='D'?'小心混淆，選出空格的字':'選出空格的字'}</div>${zh?hearBtn(x.w):sent(x,true)}`}</div>
-${done&&ok?'':`<div class="opts">${cur.op.map((y,j)=>`<button class="opt ${done?(y===x?'ok':j===cur.pick?'no':''):''}" ${done?'disabled':''} data-a="pick" data-v="${j}">${esc(zh?y.zh:y.w)}${done&&j===cur.pick&&y!==x?` <small>＝${esc(zh?y.w:y.zh)}</small>`:''}</button>`).join('')}</div>`}
-${!done?'':q.m==='k'?`<button class="btn" data-a="kend">${ok?'確認收服':'好，重新認識它'}</button>`:!ok?`<button class="btn red" data-a="grade" data-v="0">再戰一次<small>等一下還會遇到它</small></button>`:`<div class="row grade"><button class="btn red" data-a="grade" data-v="0">忘記了</button><button class="btn" data-a="grade" data-v="1">有點難</button><button class="btn teal" data-a="grade" data-v="2">記住了</button></div>`}`,true);
-  if(zh&&!done&&!cur.said){cur.said=true;sayEn(x.w)}}
-function pick(j){if(!cur||cur.pick!==null)return;const R=S.run,q=R.q[R.i],x=W.get(q.w),ok=cur.op[j]===x;cur.pick=j;
-  const s=S.stat[{L:'listen',C:'read',D:'cloze'}[cur.kind]];s[1]++;if(ok)s[0]++;
-  S.stat.time[0]+=Math.min(30000,Date.now()-T0);S.stat.time[1]++;day().a++;ok?R.ok++:R.no++;
-  if(C(q.w))C(q.w).t=cur.kind==='L'?'L':'R';
-  combo=ok?combo+1:0;battle();save();scrollTo(0,0);
-  if(cur.kind!=='L')sayEn(x.w);else hush();
-  if(combo>=2){fx(combo)}}
+  const q=R.q[R.i],x=W.get(q.w),kill=q.m==='k';
+  const bar=`<div class="prog"><button class="x" data-a="go" data-v="home" aria-label="離開戰鬥">✕</button><div class="bar"><i style="width:${R.i/R.q.length*100}%"></i></div><b>第 ${R.i+1} / 共 ${R.q.length} 張</b>${mini()}</div>`;
+  arm();
+  if(q.m==='a'){if(!cur||!cur.aw||cur.i!==R.i||cur.w!==q.w)cur={aw:true,i:R.i,w:q.w,rev:false};
+    paint(bar+foeBox(x,cur.rev?'o':'s',flash)+`<div class="panel"><div class="tag">${cur.rev?'真面目揭曉':q.f?'沒秒殺成，沒關係，照常認識它':'覺醒・新字'}</div>${wordBox(x,true)}</div>`,true,
+     cur.rev?'<button class="btn" data-a="next">下一張</button>':(q.f?'':'<button class="btn ghost sub" data-a="know">秒殺挑戰<small>早就會了？5 秒一題</small></button>')+'<button class="btn" data-a="met">記下了</button>',true);
+    if(flash)dropSfx();return}
+  if(!cur||cur.aw||cur.i!==R.i||cur.w!==q.w){const c=C(q.w),L=canListen(x)&&(c?c.t!=='L':rnd(2)===0);
+    const kind=L?'L':kill||(c&&c.b>=2&&!q.re)?'D':'C';cur={i:R.i,w:q.w,kind,op:choices(x,kind),pick:null};T0=Date.now()}
+  const zh=cur.kind==='L',done=cur.pick!==null,ok=done&&cur.op[cur.pick]===x,lab=cur.op.map(y=>zh?y.zh:y.w);
+  paint(bar+foeBox(x,done?'o':'q',flash)+(kill&&!done?'<div class="fuse" role="timer" aria-label="限時 5 秒"><i></i></div>':'')+`<div class="panel">${done?`<div class="verdict" style="color:var(${ok?'--teal':'--red'})">${kill?'秒殺！直接精熟':ok?'命中！':'被閃開了，看清楚它的真面目'}</div>${wordBox(x)}`
+   :`<div class="tag">${kill?'秒殺挑戰・5 秒・':q.re?'隊尾再戰・':''}${zh?'聽發音，選中文意思':cur.kind==='D'?'小心混淆，選出空格的字':'選出空格的字'}</div>${zh?hearBtn(x.w):sent(x,true)}`}</div>
+${done&&ok?'':`<div class="opts${done?'':' in'}">${cur.op.map((y,j)=>`<button class="opt ${done?(y===x?'ok':j===cur.pick?'no':''):''}" ${done?'disabled':''} data-a="pick" data-v="${j}">${esc(lab[j])}${done&&j===cur.pick&&y!==x?` <small>＝${esc(zh?y.w:y.zh)}</small>`:''}</button>`).join('')}</div>`}`,true,
+   !done?'':kill?'<button class="btn" data-a="next">下一張</button>':!ok?`<button class="btn red sub" data-a="grade" data-v="0">排回隊尾再戰<small>今天最後再考一次，明天也會再來</small></button>`
+    :[['red','忘記了'],['','有點難'],['teal','記住了']].map(([c,n],g)=>`<button class="btn ${c} sub" data-a="grade" data-v="${g}">${n}<small>${whenText(q,g)}</small></button>`).join(''),true);
+  if(flash)dropSfx();
+  if(!done&&!cur.said){const me=cur;cur.said=true;if(zh){sayEn(x.w,()=>startFuse(me));if(kill)setTimeout(()=>{if(ttsOK&&!playing)startFuse(me)},2500)}else if(kill)setTimeout(()=>startFuse(me),300)}}
+/* 秒殺倒數：聽力題等發音播完才開始算 */
+let fuseT=0;function stopFuse(){clearTimeout(fuseT);fuseT=0}
+function startFuse(me){const R=S.run;if(cur!==me||me.lit||me.pick!==null||view!=='battle'||!R.q[R.i]||R.q[R.i].m!=='k')return;me.lit=true;const e=$('.fuse');if(e)e.classList.add('on');
+  stopFuse();fuseT=setTimeout(()=>{if(cur===me&&me.pick===null)killFail()},5000)}
+/* 失敗不計入正確率、不斷連擊，回到覺醒流程 */
+function killFail(){const q=S.run.q[S.run.i];stopFuse();q.m='a';q.f=true;cur=null;save();battle();sayEn(q.w);scrollTo(0,0)}
+function pick(j){if(!cur||cur.pick!==null)return;const R=S.run,q=R.q[R.i],x=W.get(q.w),ok=cur.op[j]===x;stopFuse();
+  if(q.m==='k'){if(!ok)return killFail();cur.pick=j;R.ok++;markKnown(q.w)}
+  else{cur.pick=j;const s=S.stat[{L:'listen',C:'read',D:'cloze'}[cur.kind]];s[1]++;if(ok)s[0]++;
+    S.stat.time[0]+=Math.min(30000,Date.now()-T0);S.stat.time[1]++;day().a++;ok?R.ok++:R.no++;
+    if(C(q.w))C(q.w).t=cur.kind==='L'?'L':'R'}
+  combo=ok?combo+1:0;battle(true);save();scrollTo(0,0);
+  if(cur&&cur.kind!=='L')sayEn(x.w);else hush();
+  if(combo>=2)fx(combo)}
 function fx(n){const k=Math.min(5,n),sp=[[0,0],[-24,-22],[24,-13],[-22,18],[23,25]];
   $('#fx').innerHTML=`<div class="combo">${sp.slice(0,k).map(([x,y],i)=>`<p style="font-size:${[62,42,46,40,50][i]}px;left:calc(50% + ${x}vw - 2em);top:calc(42% + ${y}vh);animation-delay:${i*.09}s">歐啦！</p>`).join('')}<em>${n} HIT!</em></div>`;
-  app.classList.remove('shake');void app.offsetWidth;app.classList.add('shake');clearTimeout(fx.t);fx.t=setTimeout(()=>{$('#fx').innerHTML='';app.classList.remove('shake')},1000)}
-function next(){S.run.i++;cur=null;save();battle();const q=S.run.q[S.run.i];if(q&&q.m==='a'&&view==='battle')sayEn(q.w);scrollTo(0,0)}
-function settle(){const R=S.run;if(!R)return go('home');const g=curGroup(),n=g?Math.min(batch(),unseen(g).length):0,t=R.ok+R.no,chips=l=>l.map(w=>`<span>${esc(w)} ${esc(W.get(w).zh.split('；')[0])}</span>`).join('');
-  paint(`<div class="panel stand">${hero()}<div class="cap" style="display:block;text-align:center"><div class="sfx" style="font-size:40px;line-height:1.2">戰鬥結束！</div></div><p style="font-weight:700;text-align:center;padding-bottom:8px">連續 ${streak()} 天守住戰線</p></div>
-<div class="panel"><div class="nums"><div><b>${R.learn.length}</b>新學的字</div><div><b>${R.cap.length}</b>這場收服</div><div><b>${t?pc(R.ok,t)+'%':'—'}</b>命中率</div><div><b>${gap()}</b>估計剩餘缺口</div></div></div>
-${R.cap.length?`<div class="panel"><h3>收服名單</h3><div class="chips">${chips(R.cap)}</div></div>`:''}
-${R.bad.length?`<div class="panel"><h3>明天再戰</h3><div class="chips">${chips(R.bad)}</div></div>`:''}
-${n?`<button class="btn teal" data-a="extra">再來 ${n} 個<small>${FAC[g].t}</small></button>`:''}<button class="btn" data-a="go" data-v="home">收工，回戰線</button>`,true)}
+  app.classList.remove('shake');void app.offsetWidth;app.classList.add('shake');clearTimeout(fx.t);fx.t=setTimeout(clearFx,1000)}
+function next(){clearFx();stopFuse();hush();S.run.i++;cur=null;save();battle();const q=S.run.q[S.run.i];if(q&&q.m==='a'&&view==='battle')sayEn(q.w);scrollTo(0,0)}
+function settle(){const R=S.run;if(!R)return go('home');const g=curGroup(),n=g?Math.min(batch(),unseen(g).length):0,t=R.ok+R.no,K=R.kill,cap=R.cap.filter(w=>!K.includes(w)),chips=l=>l.map(w=>`<span>${esc(w)} ${esc(W.get(w).zh.split('；')[0])}</span>`).join('');
+  paint(`<div class="panel stand" style="text-align:center"><div style="max-width:210px;margin:auto">${hero()}</div><div class="cap" style="display:block"><div class="sfx" style="font-size:38px;line-height:1.2">戰鬥結束！</div><b>連續 ${streak()} 天守住戰線</b></div></div>
+<div class="panel"><div class="nums"><div><b>${R.learn.length}</b>新學的字</div><div><b>${K.length}</b>今日秒殺</div><div><b>${cap.length}</b>連對收服</div><div><b>${t?pc(R.ok,t)+'%':'—'}</b>命中率</div></div><p class="dim" style="margin-top:10px">估計剩餘缺口 ${gap()} 字</p></div>
+${K.length?`<div class="panel"><h3>秒殺名單</h3><div class="chips">${chips(K)}</div></div>`:''}
+${cap.length?`<div class="panel"><h3>收服名單</h3><div class="chips">${chips(cap)}</div></div>`:''}
+${R.bad.length?`<div class="panel"><h3>明天再戰</h3><div class="chips">${chips(R.bad)}</div></div>`:''}`,true,`${n?`<button class="btn teal sub" data-a="extra">再來 ${n} 個<small>${FAC[g].t}</small></button>`:''}<button class="btn" data-a="go" data-v="home">收工</button>`)}
 
 /* 圖鑑 */
-function codex(){if(sub)return facPage(sub);paint(`<div class="panel"><h2>敵方圖鑑</h2><p class="dim">連對 2 次就能收服。整組收服，解鎖勢力首領的大圖卡。</p></div>`+GROUPS.map(g=>{const n=byG[g].filter(x=>captured(x.w)).length,t=byG[g].length;
-  return `<button class="fac" data-a="fac" data-v="${g}" style="--c:${n===t?FAC[g].c:'#4a3870'}"><i class="th">${pic(g,1,n<t)}</i><span>${FAC[g].n}<small>${FAC[g].t}・收服 ${n}/${t}</small><div class="bar" style="margin-top:5px"><i style="width:${n/t*100}%"></i></div></span></button>`}).join(''))}
+const facSeal=g=>`<div class="seal zh s${g%2?0:2}" style="--v:${facCol(g)}"><span>${FAC[g].y}</span></div>`;
+function codex(){if(sub)return facPage(sub);paint(`<div class="panel" style="padding:10px 14px"><h2>敵方圖鑑・12 勢力</h2><p class="dim">連對 2 次或秒殺就能收服。</p></div><div class="facs">`+GROUPS.map(g=>{const n=byG[g].filter(x=>captured(x.w)).length,t=byG[g].length;
+  return `<button class="fac" data-a="fac" data-v="${g}" style="--v:${facCol(g)}"><div class="th">${facPic(g,.82,n<t)}${facSeal(g)}</div>${FAC[g].n}<small>${FAC[g].t}</small><small>${n}/${t}</small></button>`}).join('')+'</div>')}
+/* 單字格：沒遇過只給首字母，遇過未收服顯示單字＋剪影，收服點亮 */
 function facPage(g){const f=FAC[g],n=byG[g].filter(x=>captured(x.w)).length,all=n===byG[g].length;
   paint(`<button class="btn ghost" data-a="go" data-v="codex">回 12 勢力</button><div class="panel"><h2>${f.n}</h2><p>${f.t}・收服 ${n}/${byG[g].length}</p></div>
-<div class="ecard rep" style="--c:${f.c}">${pic(g,1.25,!all)}<div class="sfx">${f.s}</div></div>
+<div class="ecard rep" style="--c:${f.c}">${facPic(g,1.25,!all)}${facSeal(g)}</div>
 <button class="btn ${all?'':'ghost'}" data-a="boss" data-v="${g}">${all?'看首領大圖卡':`首領未現身，還差 ${byG[g].length-n} 個`}</button>
-<div class="grid">${byG[g].map(x=>{const c=captured(x.w);return `<button class="cell ${c?'':'off'}" style="--c:${f.c}" data-a="card" data-v="${esc(x.w)}" ${c?'':'disabled'}>${pic(g,1.3,!c)}<span>${c?esc(x.w):'？？？'}</span></button>`}).join('')}</div>`)}
+<div class="grid">${byG[g].map(x=>{const c=captured(x.w);return `<button class="cell ${c?'':'off'}" style="--c:${f.c}" data-a="card" data-v="${esc(x.w)}" ${c?'':'disabled'}>${look(x,1.3,!c)}${seal(x)}${thr(x)}<span>${c||C(x.w)?esc(x.w):esc(x.w[0])+'＿＿'}</span></button>`}).join('')}</div>`)}
 function hint(x){const l=WORDS.filter(y=>y!==x&&y.w.length>2&&x.w.length>2&&!clash(x,y)).map(y=>[alike(x,y),y]).sort((a,b)=>a[0]-b[0])[0];
   return l&&l[0]<=.2?`別跟 ${l[1].w}（${l[1].zh.split('；')[0]}）搞混。`:`想起這句就認得出它：${x.ex.replace(/[[\]]/g,'')}`}
 function openCard(w){const x=W.get(w),f=FAC[x.g],c=C(w);if(!x||!captured(w))return;
-  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="ecard" style="--c:${f.c}">${pic(x.g,1.7)}<div class="sfx">${f.s}</div><div class="bd"><div class="en">${esc(x.foe)}</div><div class="row" style="align-items:center;margin-top:8px"><div><div class="word${w.length>12?' long':''}">${esc(w)}</div><div class="zh" style="color:var(--ink)">${esc(x.zh)}</div></div><button class="say" data-a="say" data-v="${esc(w)}" aria-label="播放發音">${SPK}</button></div>
-<div class="kv"><b>勢力</b><span>${f.n}（${f.t}）</span><b>威脅級</b><span>${threat(c)}${c.l?`・讓你失手 ${c.l} 次`:''}</span><b>弱點</b><span>${esc(hint(x))}</span><b>狀態</b><span>${c.k?'已收服（早就會了）':mastered(w)?'已收服・精熟':'已收服'}</span></div></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
+  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="ecard" style="--c:${f.c}">${look(x,1.7,false,1.6)}${thr(x)}${seal(x)}<div class="bd"><div class="en">${esc(x.foe)}</div><div class="row" style="align-items:center;margin-top:8px"><div><div class="word${w.length>12?' long':''}">${esc(w)}</div><div class="zh" style="color:var(--ink)">${esc(x.zh)}</div></div><button class="say" data-a="say" data-v="${esc(w)}" aria-label="播放發音">${SPK}</button></div>
+<div class="kv"><b>勢力</b><span>${f.n}（${f.t}）</span><b>威脅級</b><span>${threat(x)}${c.l?`・讓你失手 ${c.l} 次`:''}</span><b>弱點</b><span>${esc(hint(x))}</span><b>狀態</b><span>${c.k===1?'秒殺收服・精熟':c.k?'已收服（鑑定時就會）':mastered(w)?'已收服・精熟':'已收服'}</span></div></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
 function boss(g){const f=FAC[g];if(!byG[g].every(x=>captured(x.w)))return;
-  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="ecard full" style="--c:${f.c}">${pic(g,0)}<div class="sfx" style="font-size:46px">${f.s}</div><div class="bd"><div class="en" style="font-size:29px">${f.n}・首領</div><p>${f.t}的 ${byG[g].length} 名使者全數收服。這個勢力已經歸順單字守望者。</p></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
+  $('#modal').innerHTML=`<div class="modal" data-a="close"><div><div class="ecard full" style="--c:${f.c}">${pic(g,0)}${facSeal(g)}<div class="bd"><div class="en" style="font-size:29px">${f.n}・首領</div><p>${f.t}的 ${byG[g].length} 名使者全數收服。這個勢力已經歸順單字守望者。</p></div></div><button class="btn" data-a="close">關閉</button></div></div>`}
 
 /* 戰報：家長／老師檢視 */
-function report(){const s=S.stat,a=x=>x[1]?`${pc(...x)}%<small>（${x[1]} 題）</small>`:'—',m=WORDS.filter(x=>mastered(x.w)).length;
+function report(){const s=S.stat,a=x=>x[1]?`${pc(...x)}%<small>（${x[1]} 題對 ${x[0]} 題）</small>`:'還沒有作答',m=WORDS.filter(x=>mastered(x.w)).length;
   const sw=(k,v,on)=>`<button class="sw ${on?'on':''}" data-a="${k}" data-v="${v}" aria-pressed="${!!on}">${on?'開':'關'}</button>`;
   paint(`<div class="panel"><h2>戰報</h2><p class="dim">給家長和老師看的進度。</p></div>
 <div class="panel"><div class="nums"><div><b>${gap()}<small> 字</small></b>估計缺口</div><div><b>${m}<small> 字</small></b>已精熟</div><div><b>${streak()}<small> 天</small></b>連續天數</div><div><b>${weekNew()}<small> 字</small></b>近 7 天新學</div></div></div>
-<div class="panel"><h3>正確率</h3><div class="kv" style="margin-top:0"><b>認讀</b><span>${a(s.read)}</span><b>聽力</b><span>${a(s.listen)}</span><b>克漏字</b><span>${a(s.cloze)}</span><b>平均作答</b><span>${s.time[1]?(s.time[0]/s.time[1]/1000).toFixed(1)+' 秒':'—'}</span></div><p class="dim" style="margin-top:8px">含鑑定成績。克漏字是熟字的易混淆題，所以通常比較低。</p></div>
-<div class="panel"><h3>各組完成度（已精熟）</h3>${groupBars(false)}<p class="dim">精熟：複習間隔已到 14 天以上，或原本就會。</p></div>
+<div class="panel"><h3>正確率</h3><div class="kv" style="margin-top:0"><b>認讀</b><span>${a(s.read)}</span><b>聽力</b><span>${a(s.listen)}</span><b>克漏字</b><span>${a(s.cloze)}</span><b>平均作答</b><span>${s.time[1]?(s.time[0]/s.time[1]/1000).toFixed(1)+' 秒':'—'}</span></div><p class="dim" style="margin-top:8px">三種題型分開計算，含鑑定成績，不含秒殺挑戰。克漏字是熟字的易混淆題，所以通常比較低。</p></div>
+<div class="panel"><h3>各組完成度（已精熟）</h3>${groupBars(false)}<p class="dim">精熟：複習間隔已到 14 天以上、秒殺成功，或鑑定時就會。</p></div>
 <div class="panel"><h3>設定</h3>
 <div class="set"><span>段考減量模式<small>新字減半，複習照常</small></span>${sw('half','',S.set.half)}</div>
 <div class="set"><span>每天新字<small>缺口超過 600 字建議 20</small></span><button class="sw" data-a="per" data-v="${S.set.per===15?20:15}">${S.set.per} 個</button></div></div>
@@ -1640,15 +1728,19 @@ const msg=(t,bad)=>{const e=$('#xm');if(e){e.textContent=t;e.className='msg'+(ba
 /* ========== 操作 ========== */
 const ACT={go,
  diag(){if(!S.diag)makeDiag();view='diag';cur=null;diagQ();scrollTo(0,0)},
- dpick(v){const d=S.diag;if(view!=='diag'||d.done)return;const j=+v;d.res.push(j<0?2:cur.op[j].w===d.list[d.res.length].w?1:0);cur=null;hush();save();diagQ();scrollTo(0,0)},
+ dpick(v){const d=S.diag;if(view!=='diag'||d.done||!cur||cur.fb)return;const j=+v,me=cur,ok=j>=0&&cur.op[j].w===cur.w;cur.fb=true;d.res.push(j<0?2:ok?1:0);day().a++;hush();save();
+  const t=$('#dt');t.textContent=j<0?'先放過它':ok?'命中！':'被閃開了';t.className='tag '+(j<0?'':ok?'hit':'miss');
+  document.querySelectorAll('#app .opt,#dock .btn').forEach(b=>{b.disabled=true;if(j>=0&&b.dataset.v===v)b.classList.add(ok?'hit':'miss')});
+  if(j>=0&&!ok)app.classList.add('shake');
+  setTimeout(()=>{app.classList.remove('shake');if(cur===me&&view==='diag'){cur=null;diagQ();scrollTo(0,0)}},480)},
  per(v){S.set.per=+v;save();render()},
  start(){startRun(false);combo=0;cur=null;view='battle';enter()},
  extra(){startRun(true);combo=0;cur=null;view='battle';enter()},
  resume(){combo=0;cur=null;view='battle';enter()},
- say(v){sayEn(v)},
- met(){next()},
- know(){const R=S.run,q=R.q[R.i];if(q.m!=='a')return;q.m='k';cur=null;save();battle();scrollTo(0,0)},
- kend(){const R=S.run,q=R.q[R.i];if(cur.op[cur.pick].w===q.w){markKnown(q.w);next()}else{q.m='a';q.f=true;cur=null;save();battle();sayEn(q.w);scrollTo(0,0)}},
+ say(v){const me=cur;sayEn(v,()=>{if(me)startFuse(me)})}, /* 自動播放被擋時，點播放後才開始倒數 */
+ met(){if(cur&&cur.aw&&!cur.rev){cur.rev=true;battle(true);scrollTo(0,0)}},
+ next(){const R=S.run,q=R.q[R.i];if(cur&&((cur.aw&&cur.rev)||(q.m==='k'&&cur.pick!==null)))next()},
+ know(){const R=S.run,q=R.q[R.i];if(q.m!=='a'||q.f)return;hush();q.m='k';cur=null;save();battle();scrollTo(0,0)},
  pick(v){pick(+v)},
  grade(v){if(!cur||cur.pick===null)return;const R=S.run,q=R.q[R.i],t=cur.kind==='L'?'L':'R';grade(q,+v);C(q.w).t=t;next()},
  fac(v){sub=+v;render();scrollTo(0,0)},card(v){openCard(v)},boss(v){boss(+v)},
@@ -1658,9 +1750,10 @@ const ACT={go,
  async copy(){const t=$('#xc');try{await navigator.clipboard.writeText(t.value);msg('已複製。')}catch(e){t.focus();t.select();t.setSelectionRange(0,t.value.length);let ok=false;try{ok=document.execCommand('copy')}catch(_){}msg(ok?'已複製。':'沒辦法自動複製，請長按文字全選後複製。',!ok)}},
  'modal-import'(){openImport()},
  async import(){try{const n=await importCode($('#xi').value);S=n;_ds=null;cur=null;save();$('#modal').innerHTML='';view='home';note='';render();scrollTo(0,0)}catch(e){msg(/[一-鿿]/.test(e.message)?e.message:'存檔碼讀不出來，請重新複製一次。',true)}}};
+const GUARD=new Set(['pick','dpick','grade','met','next','know']);
 function enter(){battle();const q=S.run.q[S.run.i];if(q&&q.m==='a')sayEn(q.w);scrollTo(0,0)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;
-  if(b.classList.contains('modal')&&e.target!==b)return;const f=ACT[b.dataset.a];if(f)f(b.dataset.v)});
+  if(b.classList.contains('modal')&&e.target!==b)return;const a=b.dataset.a;if(GUARD.has(a)&&Date.now()<lock)return;if(a!=='say')unlock();const f=ACT[a];if(f)f(b.dataset.v)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')ACT.close()});
 let shown=today();document.addEventListener('visibilitychange',()=>{if(document.hidden){hush();return}if(today()!==shown){shown=today();if(view==='home'||view==='settle'||view==='battle'){view='home';cur=null;render()}}});
 render();
