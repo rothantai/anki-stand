@@ -65,5 +65,9 @@ if err or miss:
 js = '[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in rows) + '\n]'
 t = (R/'src/template.html').read_text(encoding='utf-8')
 assert t.count('/*WORDS*/[]') == 1
+pics = [R/'assets/00_主角_單字守望者.webp'] + [next(iter((R/'assets').glob(f'enemy-{g:02d}-*.webp')), R/f'assets/enemy-{g:02d}') for g in range(1, 13)]
+for f in pics:
+    if not f.is_file():
+        sys.exit(f'缺圖 {f.name}')
 (R/'index.html').write_text(t.replace('/*WORDS*/[]', js), encoding='utf-8', newline='\n')
 print('已產生 index.html')
